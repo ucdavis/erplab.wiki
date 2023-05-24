@@ -34,8 +34,10 @@ Our approach to quantifying data quality uses the _standardized measurement erro
 amplitude or latency score. A smaller SME means lower noise, and filters generally decrease the
 SME. You can read more about the SME at:<br>
 * Blog post: [A New Metric for Quantifying ERP Data Quality](https://erpinfo.org/blog/2020/4/28/data-quality)
-* Published paper: [Standardized measurement error: A universal metric of data quality for averaged event-related potentials
+* Published paper: [1. Standardized measurement error: A universal metric of data quality for averaged event-related potentials
 ](https://onlinelibrary.wiley.com/doi/10.1111/psyp.13793)<br>
+                   [2. Variations in ERP data quality across paradigms, participants, and scoring procedures
+](https://doi.org/10.1111/psyp.14264)<br>
 
 For latency scores (e.g., peak latency, 50% area latency), we simply use the SME to
 quantify the data quality resulting from a given filter. For amplitude scores (e.g., peak amplitude,
