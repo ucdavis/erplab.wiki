@@ -70,7 +70,7 @@ waveform that approximates the true waveform. Of course, you don’t know the tr
 but the simulated waveform does not need to be an exact match.<br>
 
 You can create a simulated waveform using ERPLAB > Create Artificial ERP
-Waveform. It allows you to create a Gaussian waveform (which is good for most perception-
+Waveform or use Matlab script code (the example is available at: [https://osf.io/98kqp/](https://osf.io/98kqp/)). It allows you to create a Gaussian waveform (which is good for most perception-
 related components) or ex-Gaussian waveform (a skewed version of a Gaussian, which is good
 for most cognitive components). The function allows you to overlay the artificial data with a real
 ERPset (usually a grand average difference wave) so that you can visually adjust the parameters
