@@ -1,4 +1,4 @@
-## [NAVIGATION](.)
+## [ERP LAB DOCUMNETATION](.)
 * [**Download latest ERPLAB release (v9.00)**](https://github.com/lucklab/erplab/releases)
 * [**Installation Instructions**](https://github.com/lucklab/erplab/wiki/Installation)
 * [**Frequently Asked Questions - FAQ**](./Troubleshooting-and-Frequently-Asked-Questions)
