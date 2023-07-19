@@ -10,4 +10,4 @@ These principles will be described in detail later in this tutorial.
 Required Software and Background Knowledge
 Before starting this tutorial, it is very important that you have all of the required software components. This includes the latest version of ERPLAB (version 10.0 or higher), which you can download from https://github.com/ucdavis/erplab/releases. The download page indicates that you need v2020 or higher of Matlab along with some specific Matlab toolboxes, including the Statistics and Machine Learning Toolbox. You must obtain these toolboxes from Matlab if you do not already have them. If you don’t know how to do that, contact your local IT support team. If you don’t know what toolboxes are installed, you can go to the Matlab Command Window and type ver (followed by enter/return). In addition, you must have v2023.1 or higher of EEGLAB. At the time I am writing this, v2023.1 is still not an official version release of EEGLAB, so you would need to either wait for v2023.1 to be released or download the development version of EEGLAB here: https://github.com/sccn/eeglab.
 
-![images](/Github/erplab.wiki/images/eeg1.jpg)
+![images](testdecoding.png)
