@@ -1,5 +1,3 @@
-# Steve’s Tutorial on Multivariate Pattern Classification (Decoding) 
-
 Multivariate pattern analysis (MVPA) methods have been applied to fMRI data for over 20 years to analyze the pattern of BOLD activity across voxels. The first MVPA method that was applied to fMRI data was pattern classification or decoding. A more recent MVPA approach is representational similarity analysis (RSA). Both of these methods can also be applied to ERP data, examining the pattern of voltage across electrode sites rather than the pattern of activity across voxels. Although scalp ERPs have poorer spatial resolution than fMRI, ERPs work surprisingly well for many MVPA applications.
 
 This tutorial describes how ERPLAB implements pattern classification (which is known more informally as “decoding”). To distinguish this from other types of MVPA, we refer to decoding as multivariate pattern classification or MVPC. ERPLAB currently has a very simple but easy-to-use implementation of MVPC. Our goal is to make basic decoding methods readily available to all ERP researchers. We call this “decoding for everyone”.
