@@ -44,7 +44,7 @@ To sort the event codes into bins in this manner, select **ERPLAB > Assign bins 
 
 The next step is to take the continuous EEG and break it into epochs. We’ll use an epoch length of -200 to +800 ms (i.e., from 200 ms before stimulus onset to 800 ms after stimulus onset). To do this, select **ERPLAB > Extract bin-based epochs** and enter the parameters as shown in the screenshot below. Use the recommended dataset name (301_preprocessed_bins_be). You might want to save the resulting dataset to disk so that you can recover it if you need to quit from EEGLAB.
 
-![Figure](4_Picture2.png)
+<img width="590" alt="Save_Bestset" src="https://github.com/ucdavis/erplab/assets/97117923/e351660b-37df-4287-85e4-971145cde0ae">
 
 Ordinarily, the next step would be to apply artifact detection to mark epochs with large voltage deflections arising from skin potentials, movement, muscle contraction, etc. However, the data were analyzing in this tutorial were exceptionally clean, so we will skip that step.
 
@@ -116,7 +116,9 @@ For this tutorial, you should check the box for saving the MVPCset to disk, and 
 
 ![Grand_Average_GUI](https://github.com/ucdavis/erplab/assets/97117923/ddaf0d19-1c32-4621-aab1-e77edb924ebc)
 
-If you have selected Parallelization, Matlab may spend several seconds allocating the processor cores before anything happens. Once the decoding is running, you’ll be able to see which iteration is currently running by looking in the Matlab Command Window (see screenshot). ![Figure](4_Picture9.png)
+If you have selected Parallelization, Matlab may spend several seconds allocating the processor cores before anything happens. Once the decoding is running, you’ll be able to see which iteration is currently running by looking in the Matlab Command Window (see screenshot).
+
+<img width="409" alt="Decoding_Iterations" src="https://github.com/ucdavis/erplab/assets/97117923/6dd36009-280d-4a77-bad5-a847476bedc9">
 
 If you need to terminate the decoding process before it finishes, go to the Matlab Command Window at press control-C on your keyboard.
 
