@@ -155,11 +155,10 @@ Another useful exercise is to repeat all of these processes, but decoding the em
 ## 4.6.	Plotting Confusion Matrices
 The confusion matrix at each time point is also saved in the MVPCset. This matrix gives you more information about the nature of the errors the decoder made. It’s easiest to explain this with an example. Make sure that Grand_ID is the active MVPCset, and then select **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > Plot Confusion Matrix**. You can either plot a separate confusion matrix at each of several time points or have it average the matrices over a time range before plotting. Let’s do the second of these approaches by selecting **Average Confusion Matrix between two latencies** and entering **140 200** as the range of Latencies to plot (see the screenshot). Click **Plot** and you will see something like the screenshot below.
 
+<img width="560" alt="Confusion_Martrix_140-200" src="https://github.com/ucdavis/erplab/assets/97117923/33cc2cb3-c5d7-4a96-a203-68dc7f53e023">
+
 The figure shows a matrix of probabilities. The X axis is the set of true classes (ID 1, ID 2, ID 3, and ID 4), and the Y axis shows the class guessed by the decoder (also ID 1, ID 2, ID 3, and ID 4). The number in a given cell shows the probability that the decoder made the specified guess for the specified true class. This probability is also indicated by the coloring of the square. 
 
 The squares along the diagonal are the correct responses. You can see that face ID 2 was more difficult for the decoder to correctly guess (probability of 0.37) and face ID 1 was the easiest for the decoder to correctly guess (probability of 0.4968). In addition, when ID 1 was shown (i.e., when the true label was ID 1), the decoder was more likely to guess that it was ID 2 than ID 3.
 
 There is currently no way to export the confusion matrix values to a text file. However, the matrix for each time point is stored in MVPC.confusions and can be accessed from scripts.
-
-<img width="560" alt="Confusion_Martrix_140-200" src="https://github.com/ucdavis/erplab/assets/97117923/33cc2cb3-c5d7-4a96-a203-68dc7f53e023">
-
