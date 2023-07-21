@@ -29,11 +29,12 @@ These data have already undergone several preprocessing steps, including filteri
 
 We now need to use BINLISTER to assign the events to bins. The following table shows what each event code means. We have 16 different stimulus codes, each representing one combination of the 4 face IDs and the 4 emotion expressions.
 
-	Face ID 1	Face ID 2	Face ID 3	Face ID 4
-Fearful	211	212	213	214
-Happy	221	222	223	224
-Neutral	231	232	233	234
-Angry	241	242	243	244
+|       |Face ID 1|Face ID 2|Face ID 3|Face ID 4|
+|-------|---------|---------|---------|---------|
+|Fearful|211|212|213|214| |
+|Happy  |221|222|223|224| |
+|Neutral|231|232|233|234| |
+|Angry  |241|242|243|244| |
 
 We are going to do two separate sets of decoding analyses, one in which we decode face identity irrespective of emotion expression and one in which we decode emotion expression independent of face identity. For the face identity decoding, we want one bin for each of the four face identities, ignoring the emotion expression. For face ID 1, this would be event codes 211, 221, 231, and 241. For the emotion expression decoding, we want one bin for each of the four emotion expressions, ignoring the face identity. For the fearful expression, this would be event codes 211, 212, 213, and 214. Thus, we want a total of 8 bins, with the first 4 being used to decode face identity and the last 4 being used to decode emotion expression. The file named BDF_ID_Expression.txt is used to define these 8 bins. I recommend opening the file to make sure you understand how it works.
 
@@ -62,7 +63,7 @@ You might be wondering what a BESTset is and why we use it. It’s basically a c
 
 Just like datasets and ERPsets, multiple BESTsets can be loaded into memory. You can see and select them from **ERPLAB > Bin-Epoched Single Trial (BEST) Tools > Currently Loaded BESTsets**. There should be only one loaded at this moment. However, each BESTset you create will be added to this list. You can also open BESTsets that were created previously and stored on disk using **ERPLAB > Bin-Epoched Single Trial (BEST) Tools > Load Existing BESTset(s)**. You can also access the current BESTset and the entire set of loaded BESTsets in the **BEST** and **ALLBEST** variables in the Matlab workspace.
 
-# Details for programmers
+### Details for programmers
 If you know at least a little about Matlab programming, I recommend double-clicking on the BEST variable in the Matlab workspace so that you can see how this data structure is organized. The structure is shown in the screenshot. Most of the fields are pieces of “header” information that indicate things like the sampling rate, the number of bins, the number of channels, etc. Most of these variables correspond to variables in the EEG structure used to store datasets.
 
 ![Figure](4_Picture5.png) ![Figure](4_Picture6.png)
@@ -74,14 +75,14 @@ We’re finally ready to start the actual decoding! To do this, make sure that t
 
 ![Figure](Slide8.png)
  
-# Choosing What to Decode
+### Choosing What to Decode
 The left side of the GUI indicates the BESTsets and bins (classes) that are available. We have only one BESTset loaded currently, and you can see the 8 bins (classes) that we created using BINLISTER. We’re going to start by decoding face identity, so we want to use only classes 1, 2, 3, and 4. We specify this in the area of the GUI labeled **Select Classes to Decode Across** by changing it from **All** to **Custom** and putting **1 2 3 4** in the Class ID field (or, alternatively, **1:4**, which is Matlab’s way of specifying all values between 1 and 4). 
 
 ![Figure](4_Picture7.png)
 
 We also want to limit the decoding to the scalp EEG channels, leaving out the artifact channels, mastoids, and especially the photosensor channel. We can do this by clicking on the **Browse** button next to where it says **Channels**. That brings up the GUI shown in the screenshot with all the available channels in it. You should select the EEG channels. When you click OK, this puts the channel numbers in the text box (**1:27 33:64**).
 
-# Cross-Validation Parameters and Number of Trials
+### Cross-Validation Parameters and Number of Trials
 We need to determine the number of cross-validation folds, which is the same thing as the number of averages that will be created for each class and the number of trials per average. We currently recommend aiming for 10-20 trials per average. As you can see from the column labeled **N(trials)** inside the white area of the GUI, we have between 172 and 190 trials per class, so 10 cross-validation blocks will give us approximately 17 trials per average. Go ahead and put 10 in the text box for **Cross-Validation Blocks**. You can now see that there will be 17 trials per average in the column labeled **N(per ERP)**.
 
 The box labeled **Equalize Trials** is checked by default. This “floors” the number of trials. The option for flooring **Across Classes** should be set. This causes the number of trials per average to be the same for all classes. The smallest number of trials in a class was 172, and with 10 averages (crossfolds), this gives us 17 trials per average. The algorithm will grab a random 17 trials for each average (without replacement), and a few trials are typically unused to achieve exactly the same number of trials per average (e.g., 170 of the 172 trials will be used for Class 2). Different random subsets of trials are used on each iteration of the decoding procedure, so all trials are eventually used.
@@ -92,12 +93,12 @@ It's also possible to set an arbitrary floor using the **Common Floor** option. 
 
 Near the beginning of this tutorial, I said that there were 40 trials for each of the 16 combinations of face ID and emotion expression. That should give us 160 trials for each face ID after collapsing across emotion expressions (and 160 trials for each emotion expression after collapsing across face ID). However, the number of trials in each class shown in the decoding GUI for subject 301 ranges from 172–190. The other subjects have exactly 160 trials in each of these classes. I’m not sure of this, but I suspect that the stimulus presentation program was updated after the first subject to achieve exactly 40 trials per image. With the 10-fold cross-validation we are using, the other subjects will have 16 trials per average. You could achieve this number of trials per average with subject 301 by selecting the **Common Floor** option with a floor of 16 trials.
 
-# Algorithm Choices
+### Algorithm Choices
 We currently implement two different multivariate pattern classification algorithms, support vector machines (SVMs) and the cross-validated Mahalanobis distance (crossnobis distance). This tutorial focuses on decoding using SVMs.
 
 As described earlier in the tutorial, there are two ways of doing SVM-based decoding when you have more than two classes. In 1-versus-1 decoding, a separate decoder is trained for each pair of classes (e.g., Class 1 versus Class 2; Class 1 versus Class 3; etc.). In 1-versus-all decoding, a separate decoder is trained for each class relative to the combination of the other classes (e.g., Class 1 versus Classes 2, 3, and 4; Class 2 versus Classes 1, 3, and 4; etc.). Our lab generally finds that the 1-versus-all approach works best, so you should select **One vs All**.
 
-# Options that Impact Speed
+### Options that Impact Speed
 The remaining options impact how long it takes the decoding to run. With many cross-validation folds, many iterations, and many time points, it can take hours or days to decode the data from all the participants in an experiment. When you’re first learning to decode, you don’t want to wait that long to see if things have worked. In addition, when you’re doing a preliminary set of analyses, you might not want to spend hours or days on the decoding.
 
 One factor that impacts the amount of time is the number of iterations. We typically use 100 iterations, but this takes a long time to run. For this tutorial, I recommend setting **Iterations** to 10.
@@ -108,7 +109,7 @@ The other way to impact the number of time points is to only decode every Nth ti
 
 A third factor that controls the amount of time is the Parallelization option in the lower left corner of the GUI. When this is turned on, Matlab will see how many processing cores are in your CPU and attempt to use most of them. This can really speed up the decoding (although it might slow down other things you are trying to do on your computer while you’re decoding). However, it may take several seconds for Matlab to get the cores set up once you start decoding. **This option requires that “Parallel Computing Toolbox” is already installed in MATLAB**.
 
-# Starting the Decoding Process and Saving the Data
+### Starting the Decoding Process and Saving the Data
 Once you have entered all the parameters as described above, you can click the **Start Decoding** button. This will bring up a GUI window allowing you to name the output structure (the MVPCset) that will store the decoding accuracy values and save it as a file (see screenshot). By default, it will use the BESTset name as the MVPCset name. However, you can edit the MVPCset name. Let’s use **301_ID** as the MVPCset name to indicate that we are decoding face ID rather than emotion expression. You can also tell it to use the MVPCset name as the filename (which I recommend because it will avoid confusion later).
 
 For this tutorial, you should check the box for saving the MVPCset to disk, and you should use the BESTset name (301_ID) as the MVPCset name and the filename. Then click the **Okay** button to start the decoding process.
