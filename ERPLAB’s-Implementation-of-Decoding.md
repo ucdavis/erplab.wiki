@@ -40,7 +40,7 @@ We are going to do two separate sets of decoding analyses, one in which we decod
 
 To sort the event codes into bins in this manner, select **ERPLAB > Assign bins (BINLISTER)** and tell it to use **BDF_ID_Expression.txt** as the bin descriptor file (see the screenshot below). Use the recommended dataset name (301_preprocessed_bins).
 
-![Figure](4_Picture1.png)
+<img width="606" alt="Binlister_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/35588dff-9223-4bc0-a8c1-b269ac6ca02d">
 
 The next step is to take the continuous EEG and break it into epochs. We’ll use an epoch length of -200 to +800 ms (i.e., from 200 ms before stimulus onset to 800 ms after stimulus onset). To do this, select **ERPLAB > Extract bin-based epochs** and enter the parameters as shown in the screenshot below. Use the recommended dataset name (301_preprocessed_bins_be). You might want to save the resulting dataset to disk so that you can recover it if you need to quit from EEGLAB.
 
@@ -51,13 +51,13 @@ Ordinarily, the next step would be to apply artifact detection to mark epochs wi
 ## 4.2.	Creating a BESTset
 Our next step is to pull the single-trial epochs out of the dataset was created in the last step. Make sure that dataset is loaded and is the active dataset (301_preprocessed_bins_be). To create the BESTset, select **ERPLAB > Bin-Epoched Single Trial (BEST) Tools > Extract Bin-Epoched Single Trial (BEST) Data**. The screenshot shows what it should look like.
 
-![Figure](4_Picture3.png)
+<img width="606" alt="Create_BESTset" src="https://github.com/ucdavis/erplab/assets/97117923/5bd2e5ab-c673-402d-bcb5-be2257331229">
 
 The left side of the GUI shows the name of the dataset and the available bins. You could create a BESTset using a subset of the available bins, but we’re going to use all 8 bins. The right side of the GUI gives you some options. Ordinarily, you will want to exclude epochs that were marked during artifact detection. We didn’t do any artifact detection, but we can leave that selected. You will also want to exclude any epochs that contain boundary events or other kinds of invalid events. The epochs are probably corrupted. You also have the option of using the Hilbert transform to convert the voltages into phase-independent oscillatory activity within a specified frequency band. We won’t use this option in the present tutorial. Once you’ve made sure that the settings match those in the screenshot, click **Create BESTset** to proceed.
 
 You’ll then be able to select the name of the BESTset and save it to disk, as shown in the screenshot below. You can simply name it with the participant ID number, 301. It’s a good idea to save it to disk.
 
-![Figure](4_Picture4.png)
+<img width="590" alt="Create_BESTset_Save" src="https://github.com/ucdavis/erplab/assets/97117923/21249e09-cee5-4b4b-bf0b-995cd4665e2c">
 
 You might be wondering what a BESTset is and why we use it. It’s basically a convenient way of organizing the data from an epoched EEGLAB dataset structure. Whereas the dataset structure contains the EEG epochs in a somewhat complicated format, ordered by trial number, a BESTset pulls out the data from each bin into a 3-dimensional matrix with dimensions of electrode site, time point, and trial number. These matrices are much simpler and more efficient to access. This simplicity and efficiency is very helpful for the cross-validation process used in ERPLAB’s decoding pipeline.
 
@@ -66,19 +66,19 @@ Just like datasets and ERPsets, multiple BESTsets can be loaded into memory. You
 ### Details for programmers
 If you know at least a little about Matlab programming, I recommend double-clicking on the BEST variable in the Matlab workspace so that you can see how this data structure is organized. The structure is shown in the screenshot. Most of the fields are pieces of “header” information that indicate things like the sampling rate, the number of bins, the number of channels, etc. Most of these variables correspond to variables in the EEG structure used to store datasets.
 
-![Figure](4_Picture5.png) ![Figure](4_Picture6.png)
+<img width="296" alt="BEST" src="https://github.com/ucdavis/erplab/assets/97117923/8464c183-5567-4c46-bf1d-0a83e9afde22">
+<img width="310" alt="BEST_binwise" src="https://github.com/ucdavis/erplab/assets/97117923/c364a4dc-6fbe-412e-966b-655f040d7271">
 
 The actual data are stored in BEST.binwise_data. This is a structure that contains 8 elements, one for each bin, with each bin organized as an array of channels x time points x trials. [It can’t be a single 4-dimensional array because the number of trials is not the same across bins.] As shown in the screenshot, we have 67 channels x 250 time points x somewhere between 172 and 190 trials per bin.
 
 ## 4.3.	Decoding
 We’re finally ready to start the actual decoding! To do this, make sure that the BESTset from the previous step (301) is the active BESTset in **ERPLAB > Bin-Epoched Single Trial (BEST) Tools > Currently Loaded BESTsets**. Now select **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > ERP Decoding**. You’ll see a GUI like the one shown in Figure 8.
 
-![Figure](Slide8.png)
+![Slide8](https://github.com/ucdavis/erplab/assets/97117923/82978a74-34a0-4a0a-98a3-8aacc474bcf5)
+<img width="426" alt="Channel_Selection_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/de852606-4d19-423c-9611-b4b4a3ebada1">
  
 ### Choosing What to Decode
 The left side of the GUI indicates the BESTsets and bins (classes) that are available. We have only one BESTset loaded currently, and you can see the 8 bins (classes) that we created using BINLISTER. We’re going to start by decoding face identity, so we want to use only classes 1, 2, 3, and 4. We specify this in the area of the GUI labeled **Select Classes to Decode Across** by changing it from **All** to **Custom** and putting **1 2 3 4** in the Class ID field (or, alternatively, **1:4**, which is Matlab’s way of specifying all values between 1 and 4). 
-
-![Figure](4_Picture7.png)
 
 We also want to limit the decoding to the scalp EEG channels, leaving out the artifact channels, mastoids, and especially the photosensor channel. We can do this by clicking on the **Browse** button next to where it says **Channels**. That brings up the GUI shown in the screenshot with all the available channels in it. You should select the EEG channels. When you click OK, this puts the channel numbers in the text box (**1:27 33:64**).
 
@@ -114,7 +114,7 @@ Once you have entered all the parameters as described above, you can click the *
 
 For this tutorial, you should check the box for saving the MVPCset to disk, and you should use the BESTset name (301_ID) as the MVPCset name and the filename. Then click the **Okay** button to start the decoding process.
 
-![Figure](4_Picture8.png)
+![Grand_Average_GUI](https://github.com/ucdavis/erplab/assets/97117923/ddaf0d19-1c32-4621-aab1-e77edb924ebc)
 
 If you have selected Parallelization, Matlab may spend several seconds allocating the processor cores before anything happens. Once the decoding is running, you’ll be able to see which iteration is currently running by looking in the Matlab Command Window (see screenshot). ![Figure](4_Picture9.png)
 
@@ -127,11 +127,11 @@ Now let’s plot the decoding accuracy. Make sure that **301_ID** is the active 
 
 You can export the figure by clicking the **Create Matlab Figure** button. This will pop up a new window using the standard Matlab Figure routine. This new window will have a **File** menu that will allow you to export the figure in a variety of different formats (e.g., PDF, SVG).
 
-![Figure](4_Picture10.png)
+<img width="606" alt="MVPC_Viewer" src="https://github.com/ucdavis/erplab/assets/97117923/8f0034d3-5b35-46e3-be9a-53cd63a121e1">
 
 The decoding accuracy values can also be saved in a text file using **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > Export MVPC Results**. If you select that action, you will see a window like the one shown in the screenshot below. You can select the name of the file and whether it is organized by rows or columns. You can also choose whether to include just the decoding accuracy values or also include the latency at each time point. The text file contains tab-separated values. You can import it into a spreadsheet program such as Excel or a statistics program such as JASP.
 
-![Figure](4_Picture11.png)
+<img width="606" alt="Export_Decoding_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/654ec730-c8f4-4fe7-8df9-775a151f7fec">
 
 ## 4.5.	Averaging Across MVPCsets (Grand Averaging)
 Once you have performed the decoding across multiple participants, creating a separate MVPCset for each participant, you can make a grand average MVPCset by averaging across the single-participant MVPCsets. The result is just another MVPCset. The only difference is that the standard error values in the MVPCset indicate the standard error of the mean across participants (calculated as SD÷sqrt[N]) rather than the standard error of the single-participant decoding accuracy (calculated using the properties of a binomial distribution).
@@ -140,13 +140,15 @@ To see how this works, let’s look at the decoding results for all five partici
 
 Now select **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > Plot MVPC Results** and look at the results for each participant. To average across the five participants, select **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > Average Across MVPCsets (Grand Average)**. It can either use MVPCsets that have already been loaded into memory (as in the screenshot below) or be sent the filenames of a set of MVPCsets. We’ll just use the five MPVCsets that are currently loaded into memory (one for each of the five participants). Make sure the option for computing the standard error is selected and click **RUN**. It will then ask you for the name of the new MVPCset, and you should use **Grand_ID**. You can save it to disk if desired.
 
-![Figure](4_Picture12.png)
+![Grand_Average_GUI](https://github.com/ucdavis/erplab/assets/97117923/31757504-ed4e-4418-b5a4-8922d64fbae9)
 
 Once again, let’s look at the results using **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > Plot MVPC Results**. You should see something like the screenshot below. The grand average MVPCset that you just created is the active MVPCset, so it should be the one being displayed. Make sure the **Standard Error** option is checked so that you can see the standard error of the mean at each time point. You could also select a different Y range (e.g., 0.2 to 0.6) to magnify the decoding accuracy.
 
-![Figure](4_Picture13.png)
+<img width="1263" alt="Grand_Average_ID" src="https://github.com/ucdavis/erplab/assets/97117923/480e289f-5553-42e6-b826-5eecb325e476">
 
-Another useful exercise is to repeat all of these processes, but decoding the emotion expression rather than the face ID. To accomplish this, you just need to repeat the decoding step using classes 5–8 instead of classes 1–4. I recommend using **Expression** instead of **ID** in each of the MVPCset names. You can also find pre-made MVPCsets for emotion expression in the **MVPCsets** folder. ![Figure](4_Picture14.png)
+Another useful exercise is to repeat all of these processes, but decoding the emotion expression rather than the face ID. To accomplish this, you just need to repeat the decoding step using classes 5–8 instead of classes 1–4. I recommend using **Expression** instead of **ID** in each of the MVPCset names. You can also find pre-made MVPCsets for emotion expression in the **MVPCsets** folder.
+
+<img width="396" alt="Confusion_Martrix_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/07250e4a-f21c-4918-87be-5da1388d16f0">
 
 ## 4.6.	Plotting Confusion Matrices
 The confusion matrix at each time point is also saved in the MVPCset. This matrix gives you more information about the nature of the errors the decoder made. It’s easiest to explain this with an example. Make sure that Grand_ID is the active MVPCset, and then select **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > Plot Confusion Matrix**. You can either plot a separate confusion matrix at each of several time points or have it average the matrices over a time range before plotting. Let’s do the second of these approaches by selecting **Average Confusion Matrix between two latencies** and entering **140 200** as the range of Latencies to plot (see the screenshot). Click **Plot** and you will see something like the screenshot below.
@@ -157,4 +159,5 @@ The squares along the diagonal are the correct responses. You can see that face 
 
 There is currently no way to export the confusion matrix values to a text file. However, the matrix for each time point is stored in MVPC.confusions and can be accessed from scripts.
 
-![Figure](4_Picture15.png)
+<img width="560" alt="Confusion_Martrix_140-200" src="https://github.com/ucdavis/erplab/assets/97117923/33cc2cb3-c5d7-4a96-a203-68dc7f53e023">
+
