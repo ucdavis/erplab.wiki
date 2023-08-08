@@ -33,7 +33,7 @@ More documentation is provided for specific functions in the [ERPLAB User Manual
 *  [Combining subjects in to Grand Averages](https://github.com/lucklab/erplab/wiki/Tutorial-3-Combining-and-Modifying-ERPsets#combining-multiple-subjects-erpsets-into-grand-averages) <br>
 *  [Combining bins for diff waves with Bin Ops](https://github.com/lucklab/erplab/wiki/Tutorial-3-Combining-and-Modifying-ERPsets#combining-bins-for-diff-waves-with-bin-ops) <br>
 *  Combining channels with Chan Ops, channel labels <br>
-*  Filtering, on EEG sets and ERP sets <br>
+*  [Filtering, on EEG sets and ERP sets](https://github.com/ucdavis/erplab/wiki/Filtering-EEG-and-ERPs:-Tutorial) <br>
 *  Typical pipelines, order-of-processing, and scripting <br>
 <br> <br>
 
