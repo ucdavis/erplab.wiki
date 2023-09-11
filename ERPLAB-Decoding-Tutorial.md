@@ -1,4 +1,5 @@
 by Steven J. Luck
+
 Last updated 2023-09-11
 
 ## [Introduction and Overview](https://github.com/ucdavis/erplab/wiki/Steve%E2%80%99s-Tutorial-on-Multivariate-Pattern-Classification-(Decoding))
