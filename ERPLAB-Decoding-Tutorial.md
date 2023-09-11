@@ -2,7 +2,7 @@ by Steven J. Luck
 
 Last updated 2023-09-11
 
-## [Introduction and Overview](https://github.com/ucdavis/erplab/wiki/Steve%E2%80%99s-Tutorial-on-Multivariate-Pattern-Classification-(Decoding))
+## [Introduction and Overview](https://github.com/ucdavis/erplab/wiki/Introduction-and-Overview)
 
 ## [Part 1 - Example of ERP Decoding](https://github.com/ucdavis/erplab/wiki/Example-of-ERP-Decoding)
 * [1.1. The Essence of ERP Decoding](https://github.com/ucdavis/erplab/wiki/Example-of-ERP-Decoding#11the-essence-of-erp-decoding)
