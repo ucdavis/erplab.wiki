@@ -1,5 +1,5 @@
 ## [ERPLAB DOCUMENTATION](.)
-* [**Download latest ERPLAB release (v9.10)**](https://github.com/lucklab/erplab/releases)
+* [**Download latest ERPLAB release (v10.03)**](https://github.com/lucklab/erplab/releases)
 * [**Installation Instructions**](https://github.com/lucklab/erplab/wiki/Installation)
 * [**Frequently Asked Questions - FAQ**](./Troubleshooting-and-Frequently-Asked-Questions)
 * [**Manual**](./Manual)
