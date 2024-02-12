@@ -38,7 +38,7 @@ Download the [example EEG data files here](https://ucdavis.box.com/shared/static
 
 ![Tut_data_folder2](https://user-images.githubusercontent.com/5137405/83183516-c49b9000-a0dc-11ea-89d0-64834b883ade.png)
 
-Within the `S1` subfolder, you the `S1_EEG.set` file. This file contains the continuous EEG data for subject 1 in EEGLAB format, and also includes some meta data, like the event code timing information.
+Within the `S1` subfolder, you can see the `S1_EEG.set` file. This file contains the continuous EEG data for subject 1 in EEGLAB format, and also includes some meta data, like the event code timing information.
 
 
 ### Run Matlab, and enter `eeglab` in the Matlab Command Window.
