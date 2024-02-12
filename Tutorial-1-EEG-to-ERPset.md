@@ -284,22 +284,11 @@ Let's unpack that.
 The bin numbers start at 1, and go up by 1.
 The text name of the bin is specified by you. Make it unique and descriptive.
 
-The event specification is in the 3rd line. Each curly brackets {} give an event set, that contains at least 1 event. The period immediately precedes the event set that will become the 'anchor' event, being time zero (=== 0 ms) for the resulting bin.
+The event specification is in the 3rd line. Each pair of curly brackets {} defines an event set, which contains one or more event codes. One of the event sets is preceded by a period, which indicates that this event set is the time-locking event for that bin (i.e., the event occurs at time zero).
 
-If event codes are seperated by semi-colons an event set, like .{1;2} that means that any one of the those event codes are valid for a match in that position. When one set of events in curly brackets follows another, there must be a match for the first set IMMEDIATELY followed by a match for the next. Any time in the continuous EEG trace time that there is an:
- event code 1 followed by event code 3 
- OR
- event code 2 followed by event code 3
+You can include multiple event codes within an event set by separating them with semicolons. For example, {1;2} means that an event code of 1 or an event code of 2 are valid for this bin.
 
-there is then a match for this bin specification, and so this could go in to bin n.
-
-So if there were a train of 3 events in the continuous EEG trace of:
-1---3
-..that would be captured by the above bin specification.
-
-And
-1--5--3
-would not be captured by this bin specification, as there is an intervening event code of 5 in between the 1 and the 3.
+When there are multiple event sets (multiple sets of events in curly brackets), this allows you to specify that a specific sequence of events must be found. For example, .{1;2}{3} means that an event code 1 or 2 must be IMMEDIATELY followed and event code 3. For example, this description would be matched by event code 1 immediately followed by event code 3 or event code 2 immediately followed by event code 3, but it would not be matched by a sequence of 1 followed by 5 followed by 3.
 
 
 #### Applying Bin-Descriptors to EEG dataset
