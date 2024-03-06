@@ -12,7 +12,7 @@ This manual provides a detailed overview of each ERPLAB function, along with dat
 
 If you run into trouble, check out our [Frequently Asked Questions](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions) page.  All documentation is available on our [GitHub Wiki page](https://github.com/lucklab/erplab/wiki).
 
-If you have bug reports, requests for features, questions about using the software, and comments of general interest, please post them to the ERPLAB Email List.  To communicate privately with the developers, send an email to [erplabtoolbox@gmail.com](mailto:erplabtoolbox@gmail.com).
+If you have questions about using the software or comments of general interest, please post them to the [ERPLAB email list](https://github.com/ucdavis/erplab/wiki/ERPLAB-email-list). To report bugs, please send  an email to [erplab-bugreports@ucdavis.edu](mailto:erplab-bugreports@ucdavis.edu) (including as much detail as possible so that we can reproduce the problem).
 
 ## Table of Contents
 ---
