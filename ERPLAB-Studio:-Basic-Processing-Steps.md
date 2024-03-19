@@ -1,5 +1,3 @@
-## Basic Processing Steps in ERPLAB Studio
-
 This page provides an outline of the typical sequence of operations for analyzing an ERP experiment using ERPLAB Studio.  Make sure you have read  our document on [Important Background Concepts and Data Structures](./Important-Background-Concepts-and-Data-Structures) before reading this page.
 
 ### Processing Steps in the EEG Tab
