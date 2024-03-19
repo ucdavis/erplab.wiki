@@ -1,1 +1,1 @@
-/Users/dgarrett/Documents/GitHub/erplab.wiki/Figures/1_Picture1.png
+![GUI](./Figures/1_Picture1.png)
