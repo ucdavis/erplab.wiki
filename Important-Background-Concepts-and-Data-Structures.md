@@ -1,4 +1,5 @@
 ### Background Concepts and Data Structures
+
 This section of the manual introduces some key concepts that you absolutely must know to use ERPLAB.
 
 EEGLAB uses a data structure called **EEG** to store the EEG data and associated information from a single recording session.  This structure is inherited and extended by ERPLAB, and an analogous structure called **ERP** is used by ERPLAB to store averaged ERP waveforms.  ERPLAB also uses an **EVENTLIST** structure that provides a link between the EEG and ERP structures. These data structures are at the core of the operation of ERPLAB.  You will access these structures directly if you write Matlab scripts, and you will access them indirectly when you use the GUI.
