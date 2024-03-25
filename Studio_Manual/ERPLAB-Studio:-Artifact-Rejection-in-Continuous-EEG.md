@@ -6,4 +6,4 @@ The segments to be deleted can be selected manually (by visual inspection) or by
 
 Note that deleting a segment of EEG also deletes the event codes within that section.  Consequently, if you are going to delete sections of EEG, **you must do so before the EventList has been created** (or re-create the EventList after the deletion).
 
-When a period of EEG has been deleted, a [boundary code](./ERPLAB-Studio/-Boundary-Events-and-Disabled-Events) is inserted to indicate a discontinuity in the data.
+When a period of EEG has been deleted, a [boundary code](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events) is inserted to indicate a discontinuity in the data.
