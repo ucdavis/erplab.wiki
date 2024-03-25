@@ -7,6 +7,6 @@ In its simplest form, ICA-based artifact correction involves three steps.
 
 ICA will work much better if the decomposition process is performed on data that have been preprocessed to minimize idiosyncratic artifacts that do not have a fixed scalp topography. This is described in detail in Chapter 9 of [Applied Event-Related Potential Data Analysis](https://doi.org/10.18115/D5QG92 ). 
 
-The [Artifact Correction section of the ERPLAB Studio Tutorial](./Studio-Tutorial/-Artifact-Correction-and-Related-Operations) provides a detailed example of how to implement artifact correction, including the optimal preprocessing.
+The [Artifact Correction section of the ERPLAB Studio Tutorial](./Studio-Tutorial:-Artifact-Correction-and-Related-Operations) provides a detailed example of how to implement artifact correction, including the optimal preprocessing.
 
 You can also read the [section on Artifact Correction in the EEGLAB Wiki](https://eeglab.org/tutorials/06_RejectArtifacts/) for additional information about the EEGLAB artifact correction routines that are launched from ERPLAB.

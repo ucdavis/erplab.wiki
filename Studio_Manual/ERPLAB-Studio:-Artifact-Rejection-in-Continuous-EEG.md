@@ -1,4 +1,4 @@
-Time segments of EEG that contain artifacts can be deleted from continuous EEGsets using the **Reject Artifactual Time Segments** panel. The [manual page for that panel](./ERPLAB-Studio-Panels/-Reject-Artifactual-Time-Segments) describes how it operates. Here, we provide essential background information.
+Time segments of EEG that contain artifacts can be deleted from continuous EEGsets using the **Reject Artifactual Time Segments** panel. The [manual page for that panel](./ERPLAB-Studio-Panels:-Reject-Artifactual-Time-Segments) describes how it operates. Here, we provide essential background information.
 
 This routine actually deletes the periods of EEG containing the artifacts. This is a "sledgehammer" approach, and we do not recommend using it to eliminate ordinary artifacts, such as blinks and eye movements. It is less precise than the artifact detection routines described in the next section, and it makes it difficult to quantify the number of trials rejected. The main purpose of this routine is to delete "crazy" sections of the continuous EEG prior to performing ICA. 
 
