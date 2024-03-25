@@ -2,4 +2,4 @@ This panel controls which channels are plotted in the plot region. Some panels a
 
 ![Channel and IC Selection Panel](../images/Studio-Manual/Panels_Channel-and-IC-Selection.png)
 
-![](../images/eeg1.jpg)
+![xxx](../images/eeg1.jpg)
