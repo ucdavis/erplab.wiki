@@ -1,9 +1,3 @@
-- [Binlister Cheat Sheet](#binlister-cheat-sheet)
-- [Tutorial: Binlister Demo 1](#tutorial-binlister-demo-1)
-- [Tutorial: Binlister Demo 2](#tutorial-binlister-demo-2)
-- [Tutorial: Binlister Demo 3](#tutorial-binlister-demo-3)
-- [Tutorial: Binlister Demo 4](#tutorial-binlister-demo-4)
-
 ## Binlister Cheat Sheet
 
 Operator |	Format | Example
@@ -22,10 +16,7 @@ Colon operator|	: or -|	.{10:20} or .{10-20}
 Check for any flag, returning only flag-free| :f<0> | .{11:f<0>}
 
 ----
-See also:
-* [Manual: Binlister](./Assigning-Events-to-Bins-with-BINLISTER)
-* [Tutorial: Binlister](./Assigning-Events-to-Bins-with-BINLISTER:-Tutorial)
-<br><br><br><br><br><br>
+
 
 ## Tutorial: Binlister Demo 1
 ```
