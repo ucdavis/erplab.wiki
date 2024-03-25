@@ -10,7 +10,7 @@ If multiple EEGsets are selected in the EEGsets panel, a separate ERPset will be
 
 ### Data Quality Metrics
 
-During the averaging process, ERPLAB can compute several measures of data quality. This is done automatically by default (although you can disable it by selecting **No Data Quality** measures in the **Data Quality Quantification** section of the averaging panel). You can also compute and view the data quality metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). For a big-picture overview of how ERPLAB computes and stores data quality measures, see the manual page on [Data Quality Metrics](../Data-Quality-Metrics).
+During the averaging process, ERPLAB can compute several measures of data quality. This is done automatically by default (although you can disable it by selecting **No Data Quality** measures in the **Data Quality Quantification** section of the averaging panel). You can also compute and view the data quality metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). For a big-picture overview of how ERPLAB computes and stores data quality measures, see the manual page on [Data Quality Metrics](./Data-Quality-Metrics).
 
 By default, ERPLAB will compute:
 
