@@ -8,7 +8,7 @@ In almost all cases, you should select the option to **Exclude epochs with eithe
 
 If multiple EEGsets are selected in the EEGsets panel, a separate ERPset will be created for each EEGset. If you would like to create a single ERPset that combines the data from multiple EEGsets (e.g., if a participant’s data are stored in a separate EEGset for each trial block), you can first concatenate the EEGsets into a single EEGset using the **Append** button in the **EEGsets** panel. Alternatively, you can create a separate ERPset for each EEGset and then combine the ERPsets using the **Average Across ERPsets** panel with the **Use weighted average…** option.
 
-### Data Quality Metrics
+## Data Quality Metrics
 
 During the averaging process, ERPLAB can compute several measures of data quality. This is done automatically by default (although you can disable it by selecting **No Data Quality** measures in the **Data Quality Quantification** section of the averaging panel). You can also compute and view the data quality metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). For a big-picture overview of how ERPLAB computes and stores data quality measures, see the manual page on [Data Quality Metrics](./Data-Quality-Metrics).
 
@@ -28,7 +28,7 @@ When averaging is complete, a table showing the lowest, highest, and median SME 
 
 > Information for scripting: The data quality metrics are stored in the ERPset as **ERP.dataquality**. The standard error of the mean for each time point is stored in **ERP.binerror**.
 
-# Custom settings for data quality parameters
+### Custom settings for data quality parameters
 
 By default, aSME is computed in a number of 100 ms windows. If you click the **Set DQ options…** button, you can change these time windows, add new time windows, and delete time windows.
 
