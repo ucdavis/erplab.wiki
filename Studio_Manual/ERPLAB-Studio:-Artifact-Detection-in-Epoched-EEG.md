@@ -48,11 +48,11 @@ There are two ways of thinking about how the step function works. In one concept
 
 *Blocking and Flat Line.* This algorithm is designed to find periods of "blocking" (saturation or flatlining of the amplifier or analog-to-digital converter). Here's what blocking typically looks like in an EEG recording:
 
-![Blocking Example 1](./images/StudioManual/Manual_Blocking1.png)
+![Blocking Example 1](./images/Studio-Manual/Manual_Blocking1.png)
 
 You might think you could detect this sort of flatline pattern just by looking for periods during which the voltage remains constant over a period of time. However, due to noise, the voltage may not be exactly constant. Also, it may go back and forth between the flatline value and non-flatlined values, as in this example:
 
-![Blocking Example 2](./images/StudioManual/Manual_Blocking1.png)
+![Blocking Example 2](./images/Studio-Manual/Manual_Blocking1.png)
 
 Thus, we use the following algorithm (originally developed by Jon Hansen for ERPSS):
 
