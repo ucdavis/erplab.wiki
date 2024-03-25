@@ -52,7 +52,7 @@ There are two ways of thinking about how the step function works. In one concept
 
 You might think you could detect this sort of flatline pattern just by looking for periods during which the voltage remains constant over a period of time. However, due to noise, the voltage may not be exactly constant. Also, it may go back and forth between the flatline value and non-flatlined values, as in this example:
 
-![Blocking Example 2](./images/Studio-Manual/Manual_Blocking1.png)
+![Blocking Example 2](./images/Studio-Manual/Manual_Blocking2.png)
 
 Thus, we use the following algorithm (originally developed by Jon Hansen for ERPSS):
 
