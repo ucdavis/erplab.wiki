@@ -12,7 +12,7 @@ The **Artifact Detection** panel is shown below. The popup menu at the top is us
 
 The threshold for rejection is specified in the **Threshold** box. In the example shown in the screenshot below, the moving window peak-to-peak amplitude will be measured from channel 30 between -200 and 795 ms in each epoch, and the epoch will be marked for rejection if this amplitude exceeds 100 µV.
 
-![GUI](./images/Studio-Manual/Panels_Delete_Artifacts.png)
+![GUI](./images/Studio-Manual/Panels_Artifact_Detection.png)
 
 *Setting Flags.* When an artifact is detected, the **reject** field of the **EEG** structure is updated (in the _EEG.reject.rejmanual_ and _EEG.reject.rejmanualE_ fields), and the artifact flags in the **EVENTLIST** is also updated. Flag 1 (the least significnt bit) is set for any artifact, but you can also choose to set additional flags in the **Mark flags** section of the panel. For example, you could set Flag 2 for any epochs that contain a blink in the VEOG channel, Flag 3 for any epochs that contain an eye movement in the HEOG channel, and Flag 4 for any epochs that contain large noise deflections in any channel. More than one flag can be set for a given epoch. The flags allow you to keep a count of the number of artifacts of each type. They can also be used in combination with [BINLISTER](ERPLAB-Studio:-BINLISTER-Overview) to create bins in which a given kind of artifact did or did not occur.
 

@@ -28,12 +28,12 @@ When averaging is complete, a table showing the lowest, highest, and median SME 
 
 > Information for scripting: The data quality metrics are stored in the ERPset as **ERP.dataquality**. The standard error of the mean for each time point is stored in **ERP.binerror**.
 
-### Custom settings for data quality parameters
+### Custom settings for data quality metrics
 
 By default, aSME is computed in a number of 100 ms windows. If you click the **Set DQ options…** button, you can change these time windows, add new time windows, and delete time windows.
 
-*Compute analytic standard deviation (aSD).* This option provides a measure of data quality that does not directly depend on the number of trials (whereas the SME factors in the number of trials being averaged together). The mean amplitude across a given time range is measured on each trial, and the SD of these values across trials is computed.
+**Compute analytic standard deviation (aSD).** This option provides a measure of data quality that does not directly depend on the number of trials (whereas the SME factors in the number of trials being averaged together). The mean amplitude across a given time range is measured on each trial, and the SD of these values across trials is computed.
 
-*Compute pointwise standard error of the mean (SEM).* This option controls whether the routine will compute the standard error of the mean (across all epochs, separately for each time point in each bin) along with the average. This standard error data will be saved in the **ERP.binerror** matrix in the ERPset. Note that the standard error may later be removed by certain processing steps (e.g., filtering, bin operations, averaging across ERPsets) because these steps render the previous standard error meaningless.
+**Compute pointwise standard error of the mean (SEM).** This option controls whether the routine will compute the standard error of the mean (across all epochs, separately for each time point in each bin) along with the average. This standard error data will be saved in the **ERP.binerror** matrix in the ERPset. Note that the standard error may later be removed by certain processing steps (e.g., filtering, bin operations, averaging across ERPsets) because these steps render the previous standard error meaningless.
 
-*Correcting for bias.* The analytic SD, SEM, and SME estimates exhibit a bias that varies with the number of trials: As the number of trials gets smaller, these estimates become progressively lower than the true value. We provide an option that corrects for this bias (Gurland & Tripathi, 1971). We recommend using this option, but it is off by default (to maintain backward compatibility with previous versions of ERPLAB that did not include this option). 
+**Correcting for bias.** The analytic SD, SEM, and SME estimates exhibit a bias that varies with the number of trials: As the number of trials gets smaller, these estimates become progressively lower than the true value. We provide an option that corrects for this bias (Gurland & Tripathi, 1971). We recommend using this option, but it is off by default (to maintain backward compatibility with previous versions of ERPLAB that did not include this option). 

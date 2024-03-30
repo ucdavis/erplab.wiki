@@ -1,4 +1,3 @@
-## Filtering Overview
 Filtering is a complex and often poorly understood and incorrectly used aspect of EEG and ERP processing, and ERPLAB is designed to make it easy for users to filter their data properly. For more information about how filters work, see Chapter 7 in [An Introduction to the Event-Related Potential Technique](https://mitpress.mit.edu/books/introduction-event-related-potential-technique-second-edition ) and Chapter 4 in [Applied Event-Related Potential Data Analysis](https://doi.org/10.18115/D5QG92 ).
 
 If you are using the ERPLAB Studio GUI, you will see a **Filtering** panel in both the EEG tab and the ERP tab. These panels are nearly identical, but there are a few small differences between filtering continuous EEG, epoched EEG, or averaged ERPs (as discussed below).

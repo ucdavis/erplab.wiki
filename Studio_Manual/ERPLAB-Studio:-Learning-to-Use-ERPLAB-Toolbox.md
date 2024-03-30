@@ -1,5 +1,3 @@
-## Learning to Use ERPLAB Studio
-
 For a detailed introduction to both the ERPLAB software and the concepts underlying ERP processing and analysis, see Steve Luck's book, [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92 ). It's available for free online, and it's filled with exercises using real data. The first edition was written for ERPLAB Classic, but by the time you are reading this there may be a newer edition for ERPLAB Studio.
 
 In addition, we recommend the following documents from the online ERPLAB documentation:

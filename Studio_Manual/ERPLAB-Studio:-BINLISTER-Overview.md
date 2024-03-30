@@ -1,5 +1,3 @@
-## BINLISTER Overview
-
 BINLISTER is a powerful and flexible routine for assigning events to bins (albeit a little slow). This page describes the general operation of BINLISTER, whether it is accessed from the **Assign Events to Bins** panel or a Matlab script.
 
 Each event in an [**EVENTLIST** structure](./ERPLAB-Studio:-EVENTLIST-Structure) contains a list of bins to which that event has been assigned. This typically starts out as an empty list. When you run the BINLISTER routine, the list of bins for each event is updated (except that the list remains empty for any events that are not assigned to a bin). At a subsequent step, you will extract EEG epochs surrounding each of the events that has been assigned to a bin, and the averaging routine will then be used to average together all of the epochs that have been assigned to a given bin. This is naturally a somewhat complicated process because of the variety of ways in which one might want to sort the epochs for averaging.
@@ -85,10 +83,12 @@ Nontarget- Red stimulus (target = green)
 ```
 
 ## Running BINLISTER
-Once you have created your bin descriptor file, you can run BINLISTER by going to the **Assign Events to Bins** panel, entering the name of the bin descriptor file, and clicking **Run**.
+Once you have created your bin descriptor file, you can run BINLISTER by going to the **Assign Events to Bins** panel, entering the name of the bin descriptor file, and clicking **Run**. Once BINLISTER has been run, the panel shows how many epochs have been assigned to each bin.
+
+![BINLISTER Panel](./images/Studio-Manual/Panels_BINLISTER.png)
 
 ### Advanced Options
-There is also an **Advanced** button that brings up the following window:
+There is an **Advanced** button that brings up the following window:
 
 ![Advanced BINLISTER](./images/Studio-Manual/Manual_BINLISTER_Advanced.png)
 

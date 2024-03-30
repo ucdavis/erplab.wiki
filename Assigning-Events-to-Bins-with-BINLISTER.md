@@ -1,4 +1,3 @@
-## Assigning Events to Bins with BINLISTER
 ## Overview of BINLISTER
 BINLISTER is a powerful and flexible routine for assigning events to bins.  For simple experiments with a 1:1 relationship between event codes and bins, the bin assignment can be accomplished when you [create the EventList](./Creating-An-EVENTLIST) (using the **Advanced** button). For most experiments, however, you will use BINLISTER to assign events to bins.
 

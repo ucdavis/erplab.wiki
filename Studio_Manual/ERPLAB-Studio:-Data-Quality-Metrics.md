@@ -1,8 +1,8 @@
 ## Overview
-Beginning in ERPLAB v8.0, ERPLAB contains multiple routines designed to allow users to quantify the quality of their data. This page provides a general overview of how these routines work together. Details of implementation are provided in the manual pages for the Averaging routine and the Grand Averaging routine. Here, we provide the big picture.
+ERPLAB contains multiple routines designed to allow users to quantify the quality of their data. This page provides a general overview of how these routines work together. Details of implementation are provided in the manual pages for the **Compute Averaged ERPs** panel and the **Average Across ERPsets** panel. Here, we provide the big picture.
 
 ### Continuous EEG Data Quality Metrics
-Most of this page is devoted to data quality metrics that focus on the quality of amplitude and latency values obtained from averaged ERP waveforms. However, we also provide a Spectral Data Quality routine for continuous EEG that can give you coarse information about the amount of power in different frequency bands (e.g., line noise at 50 or 60 Hz).
+Most of this page is devoted to data quality metrics that focus on the quality of amplitude and latency values obtained from averaged ERP waveforms. However, we also provide a [**Spectral Data Quality**](./ERPLAB-Studio:-Spectral-Data-Quality) routine for continuous EEG that can give you coarse information about the amount of power in different frequency bands (e.g., line noise at 50 or 60 Hz).
 
 ### ERP Data Quality Metrics
 At present, we directly support four classes of metrics of data quality that are automatically computed at the time of averaging and stored in the ERPset. You can also compute and view these metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). Here are the metrics:
@@ -36,28 +36,30 @@ We encourage you to report the aggregated SME values in your publications (and p
 
 ## Computing the ERP data quality metrics
 ### Computing data quality metrics for a single subject
-In many cases, these metrics of data quality will be automatically computed at the time of averaging (as described in the Data Quality section of the manual page for the Averaging routine. By default, the averaging routine will save the data quality values in the dataquality field of an ERPset (ERP.dataquality). 
+In many cases, these metrics of data quality will be automatically computed at the time of averaging (as described in the Data Quality section of the manual page for the **Compute Averaged ERPs** panel). By default, the averaging routine will save the data quality values in the dataquality field of an ERPset (ERP.dataquality). 
 
 In other cases, you may write your own script that computes these metrics (especially for bSME), and then your script will save them to the dataquality field. The structure of this field will be described below. Example scripts and test data are [available here](https://doi.org/10.18115/D58G91 ). You can also invent your own metrics of data quality and store them in the dataquality field.
 
 ### Computing ERP data quality metrics for a group of subjects in a Grand Average
-The data quality values can be aggregated across the individual participants in a group using the Grand Average tool. The simplest way to do this is just to average a given data quality value across participants. However, it is often better to aggregate the single-participant values using the root mean square (RMS) of the values. When the RMS is used instead of the average, the result is more directly related to the effect of noise on your effect sizes and statistical power. See our paper for details.
+The data quality values can be aggregated across the individual participants in a group using the **Average Across ERPsets** panel. The simplest way to do this is just to average a given data quality metric across participants. However, it is often better to aggregate the single-participant values using the root mean square (RMS) of the values. When the RMS is used instead of the average, the result is more directly related to the effect of noise on your effect sizes and statistical power. See our paper for details.
 
-When you use the Grand Average tool to aggregate across participants, the data quality values are simply stored in the ERP.dataquality field of the grand average ERPset. You can view and save them using the same methods used for the ERP.dataquality field of a single-participant ERPset.
+When you use the **Average Across ERPsets** panel to aggregate across participants, the data quality values are simply stored in the ERP.dataquality field of the grand average ERPset. You can view and save them using the same methods used for the ERP.dataquality field of a single-participant ERPset.
 
 ## Viewing and saving the ERP data quality measures
 We provide several ways of accessing, viewing, and saving the resultant data quality measures for an ERPset.
-1. **Summary information** is presented in the Matlab Command Window when an averaged ERP is created. This includes the median, minimum, and maximum aSME values. This information can be viewed later by looking in the **Data Quality Metrics** panel in ERPLAB Studio or by selecting **ERPLAB > Data Quality options > Summarize** in ERPLAB Classic.
+1. **Summary information** is presented in a table when an averaged ERP is created. This includes the median, minimum, and maximum aSME values. This information can be viewed later by looking in the **Data Quality Metrics** panel.
 
-2. **Data Quality Table** ERPLAB can produce a window with a table showing all the data quality values. You can access this from ERPLAB Studio by going to the **View Data Quality Metrics** panel in the ERP tab and clicking **Show in a table**. You can access it from ERPLAB Classic using **ERPLAB > Data Quality viewing > Show Data Quality values in a table**. 
+2. **Data Quality Table** ERPLAB can produce a window with a table showing all the data quality values. You can access this from ERPLAB Studio by going to the **View Data Quality Metrics** panel in the ERP tab and clicking **Show in a table**. 
 
-![Data Quality Table](https://user-images.githubusercontent.com/5137405/78285997-9da65080-74d5-11ea-90d2-acebb02842c1.png)
+![Data Quality Table](./images/Studio-Manual/Manual_Data_Quality_Table.png)
 
-3. **Scripting** you can access the data quality information programmatically in ERP.dataquality. See [ERP.dataquality details here](https://github.com/lucklab/erplab/wiki/Data-Quality-Measures---advanced).
+You can more easily detect problematic values by selecting the **Color heatmap** option or the **Outliers** option. Outliers are defined as channels whose values are more than N standard deviations away from the mean across channels for a particular Time Window (where N is entered in the **Std from mean** box).
 
-You can also compute the data quality information from an epoched EEGset without averaging. This is accomplished using the Compute Data Quality Metrics panel in the EEG tab of ERPLAB Studio and using **ERPLAB > Compute Data Quality Metrics (without averaging)** in ERPLAB Classic.
+![Data Quality Table](./images/Studio-Manual/Manual_Data_Quality_Table_Outliers.png)
+
+3. **Scripting** you can access the data quality information from a script by accessing the ERP.dataquality data structure. See [ERP.dataquality details here](./Data-Quality-Measures---advanced).
 
 ### Saving Data Quality measures to file
 The Data Quality measures can also be saved to a Matlab binary file, or to an Excel-compatible spreadsheet for viewing or further analysis.
 
-Note that the above **Data Quality Table** interface has options to save data to file. 
+Note that the above **Data Quality Table** interface has options to save the values in a file.
