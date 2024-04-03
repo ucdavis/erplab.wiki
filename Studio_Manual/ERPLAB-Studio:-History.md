@@ -4,4 +4,4 @@ As shown in the screenshot, there is a separate history for the **Current sessio
 
 The history for an EEGset or ERPset shows the sequence of commands that was used in each processing step leading to the creation of that EEGset/ERPset. You can get this same information by typing **EEG.history** or **ERP.history** in the Command window. The history for the current sessions shows the sequence of commands that has been performed since ERPLAB Studio was launched. You can get this same information by typing **eegh** or **erph** in the Command window.
 
-![Assign Events to Bins](./Images-Panels/18_History.png)
+![Assign Events to Bins](./Studio_Manual/Images-Panels/18_History.png)

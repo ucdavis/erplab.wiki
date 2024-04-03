@@ -2,4 +2,4 @@ The **Spectral Data Quality** panel allows you to estimate the amount of power w
 
 For details, see the [Manual Page](./ERPLAB-Studio:-Spectral-Data-Quality).
 
-![Spectral Data Quality](./Images-Panels/13_Spectral_Data_Quality.png)
+![Spectral Data Quality](./Studio_Manual/Images-Panels/13_Spectral_Data_Quality.png)

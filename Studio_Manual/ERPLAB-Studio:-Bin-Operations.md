@@ -6,4 +6,4 @@ You enter equations for computing each bin in the text area near the top of the 
 
 You must select one of two modes: **Modify Existing dataset** or **Create New dataset**. Be very careful if using **Modify Existing dataset** to change the contents of an existing channel; this mode is most suitable for adding one or more channels to the existing channels.
 
-![Bin Operations](./Images-Panels/23_Bin_Operations.png)
+![Bin Operations](./Studio_Manual/Images-Panels/23_Bin_Operations.png)

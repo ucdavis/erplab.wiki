@@ -1,6 +1,6 @@
 The **Delete Time Segments** panel allows you to delete the EEG during break periods, which is a useful step prior to ICA (see Chapter 9 in [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92)). A break is defined as a long period of time without any event codes, as specified in the **Time Threshold** box. In the example shown in the screenshot, a break would be defined as a period of 7000 ms or longer without an event code. A boundary event code (-99) is inserted into the EEGset where the EEG was deleted.
 
-![Delete Time Segments](./Images-Panels/6_Delete_Time_Segments.jpg)
+![Delete Time Segments](./Studio_Manual/Images-Panels/6_Delete_Time_Segments.jpg)
 
 You will typically want to retain some period of time after the last event code at the beginning of the break and before the first event code at the end of the break. This is accomplished by putting times in the **Buffer after eventcode** and **Buffer before eventcode** boxes, respectively. In the example shown in the screenshot, 1000 ms of EEG would be retained following the last event code before a break, and 2000 ms of EEG would be retained before the first event code after a break. The segment of EEG between these periods would then be deleted. 
 

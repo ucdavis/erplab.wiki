@@ -1,6 +1,6 @@
 The **Average Across ERPsets (Grand Average)** panel is used to average together the ERPsets that are selected in the **ERPsets** panel. That is, the average across the selected ERPsets is computed for each bin. The most common use for this is to create a grand average across subjects. It can also be used to average across ERPsets for a single participant (e.g., ERPsets for different sessions). This routine can be used only if all of the ERPsets being averaged together contain the same number of bins, channels, and sample points.
 
-![Average Across ERPsets](./Images-Panels/24_Average_Across_ERPsets.png)
+![Average Across ERPsets](./Studio_Manual/Images-Panels/24_Average_Across_ERPsets.png)
 
 Ordinarily, each ERPset being averaged together receives equally weighting in the average that is created by this routine. That is, the ERP waveforms in the separate ERPsets are simply summed together and then divided by the number of ERPsets. However, there is an option for averaging in a manner that is weighted by the number of trials that contributed to each average (a "weighted average"). Imagine, for example, that you were averaging together two sessions from a given subject, with each session stored in a separate ERPset, and bin 1 contained 10 trials in the first session and 90 trials in the second session. If you enable weighted averaging, the average of bin 1 would be calculated as 10 times the waveform from session one plus 90 times the waveform from session two, and then divided by the total number of trials (10+90). This gives each trial equal weight in the final average.
 
@@ -18,6 +18,6 @@ If data quality metrics such as the standardized measurement error were computed
 
 The process of aggregating values across ERPsets can be customized by selecting custom combo and clicking the **Set custom DQ combo** button, which brings up the window shown in the screenshot below. This window shows the existing data quality measures in the input ERPsets (upper left) and lists the methods than can be used to combine them for the output ERPset (upper right). You simply select a measure and a combination method and then click the **Add this** button.
 
-![Grand Average Data Quality](./Images-Panels/25_Grand_Average_DQ.png)
+![Grand Average Data Quality](./Studio_Manual/Images-Panels/25_Grand_Average_DQ.png)
 
 The simplest way to combine data quality metrics is to simply take the mean of the values across the input ERPsets (**Pool ERPSETs: mean GrandAvg combine**). In many cases, however, it is better to combine them by taking the Root Mean Square (RMS) of the values (**Pool ERPSETs: RMS GrandAvg combine**). Using RMS rather than the mean gives you a better idea of how the single-participant data quality will impact the variability in your amplitude or latency measurements across participants, your effect sizes, and your statistical power (see our [original paper describing the standardized measurement error](https://doi.org/10.1111/psyp.13793)).

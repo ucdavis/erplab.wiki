@@ -8,7 +8,7 @@ Note that, although you can have different numbers of bins in the ERPsets that a
 
 If you click the **Advanced** button, you will see the window shown below.
 
-![Append ERPsets Advanced](./Images-Panels/26_Append_ERPsets_Advanced.png) 
+![Append ERPsets Advanced](./Studio_Manual/Images-Panels/26_Append_ERPsets_Advanced.png) 
 
 This window gives you two ways to indicate which ERPsets should be appended together (which are controlled by the options on the left side of the window). First, you can select the ERPsets by specifying their indexes from the **ERPsets** panel (e.g., specifying "1:3" to append the first 3 ERPsets in the **ERPsets** panel). Second, you can provide a list of filenames if the ERPsets have been stored on disk. For this latter option, you can store the list of filenames in a text file so that you don't have to type them in every time.
 

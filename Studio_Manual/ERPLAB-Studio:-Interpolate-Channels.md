@@ -1,6 +1,6 @@
 The **Interpolate Channels** panel allows you to interpolate bad channels using a spherical spline algorithm (recommended for datasets containing approximately 25 or more channels) or an inverse distance algorithm (recommended for datasets containing less than approximately 25 channels). 
 
-![Interpolation Panel](./Images-Panels/4_interpolation.jpg)
+![Interpolation Panel](./Studio_Manual/Images-Panels/4_interpolation.jpg)
 
 You specify which channel(s) should be interpolated by listing the channel number(s) in the **Interpolated chan** box. If you want to use a subset of the other channels to compute the interpolated values, selected the **Ignored chans** option and list the to-be-ignored channels in the corresponding box. This is often used to exclude channels that have a different reference from the to-be-interpolated channels (e.g., to exclude bipolar EOG channels).
 

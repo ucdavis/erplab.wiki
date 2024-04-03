@@ -1,8 +1,8 @@
-The **Create Artificial ERP Waveform** panel is used to create artificial ERP waveforms, primarily to examine the distortion produced by filtering (see [this page](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox) and [this paper](http://doi.org/10.1111/psyp.14531) for details of how to use this tool in the process of evaluating filters).
+./Studio_Manual/Images-PanelsThe **Create Artificial ERP Waveform** panel is used to create artificial ERP waveforms, primarily to examine the distortion produced by filtering (see [this page](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox) and [this paper](http://doi.org/10.1111/psyp.14531) for details of how to use this tool in the process of evaluating filters).
 
 When you create a waveform, it is plotted at the top of the panel. As shown in the screenshot, you can overlay the artificial waveform and the waveform from a specific channel in bin in an ERPset by selecting **Compare with Real Data**.
 
-![Create Artificial ERP Waveform](./Images-Panels/34_Create_Artificial_ERP_Waveform_3.png
+![Create Artificial ERP Waveform](./Studio_Manual/Images-Panels/34_Create_Artificial_ERP_Waveform_3.png
 ) 
 
 If you are comparing with real data, the timing parameters of the artificial data (e.g., sampling rate, epoch length) are matched to the properties of the ERPset.
@@ -12,7 +12,7 @@ As shown in the screenshot below, the basic waveform can be one of three options
 - Impulse. This function contains a value of the specified peak amplitude at the specified latency and a value of zero at all other time points.
 - Boxcar. This function contains a value of the specified peak amplitude from the specified onset time to the specified offset time, and a value of zero at all other time points.
 
-![Basic Function for Simulation](./Images-Panels/32_Create_Artificial_ERP_Waveform_2.png)
+![Basic Function for Simulation](./Studio_Manual/Images-Panels/32_Create_Artificial_ERP_Waveform_2.png)
 
 You can add noise to the function by checking one of these options:
 - Sinusoidal. This adds a sinusoidal waveform of the specified frequency to the function, with a random phase offset.

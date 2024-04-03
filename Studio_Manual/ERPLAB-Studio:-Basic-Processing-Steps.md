@@ -1,6 +1,6 @@
 This page provides an outline of the typical sequence of operations for analyzing an ERP experiment using ERPLAB Studio. You can find a more detailed discussion of the sequence of processing steps in ([Appendix 3 of Applied ERP Data Analysis](https://socialsci.libretexts.org/Bookshelves/Psychology/Biological_Psychology/Applied_Event-Related_Potential_Data_Analysis_(Luck)/14%3A_Appendix_3%3A_Example_Processing_Pipeline).
 
-Make sure you have read  our document on [Important Background Concepts and Data Structures](./Important-Background-Concepts-and-Data-Structures) before reading this page.
+Make sure you have read our document on [Important Background Concepts and Data Structures](./Important-Background-Concepts-and-Data-Structures) before reading this page.
 
 ### Processing Steps in the EEG Tab
 

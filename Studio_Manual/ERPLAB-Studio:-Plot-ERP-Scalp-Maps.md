@@ -1,7 +1,7 @@
 The **Plot Scalp Maps** panel in the **ERP** tab allows you to plot topographic maps of ERP data. This routine allows you to plot the data from one or more time period for a selected set of bins from the ERPset(s) that have been selected in the **ERPsets** panel. If multiple ERPsets are selected, a separate window will be created for each ERPset that shows the scalp maps from that ERPset. The panel is shown below, along with an example of the output (taken from the unrelated-minus-related difference wave in the [ERP CORE N400 experiment](https://doi.org/10.1016/j.neuroimage.2020.117465)).
 
-![Plot Scalp Maps](./Images-Panels/8b_Plot_Scalp_Maps.png) 
-![Plotted Scalp Maps](./Images-Panels/8c_Plot_Scalp_Maps_Example.png) 
+![Plot Scalp Maps](./Studio_Manual/Images-Panels/8b_Plot_Scalp_Maps.png) 
+![Plotted Scalp Maps](./Studio_Manual/Images-Panels/8c_Plot_Scalp_Maps_Example.png) 
 
 To plot a set of topographic maps, you start by selecting what kinds of values to plot.  The options are:
 

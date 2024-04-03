@@ -1,6 +1,6 @@
-The **Plot Settings** panel in the EEG tab controls how EEGsets are displayed in the plot area. You can tell it to plot the EEG data (**Display chans**) and/or the ICA component activations (**Display ICs**—available only if ICA weights are present in the EEGset).
+./Studio_Manual/Images-PanelsThe **Plot Settings** panel in the EEG tab controls how EEGsets are displayed in the plot area. You can tell it to plot the EEG data (**Display chans**) and/or the ICA component activations (**Display ICs**—available only if ICA weights are present in the EEGset).
 
-![EEG Plot Settingsl](./Images-Panels/2_EEG_Plot_Settings.jpg)
+![EEG Plot Settingsl](./Studio_Manual/Images-Panels/2_EEG_Plot_Settings.jpg)
 
 If the EEGset contains continuous EEG data, you can control the time period being displayed at a given moment (e.g., 5 seconds). If the EEGset contains epoched EEG data, you can instead control the number of epochs being displayed (e.g., 5 epochs).
 
@@ -10,7 +10,7 @@ The **Events** option controls whether the event codes will be shown.
 
 The **Stack** option overlays all the waveforms, which is useful for seeing blinks and other interesting features of the data (see screenshot). 
 
-![Stacked EEG](./Images-Panels/Stacked_EEG.jpg)
+![Stacked EEG](./Studio_Manual/Images-Panels/Stacked_EEG.jpg)
 
 The **Norm** option normalizes each channel before plotting it (i.e., makes each channel extend over approximately the same vertical range). This can be helpful for seeing signals that are very small in some channels. 
 
