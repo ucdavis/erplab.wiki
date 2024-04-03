@@ -1,6 +1,6 @@
 The **Append ERPsets** panel is used to concatenate multiple ERPsets into a single ERPset. When you append multiple ERPsets together, the bins from the first ERPset retain their original numbers (e.g., bin 1, bin 2, etc.), and the bins from the additional ERPsets are added onto the end. For example, if the first ERPset has 3 bins and the second ERPset has 2 bins, bins 1-3 in the new ERPset will be bins 1-3 from the first ERPset, and bins 4-5 in the new ERPset will be bins 1-2 from the second ERPset.
 
-![Append ERPsets](./Images-Panels/26_Append_ERPsets.png) 
+![Append ERPsets](./Studio_Manual/Images-Panels/26_Append_ERPsets.png) 
 
 Note that, although you can have different numbers of bins in the ERPsets that are being combined, factors such as the sampling rate and epoch must be identical for the original ERPsets.
 
