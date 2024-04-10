@@ -10,7 +10,7 @@ The **Events** option controls whether the event codes will be shown.
 
 The **Stack** option overlays all the waveforms, which is useful for seeing blinks and other interesting features of the data (see screenshot). 
 
-![Stacked EEG](./Studio_Manual/Images-Panels/Stacked_EEG.jpg)
+![Stacked EEG](./Studio_Manual/Images-Panels/3_Stacked_EEG.jpg)
 
 The **Norm** option normalizes each channel before plotting it (i.e., makes each channel extend over approximately the same vertical range). This can be helpful for seeing signals that are very small in some channels. 
 
