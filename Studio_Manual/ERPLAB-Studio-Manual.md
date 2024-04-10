@@ -22,7 +22,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Important Background Concepts and Data Structures](./Important-Background-Concepts-and-Data-Structures)
 - [Using EEGLAB and ERPLAB Classic in Conjunction with ERPLAB Studio](./ERPLAB-Studio:-Combining-ERPLAB-Classic-and-ERPLAB-Studio)
 
-###General Information
+### General Information
 
 - [Scripting](./ERPLAB-Studio:-Scripting-Guide)
 - [Boundary Events and Disabled Events](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)
