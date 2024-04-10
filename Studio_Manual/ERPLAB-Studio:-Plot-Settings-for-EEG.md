@@ -1,4 +1,4 @@
-./Studio_Manual/Images-PanelsThe **Plot Settings** panel in the EEG tab controls how EEGsets are displayed in the plot area. You can tell it to plot the EEG data (**Display chans**) and/or the ICA component activations (**Display ICs**—available only if ICA weights are present in the EEGset).
+The **Plot Settings** panel in the EEG tab controls how EEGsets are displayed in the plot area. You can tell it to plot the EEG data (**Display chans**) and/or the ICA component activations (**Display ICs**—available only if ICA weights are present in the EEGset).
 
 ![EEG Plot Settingsl](./Studio_Manual/Images-Panels/2_EEG_Plot_Settings.jpg)
 
