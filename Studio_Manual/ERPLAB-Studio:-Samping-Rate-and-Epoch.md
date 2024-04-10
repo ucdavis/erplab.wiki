@@ -1,6 +1,6 @@
 The **Sampling Rate & Epoch** panel allows to you view and modify the sampling rate and the epoch length for ERPsets or EEGsets.
 
-![Sampling Rate and Epoch](./Studio_Manual/Images-Panels/21_Sampling_rate.png) 
+![Sampling Rate and Epoch](./Studio_Manual/Images-Panels/21_Sampling_Rate.png) 
 
 Changing the sampling rate is accomplished using EEGLAB’s **resampling** routine, which applies an antialiasing filter at half the new sampling rate before doing the resampling (see the [EEGLAB Wiki](https://eeglab.org/tutorials/05_Preprocess/resampling.html) for details). You can even increase the sampling rate, but this involves./Studio_Manual/Images-Panels interpolation and should therefore be used with caution.
 
