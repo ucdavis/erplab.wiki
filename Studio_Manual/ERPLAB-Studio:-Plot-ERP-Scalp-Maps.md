@@ -5,15 +5,15 @@ The **Plot Scalp Maps** panel in the **ERP** tab allows you to plot topographic 
 
 To plot a set of topographic maps, you start by selecting what kinds of values to plot.  The options are:
 
-Instantaneous amplitude- The amplitude at a single time point (e.g., 300 ms)
+- Instantaneous amplitude- The amplitude at a single time point (e.g., 300 ms)
 
-Mean amplitude between two fixed latencies- The mean voltage in a time period (e.g., 300-500 ms)
+- Mean amplitude between two fixed latencies- The mean voltage in a time period (e.g., 300-500 ms)
 
-Instantaneous amplitude Laplacian- Instantaneous amplitude of the surface Laplacian
+- Instantaneous amplitude Laplacian- Instantaneous amplitude of the surface Laplacian
 
-Mean amplitude between two fixed latencies-  Mean amplitude of the surface Laplacian
+- Mean amplitude between two fixed latencies-  Mean amplitude of the surface Laplacian
 
-Root mean square value- This is the RMS of the voltage values over the specified time range
+- Root mean square value- This is the RMS of the voltage values over the specified time range
 
 For instantaneous amplitude, you provide a set of one or more latencies in the Latency text box (e.g., "100 150 200 250 300" or equivalently "100:50:300").  For mean or RMS amplitude, you provide one or more sets of time periods.  For example, you would specify **300 500** to plot the scalp distribution of the mean voltage between 300 and 500 ms.  You can also specify multiple time periods, separated by semicolons (e.g., "200 300 ; 300 400; 400 500" to plot maps of mean amplitude from 200-300, 300-400, and 400-500).
 
