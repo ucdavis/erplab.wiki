@@ -10,10 +10,10 @@ If you are new to ERPLAB, please go through the [ERPLAB Studio Tutorial](./Studi
 
 If you run into problems using ERPLAB Studio, please see our [Troubleshooting and Frequently Asked Questions](./Troubleshooting-and-Frequently-Asked-Questions) page. If you have questions about using the software or comments of general interest, please post them to the [ERPLAB email List](https://github.com/ucdavis/erplab/wiki/ERPLAB-email-list). To report bugs, please send an email to erplab-bugreports@ucdavis.edu (including as much detail as possible so that we can reproduce the problem).
 
-## Table of Contents
+### Table of Contents
 ---
 
-### Essential Background Information
+*Essential Background Information*
 
 - [Installation Information](./Installation)
 - [Release Notes For This Version](https://github.com/ucdavis/erplab/releases)
@@ -22,7 +22,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Important Background Concepts and Data Structures](./Important-Background-Concepts-and-Data-Structures)
 - [Using EEGLAB and ERPLAB Classic in Conjunction with ERPLAB Studio](./ERPLAB-Studio:-Combining-ERPLAB-Classic-and-ERPLAB-Studio)
 
-### General Information
+*General Information*
 
 - [Scripting](./ERPLAB-Studio:-Scripting-Guide)
 - [Boundary Events and Disabled Events](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)
@@ -33,8 +33,8 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [BINLISTER Overview](./ERPLAB-Studio:-BINLISTER-Overview)
 - [Artifact Correction and Rejection](./ERPLAB-Studio:-Artifact-Correction-and-Rejection)
 	- [Artifact Correction with ICA](./ERPLAB-Studio:-Artifact-Correction-with-ICA)
-	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio:-Artifact-Rejection-in-Continuous-EEG)
-	- [Artifact Detection in Epoched EEG](./ERPLAB-Studio:-Artifact-Detection-in-Epoched-EEG)
+	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio/-Artifact-Rejection-in-Continuous-EEG)
+	- [Artifact Detection in Epoched EEG](./ERPLAB-Studio/-Artifact-Detection-in-Epoched-EEG)
 - [ERP Bin Operations](./ERP-Bin-Operations)
 - [EEG and ERP Channel Operations](./EEG-and-ERP-Channel-Operations)
 - [Behavioral Analyses](./Behavioral-Analyses)
@@ -42,7 +42,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Timing Details](./Timing-Details)
 - [Selecting Optimal Filters](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox)
 
-### Panels for Importing, Loading, and Plotting EEG and ERP Data
+**Panels for Importing, Loading, and Plotting EEG and ERP Data**
 
 - [EEGsets](./ERPLAB-Studio-Panels:-EEGsets)
 - [ERPsets](./ERPLAB-Studio:-ERPsets)
@@ -53,11 +53,11 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Plotting Options Popup Menu](./ERPLAB-Studio:-Plotting-Options-Popup-Menu)
 - [Plot ERP Scalp Maps](./ERPLAB-Studio:-Plot-ERP-Scalp-Maps)
 
-### EEG Processing Panels
+**EEG Processing Panels**
 
 - [Edit/Delete Channels & Locations](./ERPLAB-Studio:-Edit-Channels)
 - [Interpolate Channels](./ERPLAB-Studio:-Interpolate-Channels)
-- Channel Operations
+- [Channel Operations](./ERPLAB-Studio:-Channel-Operations)
 - [EEG & Bin Information](./ERPLAB-Studio:-EEG-and-Bin-Information)
 - [Sampling Rate & Epoch](./ERPLAB-Studio:-Samping-Rate-and-Epoch)
 - [EventList](./ERPLAB-Studio:-EventList)
@@ -80,10 +80,10 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - EEG Utilities
 - [History](./ERPLAB-Studio:-History)
 
-### ERP Processing Panels
+**ERP Processing Panels**
 
 - [Edit/Delete Channels & Locations](./ERPLAB-Studio:-Edit-Channels)
-- Channel Operations
+- [Channel Operations](./ERPLAB-Studio:-Channel-Operations)
 - [ERP & Bin Information](./ERPLAB-Studio:-ERP-and-Bin-Information)
 - [Sampling Rate & Epoch](./ERPLAB-Studio:-Samping-Rate-and-Epoch)
 - [Bin Operations](./ERPLAB-Studio:-Bin-Operations)
