@@ -4,7 +4,7 @@ This tutorial uses data from 6 subjects from the N400 paradigm in the [ERP CORE]
 
 The figure below (from [Advanced ERP Data Analysis](https://doi.org/10.18115/D5QG92))shows the design of the N400 experiment and the grand average ERP waveforms from the CPz electrode site. The experiment involved a sequence of trials, each of which consisted of a prime word followed by a target word. The participants’ task was to press one of two buttons on each trial to indicate whether the target was semantically *related* or semantically *unrelated* to the preceding prime word. For example, they would press the related button for CHAIR preceded by TABLE and the *unrelated* button for SPIDER preceded by RAKE. Additional methodological details can be found in the original [ERP CORE](https://doi.org/10.1016/j.neuroimage.2020.117465) journal article.
 
-![Example Experiment](./Images_Part_1_Background/2a-Example_Experiment.png)
+![Example Experiment](./Studio_Tutorial/Images_Part_1_Background/2a-Example_Experiment.png)
 
 Many studies have shown that a word will elicit a larger N400 component if it is semantically unrelated to the preceding word. This is exactly what was found in the present experiment. Panel B of the figure above shows that the ERP waveform for target words that were related or unrelated to the preceding prime word. As in previous research, the voltage was more negative from ~200-600 ms for the unrelated targets than for the related targets (but the overall waveform was positive because of other ERP components during that time period). This can also be visualized in Panel C, which shows the unrelated-minus-related difference wave. Note that the shaded area around the waveform shows the standard error of the mean at each time point.
 
@@ -28,5 +28,5 @@ The table below lists the event codes for the N400 experiment. An event code was
 
 You can see these event codes in the screenshot below, which shows a 5-second period of EEG data. Event code 121 (a prime from list 1 that will be followed by an unrelated target) is followed by event code 221 (a target from list 2 that was preceded by an unrelated prime) and then by event code 201 (a correct response).
 
-![Event Codes](./Images_Part_1_Background/2-Event_Codes.png)
+![Event Codes](./Studio_Tutorial/Images_Part_1_Background/2-Event_Codes.png)
 

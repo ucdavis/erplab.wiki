@@ -4,10 +4,10 @@ Let’s start by creating a new channel that is the average of the Cz, CPz, and 
 
 Type the following equation into the first line in the text box at the top of the panel: `ch31 = (ch21+ch14+ch13)/3 label CP_Cluster` (see screenshot). This equation says that channel 31 in the ERPset should be computed by taking the average of channels 21, 14, and 13 (which correspond to Cz, CPz, and Pz, as you can see in the **Bin & Channel Selection** panel). We’re naming this new channel **CP_Cluster**. The ERPset currently has channels 1-30, and this operation will add a new channel 31 to this ERPset (because we have the **Modify Existing ERPset** option set). Note that the channels need to be in ascending order; you would get an error message if you tried to create channel 32 before creating channel 31.
 
-![Channel Operations](./Images_Part_3_ERP/20-Channel-Operations.jpg)  
+![Channel Operations](./Studio_Tutorial/Images_Part_3_ERP/20-Channel-Operations.jpg)  
 
 Click **Run** to add the new channel to the **grand_filt ERPset**. To view the new channel, go to the **Bin & Channel Selection** panel and select channels 13, 14, 21, and 31 (and then click **Apply**). You probably won’t see the new channel, because it’s not defined in the custom grid layout. Let’s go back to the default layout by going to **Plot Settings** and selecting **Default** in the **Grid Layout** section. When you click **Apply**, you should see the four selected channels as shown in the screenshot below. There is no standard error or SME information for the new channel (but we could get this information by making the cluster channel in each EEGset prior to averaging).
 
-![CP Cluster](./Images_Part_3_ERP/19-CP-Cluster.jpg)   
+![CP Cluster](./Studio_Tutorial/Images_Part_3_ERP/19-CP-Cluster.jpg)   
 
 See the [manual page on **Channel Operations**](./EEG-and-ERP-Channel-Operations) for a detailed description of the different kinds of equations that can be applied using this tool.

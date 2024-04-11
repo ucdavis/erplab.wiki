@@ -6,7 +6,7 @@ Delays may also occur for stimuli in other modalities. The delay should be measu
 
 Once you have measured the delay, you can use the **Shift Event Codes** panel to shift the stimulus event codes by that amount of time. In the **Event codes** text box, you simply list the event codes to be shifted. Typically, you would shift the stimulus event codes but not the response event codes. In the ERP CORE N400 experiment, for example, we would shift event codes 111, 112, 121, 122, 201,  202, 211, and 212 (the stimulus event codes) but not codes 221 and 222 (the response event codes).
 
-![ERPsets Panel](./Images_Part_4_Other/1-Shift-Event-Codes.png)  
+![ERPsets Panel](./Studio_Tutorial/Images_Part_4_Other/1-Shift-Event-Codes.png)  
 
 You use the **Timeshift** text box to indicate the amount of time that the codes should be shifted (in milliseconds). A positive value shifts the event codes later in time (rightward), and a negative value shifts the event codes earlier in time (leftward). In the ERP CORE N400 experiment, for example, the stimuli appeared on the monitor 26 ms after the event code. We therefore shifted the event codes +26 ms later so that they occurred at the actual time of the stimulus after being shifted. [This shifting was already performed in the files we have been using for this tutorial.]
 

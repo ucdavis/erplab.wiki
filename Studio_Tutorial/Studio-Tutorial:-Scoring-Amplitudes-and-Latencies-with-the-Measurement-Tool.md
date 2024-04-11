@@ -6,11 +6,11 @@ Restarting ERPLAB Studio will clear out the EEGsets and ERPsets, but it doesn’
 
 Now go to the **ERPsets** panel and load the ERPsets for the six participants in the tutorial dataset (1_N400, 6_N400, 7_N400, 12_N400, 15_N400, 16_N400). Once they have loaded, select all six ERPsets by shift-clicking, option-clicking, control-clicking, or whatever works in your operating system. 
 
-![ERPsets Panel](./Images_Part_3_ERP/30-ERPsets-Panel.png) 
+![ERPsets Panel](./Studio_Tutorial/Images_Part_3_ERP/30-ERPsets-Panel.png) 
 
 Now go to the **Measurement Tool** panel and set it up as shown in the screenshot below. The measurement **Type** will be **Mean amplitude between two fixed latencies**. We’re going to measure from all six ERPsets, so **ERPset** should be set to **1:6**. We’re going to measure from the target stimuli that were related and unrelated to the preceding prime stimuli. If you click the **Browse** button on the **Bin** line, you will see that these are bins 3 and 4, so set the **Bin** box to **3 4**. 
 
-![Measurement Tool](./Images_Part_3_ERP/31-Measurement-Tool.jpg)  
+![Measurement Tool](./Studio_Tutorial/Images_Part_3_ERP/31-Measurement-Tool.jpg)  
 
 We are going to measure from the Cz, CPz, and Pz channels. You can select these channels by clicking **Browse** on the **Channel** line. That will give you channels 13, 14, and 21 (corresponding to Pz, CPz, and Cz, respectively). But let’s order them from front to back, so put **24 14 13** in the **Channel** box. 
 

@@ -12,13 +12,13 @@ Let’s start by restoring ERPLAB Studio to its default configuration. From the 
 
 Now go to the **EEGsets** panel, click **Load**, and select **6_MMN.set**. Then go to the **Plot Settings** panel and set the **Time Range** to **20**. You should now see something like the screenshot below, with huge artifacts during the first 20 seconds. Scroll through the data, and you will see that there are large low-frequency drifts throughout the recording.
 
-![Original MMN Data](./Images_Part_2_ICA_and_Interpolation/1-Original_MMN_Data.png)
+![Original MMN Data](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/1-Original_MMN_Data.png)
 
 ## Step 3: Applying a Mild Filter
 
 We’re now going to apply a mild bandpass filter to the data by going to the **Filtering** panel and setting a high-pass cutoff of 0.1 Hz and a low-pass cutoff of 30 Hz (as shown in the screenshot). Save the new EEGset with the name **6_MMN_filt**.
 
-![Filtering](./Images_Part_2_ICA_and_Interpolation/2-Filtering.jpg) 
+![Filtering](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/2-Filtering.jpg) 
 
 You should see that there is still quite a bit of artifact in the first 20 seconds of the filtered data, but you will see much less drifting if you scroll through the data. You will see a lot of blinks in the FP1 and VEOG_lower channels. These extend outside the plotting area, and you can see them better if you go to **Plot Settings** and change the Buffer at top & bottom from **100** to **200**. 
 
@@ -37,7 +37,7 @@ To implement these subtractions, go to the **Channel Operations** panel, make su
 `**ch32 = ch31 - ch15 label VEOG-bipolar**
 **ch33 = ch30 - ch29 label HEOG-bipolar**`
 
-![Channel Operations](./Images_Part_2_ICA_and_Interpolation/3-Channel_Operations.png)  
+![Channel Operations](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/3-Channel_Operations.png)  
 
 Click **Run**. You should now see the new bipolar VEOG and HEOG signals at the bottom of the plot window.
 
@@ -55,11 +55,11 @@ To solve this conundrum, we use a trick: We create a special filtered version of
 
 To implement this process, make sure that **6_MMN_filt_bipolar** is selected in the **EEGsets** panel, go to the **Filtering** panel, and select a high-pass cutoff of 1 Hz with a roll-off of 48 dB/octave (as shown in the screenshot below). Click **Run**, name the new EEGset **6_MMN_filt_bipolar_extremefilt**, and save it to disk as **6_MMN_filt_bipolar_extremefilt.set**. 
 
-![Extreme Filter Settings](./Images_Part_2_ICA_and_Interpolation/3b-Extreme_Filter_Settings.png)  
+![Extreme Filter Settings](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/3b-Extreme_Filter_Settings.png)  
 
 You will see that the huge idiosyncratic artifact during the first 20 seconds has been largely eliminated, and yet you can still see the blink artifacts.
 
-![Extreme Filtered Data](./Images_Part_2_ICA_and_Interpolation/3c-Extreme-Filtered-Data.png)   
+![Extreme Filtered Data](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/3c-Extreme-Filtered-Data.png)   
 
 ### Step 5b: Deleting break periods
 
@@ -67,7 +67,7 @@ The next step is to delete break periods, when other idiosyncratic artifacts are
 
 To delete the break periods from this EEGset, go to the **Delete Time Segments** panel and set the **Time Threshold** value to 1500 (see screenshot below). This defines a break as a period of 1500 ms or longer without an event code. (Note that you might need a longer threshold in experiments with slower stimulus presentation rates.)
 
-![Time Deletion Panel](./Images_Part_2_ICA_and_Interpolation/4-Time_Deletion_Panel.jpg)
+![Time Deletion Panel](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/4-Time_Deletion_Panel.jpg)
 
 We want to have 500 ms of EEG prior to the first event code after a break, so set **Buffer before eventcode** to **500**. In addition, we want to have 1500 ms of EEG after the last event code prior to a break, so set **Buffer after eventcode** to **1500**.
 
@@ -85,7 +85,7 @@ Our last optimization step is to delete any remaining periods of large idiosyncr
 
 To accomplish this, go to the **Reject Artifactual Time Segments** panel. The best way to find large idiosyncratic artifacts is with a moving-window peak-to-peak algorithm. It divides the data into a set of short windows (e.g., 1000 ms long), and finds the difference between the minimum and maximum peaks in each of these windows. If this peak-to-peak voltage exceeds a criterion (e.g., 200 µV), that window will be deleted from the EEGset. Note that, unlike ERPLAB’s procedure for detecting artifacts in epoched EEG, which simply marks epochs that contain artifacts, the **Reject Artifactual Time Segments** panel actually deletes the artifactual segments from the EEGset.
 
-![Delete Artifacts](./Images_Part_2_ICA_and_Interpolation/6-Delete-Artifacts.png)  
+![Delete Artifacts](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/6-Delete-Artifacts.png)  
 
 We don’t want to delete time periods that have large peak-to-peak amplitudes solely because of blinks, so we will exclude the channels with large blink activity from this procedure. To accomplish this, go to the **Chans** line in the **Reject Artifactual Time Segments** panel and click **Browse**. A window will appear that allows you to select which channels should be scanned for artifacts. Select all of the channels except FP1, FP2, and the VEOG and HEOG channels. The result should be **2:14 16:28** (as shown in the screenshot). 
 
@@ -95,13 +95,13 @@ You can set **1000** for the **moving window width** and **500** for the **windo
 
 Once you have set everything as shown in the screenshot, click **Preview** to see which data periods will be deleted. If you scroll through the data, you will see periods marked for deletion at approximately 96, 253, 402, and 413 seconds. These periods contain large and unusual artifacts that will degrade the ICA decomposition process. To actually delete them, you should close the preview window and click **Finalize** in the **Reject Artifactual Time Segments** panel. You should name the new EEGset **6_MMN_filt_bipolar_extremefilt_del_car** and save it to disk as **6_MMN_filt_bipolar_extremefilt_del_car.set**.
 
-![Delete Artifacts Preview](./Images_Part_2_ICA_and_Interpolation/7-Delete-Artifacts-Preview.jpg)   
+![Delete Artifacts Preview](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/7-Delete-Artifacts-Preview.jpg)   
 
 ## Step 6: Performing the ICA Decomposition
 
 We are now ready to perform the ICA decomposition (i.e., compute the ICs for this EEGset). Make sure that **6_MMN_filt_bipolar_extremefilt_del_car** is selected in the **EEGsets** panel, go to the **EEGLAB ICA** panel, and click **Decompose data**. You will see a window like the one in the screenshot below. Click the **…channels** button and select all of the channels except **VEOG-bipolar** and **HEOG-bipolar** (and click **Ok**). This will cause the ICA decomposition to ignore those channels.
 
-![ICA Decomposition](./Images_Part_2_ICA_and_Interpolation/8-ICA-Decomposition.jpg)   
+![ICA Decomposition](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/8-ICA-Decomposition.jpg)   
 
 Now click **Ok** in the ICA decomposition window to start the process. This process can take quite a bit of time (a few minutes). If you go to the Matlab Command Window, you can monitor its progress. When it is done, you should name the new EEGset **6_MMN_filt_bipolar_extremefilt_del_car_ica** and save it to disk as **6_MMN_filt_bipolar_extremefilt_del_car_ica.set**.
 
@@ -111,13 +111,13 @@ Go to the **Plot Settings** panel and check the box for **Display ICs**. This wi
 
 > The ICA decomposition process involves training a machine learning algorithm to find the maximally independent components. The training starts with random weights, so the results may be a little different each time you run it on a given dataset. Don’t be concerned if the results you get in this tutorial look slightly different from what is shown in the screenshots. In some cases, the polarity of an IC may reverse, but that is not a problem.
 
-![Plotting Channels and ICs](./Images_Part_2_ICA_and_Interpolation/9-Plotting-Chans-and-ICs.png)  
+![Plotting Channels and ICs](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/9-Plotting-Chans-and-ICs.png)  
 
 To see scalp maps of the ICs, go to the **EEGLAB ICA** panel and click **Inspect/Label** ICs. Tell it to plot all 31 components. You will then see a window like the one in the screenshot below. Note that IC 2 has the scalp distribution you would expect for blinks. You can’t use the scalp map alone to determine that an IC is a blink, but the match between the time course of IC 2 and its scalp map make it clear that it reflects blinking.
 
 > While the **Inspect/Label** ICs tool is running, the main ERPLAB Studio window will be frozen.
 
-![IC Scalp Maps](./Images_Part_2_ICA_and_Interpolation/10-IC-Scalp-Maps.jpg)  
+![IC Scalp Maps](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/10-IC-Scalp-Maps.jpg)  
  
 ## Step 7: Transferring the Weights and Removing the Blink IC
 
@@ -125,11 +125,11 @@ Now that we’ve done the ICA decomposition, it’s time to transfer the ICA wei
 
 Now make sure that the dataset with the ICA weights is still selected (**6_MMN_filt_bipolar_extremefilt_del_car_ica**) and note the number of this dataset. In the **EEGsets** panel shown in the screenshot below, **6_MMN_filt_bipolar_extremefilt_del_car_ica** is EEGset #6. 
 
-![EEGsets](./Images_Part_2_ICA_and_Interpolation/11-EEGsets.jpg)   
+![EEGsets](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/11-EEGsets.jpg)   
 
 Look in the **Transfer ICA weights** section of the **EEGLAB ICA** panel, and you will see that the dataset number corresponding to **6_MMN_filt_bipolar_extremefilt_del_car_ica** is set as the **From** dataset. Type the dataset number corresponding to **6_MMN_filt_bipolar** in the box for the **Target dataset**, and click **Transfer** to transfer the weights from **6_MMN_filt_bipolar_extremefilt_del_car_ica** to **6_MMN_filt_bipolar**. Name the new EEGset **6_MMN_filt_bipolar_icaweights**.
 
-![Transfer ICA Weights](./Images_Part_2_ICA_and_Interpolation/12-Transfer-ICA-Weights.jpg)  
+![Transfer ICA Weights](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/12-Transfer-ICA-Weights.jpg)  
 
 If you look at this EEGset, you will see that it contains the break periods with the large voltage swings along with large idiosyncratic artifacts at various points (e.g., around 105 seconds). The noise in the break periods isn’t a problem, because those periods won’t be in the EEG epochs used for averaging. And we will mark epochs with large artifacts when we perform artifact detection on the epoched data (and then exclude those epochs during averaging). Moreover, when we count the number of artifacts that were excluded because of averaging (which should be reported in published papers), those epochs will be included in the count.
 
@@ -139,4 +139,4 @@ To remove the blinks from the EEG data, go to the **EEGLAB ICA** panel and click
 
 If you look at the data from 20-40 seconds, you can still see blinks in the VEOG-bipolar channel (because the VEOG-bipolar and HEOG-bipolar channels were excluded from ICA). But these large voltage deflections are no longer accompanied by deflections in the FP1, FP2, and VEOG_lower channels. It worked!
 
-![Corrected EEGset](./Images_Part_2_ICA_and_Interpolation/13-Corrected-EEGset.png)  
+![Corrected EEGset](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/13-Corrected-EEGset.png)  

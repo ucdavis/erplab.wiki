@@ -6,21 +6,21 @@ If you don’t still have **6_MMN_filt_bipolar** loaded from the artifact correc
 
 We are going to treat FC4 as a bad channel. There aren’t any channels that really require interpolation in this EEGset, but FC4 is the noisiest channel. You can see that by viewing channels 16-25 with a 30-second **Time Range** and a **Vertical Scale** of 100 µV and turning off **Show events** in the **Plot Settings** panel. You can see that the FC4 channel drifts around a little more than the other channels (see screenshot below).
 
-![30 Second View](./Images_Part_2_ICA_and_Interpolation/30-30-second-view.png)
+![30 Second View](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/30-30-second-view.png)
 
 You can also see that this channel is noisy by going to the **Spectral Data Quality** panel, setting the channels to **[2:14 16:28]** (which leaves out the FP1, FP2, and EOG channels, which have a lot of blink activity), and clicking **Run**. 
 
-![Spectral Data Quality Panel](./Images_Part_2_ICA_and_Interpolation/31-Spectral-Data-Quality-Panel.png) 
+![Spectral Data Quality Panel](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/31-Spectral-Data-Quality-Panel.png) 
 
 You’ll then see a table showing the amplitude in a variety of frequency bands. Click the **Outliers** button, and you will see the FC4 channel highlighted in several frequency bands (see screenshot below). This doesn’t provide ironclad evidence that FC4 is noisy, but it’s a useful clue (see Chapter 7 in [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92) for more detailed advice). Now click **Done** to close that panel.
 
-![Data Quality Table](./Images_Part_2_ICA_and_Interpolation/32-Spectral-Data-Quality-Table.jpg)
+![Data Quality Table](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/32-Spectral-Data-Quality-Table.jpg)
 
 ### Interpolating the Bad Channel
 
 Now let’s actually interpolate the FC4 channel. Select the **6_MMN_filt_bipolar** EEGset and go to the **Interpolate Channels** panel. You can either modify the existing EEGset directly or create a new EEGset. For this example, select **Create new dataset**. 
 
-![Interpolation](./Images_Part_2_ICA_and_Interpolation/33-Interpolation.png) 
+![Interpolation](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/33-Interpolation.png) 
 
 Click the **Browse** button to choose the **Interpolated chan** and select FC4 (channel 19). Click **Spherical** as the **Interpolation method** (which uses a spherical spline interpolation algorithm). 
 

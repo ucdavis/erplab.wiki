@@ -4,13 +4,13 @@ The **Spectral Data Quality** panel provides a reasonable but far-from-perfect a
 
 To see this, go to the **EEGsets** panel and select **6_N400** (first loading it from disk if it’s not already loaded). Now go to the **Spectral Data Quality** panel. Click the **Browse** button and select all of the channels except FP1, FP2, HEOG, and VEOG. We don’t want to include those channels at this point because the blinks and eye movements in these channels will make it seem as if they have poor data quality. [It is often better to obtain the spectral data quality after correcting these artifacts with ICA.]
 
-![Spectral Data Quality](./Images_Part_4_Other/40-Spectral-Data-Quality-Panel.jpg) 
+![Spectral Data Quality](./Studio_Tutorial/Images_Part_4_Other/40-Spectral-Data-Quality-Panel.jpg) 
 
 The panel should now be set up as shown in the screenshot above. If not, change the parameters accordingly. Then click **Run**. 
 
 A table will now appear that shows the amplitude within each frequency band for each channel. Select the **Outliers** option to highlight channel/band combinations with particularly high amplitudes. The result should look like the screenshot below.
 
-![Spectral Data Table](./Images_Part_4_Other/40-Spectral-Data-Quality-Table.jpg) 
+![Spectral Data Table](./Studio_Tutorial/Images_Part_4_Other/40-Spectral-Data-Quality-Table.jpg) 
 
 As you can see, the F4 channel contains relatively high amplitudes in both low and high frequencies, and the Pz channel contains relatively high noise near 60 hz (which is the line frequency in the building where the data were recorded). You can see that F4 is unusually noisy by plotting the data just from channels 13–20 with a time range of 30 seconds and a vertical scale of 200 µV. If you scroll through the data, you will see that the F4 channel drifts upward and downward more than the other channels. You can also see a little more high-frequency noise in the Pz channel, but it is difficult to see the 60 Hz oscillations because of the other noise that is present (which is why it is valuable to have the spectral information).
 

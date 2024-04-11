@@ -2,17 +2,17 @@ Our next step will be to add an unrelated-minus-related difference wave to the g
 
 Make sure the grand average ERPset (named **grand**) is still selected in the **ERPsets** panel. Now go to the **Bin Operations** panel. The top part of the panel is a text area with several lines. On the first line, type the following: `bin5 = bin4 - bin3 label unrelated-minus-related` (as shown in the screenshot below). This is an equation that tells ERPLAB to create a new bin (bin 5) and make it equal to bin 4 (unrelated trials) minus bin 3 (related trials) with a bin label of “unrelated-minus-related”. This is a very simple equation, and much more complex equations can be used when desired (see the [ERP Bin Operations](./ERP-Bin-Operations) page in the ERPLAB Manual).
 
-![Bin Operations](./Images_Part_3_ERP/10-Bin-Operations.jpg) 
+![Bin Operations](./Studio_Tutorial/Images_Part_3_ERP/10-Bin-Operations.jpg) 
 
 We’re using the “Modify Existing ERPset” mode, which allows us to simply add a new bin to the set of existing bins. If we wanted to do something more complicated, like deleting bins or changing the contents of existing bins, we would typically use the “Create New ERPset” mode.
 
 Click **Run** to add the new bin to the **grand** ERPset. If you look in the **Bin & Channel Selection** panel, you can see there is now a Bin 5, labeled **unrelated-minus-related** (see screenshot). 
 
-![Bin & Channel Selection](./Images_Part_3_ERP/11-Bin-and-Channel-Selection.jpg)  
+![Bin & Channel Selection](./Studio_Tutorial/Images_Part_3_ERP/11-Bin-and-Channel-Selection.jpg)  
 
 Select Bins 3-5 and click **Apply** so that you can plot the difference wave (Bin 5) overlaid with the parent waves (Bins 3 and 4). The results should look like the screenshot below. Note that there is no standard error shading for the difference wave. When you create a new bin from an equation, ERPLAB doesn’t know what the standard error should be for this new bin.
 
-![Grand + Difference Wave](./Images_Part_3_ERP/12-grand+diff.jpg)   
+![Grand + Difference Wave](./Studio_Tutorial/Images_Part_3_ERP/12-grand+diff.jpg)   
 
 However, it would be nice to see the standard error of the difference wave. The easiest way to see this is to make the difference wave for each participant and then compute the grand average. The standard error is computed by default for each bin when you make a grand average, so this will allow us to see the standard error of the difference wave.
 
@@ -22,7 +22,7 @@ Note that the updated ERPsets have not been saved to disk. That is, the new bin 
 
 Now you can make a grand average of the updated ERPsets by making sure all ERPsets are selected, going to the **Average Across ERPsets** panel, clicking **Run**, and naming the new ERPset **grand** (just as you did before, except that it’s a good idea to save the grand average to disk for later steps in the tutorial). Select Bins 3-5 in the **Bin & Channel Selection** panel, and now you will see that the difference wave in **grand** has standard error shading around it (see screenshot below).
 
-![Grand + Difference Wave + SEM](./Images_Part_3_ERP/13-grand+diff+SEM.jpg) 
+![Grand + Difference Wave + SEM](./Studio_Tutorial/Images_Part_3_ERP/13-grand+diff+SEM.jpg) 
 
 ### Data Quality Metrics for Difference Waves
 

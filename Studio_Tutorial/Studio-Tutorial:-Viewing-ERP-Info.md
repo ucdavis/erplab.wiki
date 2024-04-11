@@ -1,6 +1,6 @@
 You can easily view and export useful information about the currently selected ERPset by opening the **ERP & Bin Information** panel. Assuming that **6_400** is still selected in the **ERPsets** panel, you should see something like the following screenshot.
 
-![ERP and Bin Info](./Images_Part_3_ERP/7b-ERP-and-Bin-Info.png)   
+![ERP and Bin Info](./Studio_Tutorial/Images_Part_3_ERP/7b-ERP-and-Bin-Info.png)   
 
 You can see the ERPset name and also the name of the file from which the ERPset was loaded. If you wanted to change the ERPset name, you would click **Rename** in the **ERPsets** panel. If you wanted to save it in a different file, you would click **Save As** in the **ERPsets** panel.
 
@@ -10,7 +10,7 @@ At the bottom of the window, you can see a table showing the number of trials in
 
 Now Click on the **Bin Info Table** button. You’ll see a window like the one shown in the screenshot below. This is the same as the window that appeared when you averaged the epochs together to create the ERPset. It shows the included, rejected, and invalid trials, but it includes the percentage in addition to the total number.  If you have multiple ERPsets selected in the **ERPsets** panel, this window allows you to see the information for all of them by clicking on the arrows in the upper right corner of the window. 
 
-![Trial Info](./Images_Part_3_ERP/7c-Trial_Info.png)    
+![Trial Info](./Studio_Tutorial/Images_Part_3_ERP/7c-Trial_Info.png)    
 
 If you click **Export trial information**, you can save this information to a text file (.txt) or an Excel file (.xls). In the Excel file, the information from each ERPset is saved in a different sheet. This makes it easy for you to compute the mean percentage of rejected trials for each participant (which you should always report in journal articles).
 

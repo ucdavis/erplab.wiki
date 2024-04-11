@@ -12,7 +12,7 @@ The ERP CORE N400 dataset has 30 channels, so each bin in the ERPsets will have 
 
 The bins for a given participant are stored together in an ERPset, along with some “header” information (e.g., the sampling rate, the subject ID). Here’s a graphical representation of how the information is structured in an ERPset (taken from Chapter 2.6 in [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92)).
 
-![ERPset Structure](./Images_Part_2_EEG/20-ERPset_Structure.png)  
+![ERPset Structure](./Studio_Tutorial/Images_Part_2_EEG/20-ERPset_Structure.png)  
 
 We can create additional bins based on the original bins (e.g., difference waves) after we create the averaged ERPs using the Bin Operations tool.
 
@@ -24,7 +24,7 @@ The first step is to load a **bin descriptor file** (BDF), which tells BINLISTER
 
 BINLISTER then runs. In some situations, it can take quite a while to run. While it is running, a ton of information is printed in the Matlab Command Window. This information can be helpful in making sure that BINLISTER is doing what you want it to do.
 
-![BINLISTER Table](./Images_Part_2_EEG/21-BINLISTER_Table.png)   
+![BINLISTER Table](./Studio_Tutorial/Images_Part_2_EEG/21-BINLISTER_Table.png)   
 
 After BINLISTER is complete, the panel will show the number of trials that were assigned to each bin (as shown in the screenshot above). You will also be able to see the new **EEGset** in the EEGsets panel (**6_N400_filt_elist_bins**). 
 
@@ -34,7 +34,7 @@ After BINLISTER is complete, the panel will show the number of trials that were 
 
 BINLISTER saves the bin information in the EventList. Take a look at which bin was assigned to each event by going to the **EventList** panel and clicking the **View** button.
 
-![BINLISTER Results](./Images_Part_2_EEG/22-BINLISTER_Results.png)  
+![BINLISTER Results](./Studio_Tutorial/Images_Part_2_EEG/22-BINLISTER_Results.png)  
 
 You can see that the bin column for the individual events (at the far right of the window) now indicates which bin (if any) a given event has been assigned to. When an event is assigned to a bin, this means that the event is the time-locking event for that trial. In other words, the time of the event code will be time zero in our averaged ERP waveforms.
 

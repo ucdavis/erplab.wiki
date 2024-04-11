@@ -39,7 +39,7 @@ We can divide the typical processing steps into three stages with different type
 
 ERPLAB Studio’s GUI is divided into two tabs, an **EEG** tab and an **ERP** tab. Each tab contains a set of panels that control the various processing and analysis operations for that type of data. The EEG tab is shown in the screenshot below.
 
-![EEG Tab Example](./Images_Part_1_Background/1-EEG_Tab_Example.png) 
+![EEG Tab Example](./Studio_Tutorial/Images_Part_1_Background/1-EEG_Tab_Example.png) 
 
 ### Automatic Plotting of EEGsets and ERPsets
 
@@ -60,7 +60,7 @@ To process the data from a single participant, you will typically start by impor
 
 The next step is to create averaged ERP waveforms by averaging multiple EEG epochs together. When you do this, an ERPset will be created, and you’ll automatically be taken to the ERP tab (see screenshot below). 
 
-![ERP Tab Example](./Images_Part_1_Background/1b-ERP_Tab_Example.png) 
+![ERP Tab Example](./Studio_Tutorial/Images_Part_1_Background/1b-ERP_Tab_Example.png) 
 
 You may then perform additional processing operations (e.g., filtering, making difference waves). You can then measure the amplitudes and latencies of the ERP components using the **Measurement Tool**. You can make publication-quality ERP waveform figures using the **Advanced Waveform Viewer**.
 

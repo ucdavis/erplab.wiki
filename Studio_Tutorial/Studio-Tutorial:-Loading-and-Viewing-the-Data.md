@@ -10,11 +10,11 @@ You should download the tutorial from this link: https://ucdavis.app.box.com/v/s
 
 Launch ERPLAB Studio by entering `estudio` into the Matlab Command Window. Note that it may take quite a bit of time to launch.
 
-![Launch](./Images_Part_1_Background/3a-Launch.png)
+![Launch](./Studio_Tutorial/Images_Part_1_Background/3a-Launch.png)
 
 Once the program launches, you will see the main ERPLAB Studio GUI, as shown in the screenshot below. Make sure the **EEG** tab is selected along the top of the window.
 
-![EEG Tab Blank](./Images_Part_1_Background/3b-EEG_Tab_Blank.png) 
+![EEG Tab Blank](./Studio_Tutorial/Images_Part_1_Background/3b-EEG_Tab_Blank.png) 
 
 ### Setting the Current Folder
 
@@ -24,7 +24,7 @@ The current folder is part of Matlab’s path, and it’s the first place Matlab
 
 You can also see and change the current folder from the main Matlab window, as shown at the bottom of the following screenshot.
 
-![Current Folder](./Images_Part_1_Background/3c-Current_Folder.png) 
+![Current Folder](./Studio_Tutorial/Images_Part_1_Background/3c-Current_Folder.png) 
 
 ### Opening and viewing an EEG data file (an “EEGset”)
 
@@ -32,7 +32,7 @@ Next we will open the EEG data file from Subject 6. Go to the **EEGsets** panel 
 
 You should now see the name of that EEGset in the **EEGsets** panel, the available channels in the **Channel and IC Selection** panel, and the first 5 seconds of EEG data in the plotting region (see screenshot below). [This EEGset does not contain ICs, which are created when you run independent component analysis, so that list will be empty.]
 
-![EEG Tab S6](./Images_Part_1_Background/4-EEG_Tab_S6.png)  
+![EEG Tab S6](./Studio_Tutorial/Images_Part_1_Background/4-EEG_Tab_S6.png)  
 
 You can scroll through the EEG data by clicking the buttons in the bottom left corner of the plot region. You can enter a number, which will then become the starting point of the plot period (in seconds). The **-X** and **+X** buttons shift the plot by one screenful (e.g., by ±5 seconds). The **-5X** and **+5X** buttons allow you to shift by 5 screenfuls (e.g., by ±25 seconds). You can also go to the beginning and end with the **|<** and **>|** buttons. 
 
@@ -42,15 +42,15 @@ You can see the event codes as vertical lines with numbers above them in the plo
 
 You can see a list of the available event codes and the number of occurrences of each event code by clicking on the **EventList** panel.
 
-![EventList Panel](./Images_Part_1_Background/5-EventListPanel.png)   
+![EventList Panel](./Studio_Tutorial/Images_Part_1_Background/5-EventListPanel.png)   
 
 If you’d like to see the frequency content of the EEG, you can apply a Fourier transform to the data and view the spectra. To accomplish this, go to the **EEGLAB Tools** panel and click on the **Spectra & Maps** button. This will launch EEGLAB’s tool for plotting EEG spectra. You can just use the default parameters, as shown in the screenshot, and click OK. 
 
-![Spectra GUI](./Images_Part_1_Background/6-SpectraGUI.png)    
+![Spectra GUI](./Studio_Tutorial/Images_Part_1_Background/6-SpectraGUI.png)    
 
 This will generate a spectrum for each channel, and it will show scalp maps for the frequencies that were selected.
 
-![Spectra](./Images_Part_1_Background/6-Spectra.png)   
+![Spectra](./Studio_Tutorial/Images_Part_1_Background/6-Spectra.png)   
 
 ### Opening and viewing an ERP data file (ERPset)
 
@@ -60,17 +60,17 @@ Click on the **ERP** tab, go to the **ERPsets** panel and click **Load**. It sho
 
 You should now see the name of that ERPset in the **ERPsets** panel, the available channels and bins in the **Channel and Bin Selection** panel, and the ERP data in the plotting region (see screenshot below).
 
-![ERP](./Images_Part_1_Background/7-ERP.png)    
+![ERP](./Studio_Tutorial/Images_Part_1_Background/7-ERP.png)    
 
 You can control the magnification of the plot by clicking the **Zoom In** and **Zoom Out** buttons along the lower left of the plotting region. You can also enter a magnification factor (e.g., 200%) in the box between the **Zoom In** and **Zoom Out** buttons.
 
 You can also plot a subset of the channels and bins using the **Bin and Channel Selection** panel. Try selecting Cz, CPz, and Pz and selecting Bins 3 and 4 as shown in the screenshot.
 
-![Bins and Channels](./Images_Part_1_Background/7a-Bins_and_Channels.png) 
+![Bins and Channels](./Studio_Tutorial/Images_Part_1_Background/7a-Bins_and_Channels.png) 
 
 Click **Apply** to show the data from this set of channels and bins. The result is shown in the screenshot below. You can also select the time range to display, the vertical scale, and other basic plotting parameters in the **Plot Settings** panel.
 
-![Plot Bins and Channels](./Images_Part_1_Background/7b-Plot_of_Bins_and_Channels.png)  
+![Plot Bins and Channels](./Studio_Tutorial/Images_Part_1_Background/7b-Plot_of_Bins_and_Channels.png)  
 
 The plotting region provides a “quick-and-dirty” view of the waveforms that is very useful while you are processing a subject’s data. To make nicer ERP waveform figures (e.g., for publication), there is an **Advanced Waveform Viewer** that you can select from the Plotting Options menu at the bottom of the plotting region.
 
@@ -78,8 +78,8 @@ The plotting region provides a “quick-and-dirty” view of the waveforms that 
 
 Now let’s see how to plot a scalp map. Go to the **Plot Scalp Maps** panel, and tell it to plot Bin 3 with a latency range of 300 to 400 ms, as shown in the screenshot. The click **Plot**, and it will show the scalp distribution of the mean voltage during this latency range.
 
-![Plot Scalp Maps](./Images_Part_1_Background/8-Plot_Scalp_Maps.png)
-![Scalp Maps](./Images_Part_1_Background/8b-Scalp_Map.png)  
+![Plot Scalp Maps](./Studio_Tutorial/Images_Part_1_Background/8-Plot_Scalp_Maps.png)
+![Scalp Maps](./Studio_Tutorial/Images_Part_1_Background/8b-Scalp_Map.png)  
 
  
  

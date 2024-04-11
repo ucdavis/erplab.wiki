@@ -11,17 +11,17 @@ Another use for this conversion arises when you are creating response-locked ave
 
 Let’s now go through these steps with some real data. Go to the **EEGsets** panel and select **6_N400_filt_elist_bins**. If you don’t still have this EEGset loaded, you can find it in the **Extra_Files** folder. BINLISTER has already been run on this EEGset using the bin descriptors in **BDF_N400.txt**, which created stimulus-locked bins for the primes and the targets (Step 1 in the list above).
 
-![Long Epoching](./Images_Part_4_Other/2-Long-Epoching.jpg)  
+![Long Epoching](./Studio_Tutorial/Images_Part_4_Other/2-Long-Epoching.jpg)  
 
 Now we’re going to epoch this EEGset, using a 200-ms prestimulus interval and using this interval as the baseline period. However, we’re going to use a long epoch length that extends until 2500 ms after the stimulus (see screenshot above). The bin descriptors for the targets in **BDF_N400.txt** specify that the response must occur within 1500 ms of the stimulus for the stimulus to be assigned to the bin, so we are guaranteed that the our epoch of **-200 2500** (relative to the stimulus) will extend at least 1000 ms after the response. Go ahead and epoch the data this way using the **Extract Bin-Based Epochs** panel, naming the new EEGset **6_N400_filt_elist_bins_longepoch**. You’ve now completed Step 2.
 
 Now go to the **Utilities** panel and click **Convert to Continuous EEG**. You can use the default EEGset name of **6_N400_filt_elist_bins_longepoch_ep2con** (where ep2con stands for “epoched to continuous”). You’ll see a window like the one shown in the screenshot below. Make sure the box is checked for **Restore event codes**. This ensures that the event codes in EEG.event are converted from bin numbers back to the original event codes (e.g., from “B2(121)” to “121”).
 
-![Convert to Continuous](./Images_Part_4_Other/3-Convert-to-Continuous.png)  
+![Convert to Continuous](./Studio_Tutorial/Images_Part_4_Other/3-Convert-to-Continuous.png)  
 
 If you look at the new continuous EEG, you’ll see boundary codes every 2700 ms. Note that many event codes appear twice, once as the time-locking event and once within the epoch following the previous stimulus (because our epoch length extends past the time of the next stimulus). You’ve now completed Step 3.
 
-![Continuous EEG](./Images_Part_4_Other/4-Continuous-EEG.png)   
+![Continuous EEG](./Studio_Tutorial/Images_Part_4_Other/4-Continuous-EEG.png)   
 
 The EventList is not copied from the epoched EEGset to the continuous EEGset (because it might no longer be valid). Step 4 is therefore to re-create the EventList in the new continuous EEGset. You can do this by going to the EventList panel, clicking **Create**, and then clicking **CREATE** in the new window that appears. You can name the new EEGset **6_N400_filt_elist_bins_longepoch_ep2con_elist**.
 
@@ -41,10 +41,10 @@ Bins are defined only for the targets, not for the primes (because there were no
 
 The final step is to epoch the data again, but without performing any additional baseline correction. As shown in the screenshot below, we will use a **Time Range** that goes from 500 ms before the response until 500 ms after the response, and we will specify **None** for the **Baseline Period**. Click **Run**, and accept the default name for the new EEGset (**6_N400_filt_elist_bins_longepoch_ep2con_elist_bins_be**).
 
-![Epoching w/o Baseline Correction](./Images_Part_4_Other/5-Epoching-without-baseline-correction.png) 
+![Epoching w/o Baseline Correction](./Studio_Tutorial/Images_Part_4_Other/5-Epoching-without-baseline-correction.png) 
 
 Just for fun, let’s make averaged ERPs from the epoched EEG. Go to the **Compute Averaged ERPs** panel and click **Run**. Name the new ERPset **6_N400_resplock**. As shown in the screenshot below, the average voltage in the baseline period (the 500 ms prior to the response) is not zero. Although you can’t visualize it, the voltages are relative to the 200 ms prior to the stimulus (which occurred at different times relative to the response on different trials).
 
 If you look at the VEOG channel in the lower right corner, you can see a large negative deflection right after time zero. This is because this participant often blinked right after responding. This deflection is much more obvious in the response-locked average than in the stimulus-locked average.
 
-![Response Locked Average](./Images_Part_4_Other/6-Responselocked-Average.png)
+![Response Locked Average](./Studio_Tutorial/Images_Part_4_Other/6-Responselocked-Average.png)
