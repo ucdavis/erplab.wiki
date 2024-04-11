@@ -11,7 +11,6 @@ If you are new to ERPLAB, please go through the [ERPLAB Studio Tutorial](./Studi
 If you run into problems using ERPLAB Studio, please see our [Troubleshooting and Frequently Asked Questions](./Troubleshooting-and-Frequently-Asked-Questions) page. If you have questions about using the software or comments of general interest, please post them to the [ERPLAB email List](https://github.com/ucdavis/erplab/wiki/ERPLAB-email-list). To report bugs, please send an email to erplab-bugreports@ucdavis.edu (including as much detail as possible so that we can reproduce the problem).
 
 ## Table of Contents
----
 
 ### Essential Background Information
 
