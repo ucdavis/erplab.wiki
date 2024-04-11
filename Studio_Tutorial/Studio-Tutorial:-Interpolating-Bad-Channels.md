@@ -6,7 +6,7 @@ If you don’t still have **6_MMN_filt_bipolar** loaded from the artifact correc
 
 We are going to treat FC4 as a bad channel. There aren’t any channels that really require interpolation in this EEGset, but FC4 is the noisiest channel. You can see that by viewing channels 16-25 with a 30-second **Time Range** and a **Vertical Scale** of 100 µV and turning off **Show events** in the **Plot Settings** panel. You can see that the FC4 channel drifts around a little more than the other channels (see screenshot below).
 
-![30 Second View](./Images_Part_2_ICA_and_Interpolation/30-30-second-view.png)
+![30 Second View](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/30-30-second-view.png)
 
 You can also see that this channel is noisy by going to the **Spectral Data Quality** panel, setting the channels to **[2:14 16:28]** (which leaves out the FP1, FP2, and EOG channels, which have a lot of blink activity), and clicking **Run**. 
 
