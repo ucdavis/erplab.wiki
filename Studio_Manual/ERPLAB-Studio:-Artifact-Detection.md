@@ -6,7 +6,7 @@ This panel uses either visual inspection or automated algorithms to "mark" epoch
 
 To perform automatic artifact detection, you begin by selecting an algorithm. You then specify which channels should be tested in the **Chans** box, which flags should be set for epochs that are marked, the time period to be tested (**Test period**), and the threshold for rejection (**Voltage limits**). Some algorithms also have additional parameters.
 
-![Artifact Detection](./Images-Panels/14_Artifact_detection.png)
+![Artifact Detection](./Studio_Manual/Images-Panels/14_Artifact_detection.png)
 
 When you set the parameters and click **Run**, the routine will create a new EEGset, which will automatically be plotted in the plot area. You can then scroll through the data to make sure you are satisfied. If you are not satisfied, you can click **Clear** in the **EEGsets** panel to delete the EEGset.
 
