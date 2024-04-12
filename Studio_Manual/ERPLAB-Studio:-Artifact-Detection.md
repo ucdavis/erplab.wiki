@@ -12,10 +12,10 @@ When you set the parameters and click **Run**, the routine will create a new EEG
 
 ### Manual Detection
 
-You can also mark epochs on the basis of visual inspection by selecting Manual Detection as the algorithm. This will cause a window to appear that shows each epoch (using the plotting parameters in the **Plot Settings** panel). You can click on an epoch to select it, which will give that epoch a yellow background. If you click on a marked epoch, it will become unselected. 
+You can also mark epochs on the basis of visual inspection by selecting the **Manual Detection** option, selecting which flags should be set for manually marked epochs, and then clicking **View & Mark**. As shown in the screenshot below, this will cause a window to appear that shows each epoch (using the plotting parameters in the **Plot Settings** panel). You can click on an epoch to mark it, which will give that epoch a yellow background. If you click on a marked epoch, it will become unmarked. 
 
-ADD SCREENSHOT
+![Artifact Detection](./Images-Panels/14b_Artifact_Detection_Manual.png)
 
-Once you are done selecting which epochs should be marked, click the XXX button, and then the selected epochs will become marked.
+Once you are done selecting which epochs should be marked, click the **Mark** button, and then the selected epochs will become marked. Note that all channels in an epoch will be marked as containing artifacts when the epoch is manually marked.
 
 *Note that the rest of ERPLAB Studio will be “frozen” while you are viewing the window to select epochs for marking.*

@@ -31,7 +31,7 @@ If ERPLAB Studio freezes or starts acting strangely, quitting and restarting wil
 
 ERPLAB Studio is designed to make it easy to visualize each processing step. We recommend doing the initial processing of each subject’s data using ERPLAB Studio so you can verify that everything is working appropriately. However, it can also be valuable to create Matlab scripts that automatically process the data (so that, for example, you can quickly reprocess all the data with different filter settings). 
 
-To make this easy for both beginners and experts, EEGLAB and ERPLAB have a *history* feature. Every processing step you apply using the GUI has an equivalent script command, and we provide a history of the sequence of script commands corresponding to your GUI actions (which you can see in the **History** panel in ERPLAB Studio). You can process the data for a given subject using the GUI and then use the history to create a script that performs the equivalent set of processing steps. We have created a [Scripting Guide](https://github.com/ucdavis/erplab/wiki/Scripting-Guide) to help you learn how to write scripts in this manner.
+To make this easy for both beginners and experts, EEGLAB and ERPLAB have a *history* feature. Every processing step you apply using the GUI has an equivalent script command, and we provide a history of the sequence of script commands corresponding to your GUI actions (which you can see in the **History** panel in ERPLAB Studio). You can process the data for a given subject using the GUI and then use the history to create a script that performs the equivalent set of processing steps. We have created a [Scripting Guide](./Scripting-Guide) to help you learn how to write scripts in this manner.
 
 ### EEGsets and ERPsets
 
