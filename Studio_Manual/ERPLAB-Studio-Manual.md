@@ -21,7 +21,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 
 ### General Information
 
-- [Scripting](./ERPLAB-Studio:-Scripting-Guide)
+- [Scripting](./Scripting-Guide)
 - [Boundary Events and Disabled Events](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)
 - [The EventList Structure](./ERPLAB-Studio:-EVENTLIST-Structure)
 	- [Creating an EventList](./ERPLAB-Studio:-EVENTLIST-Structure)

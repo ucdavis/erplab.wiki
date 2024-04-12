@@ -12,4 +12,4 @@ In addition, we recommend the following documents from the online ERPLAB documen
 - Go through the remainder of the [ERPLAB Studio Tutorial](./ERPLAB-Studio-Tutorial)
 - Learn how to perform [Behavioral Analyses](./Behavioral-Analyses)
 - Learn ERPLAB's [Data Quality Metrics](./ERPLAB-Studio:-Data-Quality-Metrics)
-- Learn how to write ERPLAB scripts with the [ERPLAB Studio Scripting Guide](./ERPLAB-Studio-Scripting-Guide)
+- Learn how to write ERPLAB scripts with the [ERPLAB Scripting Guide](./Scripting-Guide)
