@@ -5,7 +5,7 @@ This page describes the **EventList** structure, which lies at the core of ERPLA
 - Using the events stored in the **EventList** structure, determine which events will be assigned to each bin. This is usually accomplished with the [BINLISTER](./ERPLAB-Studio:-BINLISTER-Overview) routine.
 - [Convert the continuous EEG](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG) in the dataset into a set of fixed-duration epochs, time-locked to the relevant events in the **EventList** structure.
 - Apply [artifact detection](./ERPLAB-Studio:-Artifact-Detection-in-Epoched-EEG) routines to mark epochs that should be excluded from averaging. The epochs are not deleted; they are simply marked in the **EventList** and then excluded from averaging in the next stage.
-- [Average](./ERPLAB-Studio:-Computing-Averaged-ERPs) together the epochs for each bin, creating an **ERP** structure (which is stored in an ERPset).
+- [Average](./ERPLAB-Studio-Panels:-Compute-Averaged-ERPs) together the epochs for each bin, creating an **ERP** structure (which is stored in an ERPset).
 - Perform [behavioral analyses](./Behavioral-Analyses) on the data stored in the **EventList**, possibly excluding events with artifacts so that the behavioral analyses reflect the same trials as the ERP waveforms.
 Other processes may be interposed between these steps. For example, one could filter the data after epoching but before artifact rejection. 
 
