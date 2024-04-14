@@ -74,7 +74,6 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Compute Data Quality Metrics](./ERPLAB-Studio:-Compute-Data-Quality-Metrics)
 - [Compute Averaged ERPs](./ERPLAB-Studio-Panels:-Compute-Averaged-ERPs)
 - [Convert Voltage to CSD](./ERPLAB-Studio:-Convert-Voltage-to-CSD)
-- EEG Utilities
 - [History](./ERPLAB-Studio:-History)
 
 ### ERP Processing Panels
