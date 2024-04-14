@@ -44,7 +44,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [EEGsets](./ERPLAB-Studio-Panels:-EEGsets)
 - [ERPsets](./ERPLAB-Studio:-ERPsets)
 - [Channel and IC Selection for EEG Tab](./ERPLAB-Studio:-Channel-and-IC-Selection)
-- Bin and Channel Selection for ERP Tab
+- [Bin and Channel Selection for ERP Tab](./ERPLAB-Studio:-Bin-and-Channel-Selection)
 - [Plot Settings for EEG Tab](./ERPLAB-Studio:-Plot-Settings-for-EEG)
 - [Plot Settings for ERP Tab](./ERPLAB-Studio:-Plot-Settings-for-ERP)
 - [Plotting Options Popup Menu](./ERPLAB-Studio:-Plotting-Options-Popup-Menu)
