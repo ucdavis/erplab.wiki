@@ -1,8 +1,10 @@
 The **Plot Settings** panel in the EEG tab controls how EEGsets are displayed in the plot area. You can tell it to plot the EEG data (**Display chans**) and/or the ICA component activations (**Display ICs**—available only if ICA weights are present in the EEGset).
 
-![EEG Plot Settingsl](./Studio_Manual/Images-Panels/2_EEG_Plot_Settings.jpg)
+![EEG Plot Settingsl](./Studio_Manual/Images-Panels/2_EEG_Plot_Settings.png)
 
 If the EEGset contains continuous EEG data, you can control the time period being displayed at a given moment (e.g., 5 seconds). If the EEGset contains epoched EEG data, you can instead control the number of epochs being displayed (e.g., 5 epochs).
+
+The **Buffer at top & bottom** option adds some extra space above the top channel and below the bottom channel in the plot area. This is helpful for seeing waveforms that have such large deflections that they extend beyond the plot area.
 
 The **Remove DC** option removes the mean value across time points for the period being displayed. If the waveform for one or more channels are not visible in the plotting region, this likely means that there is a large DC offset that has moved the voltage outside the viewable range. Selecting Remove DC will eliminate this offset and allow you to see the data.
 
