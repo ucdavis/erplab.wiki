@@ -14,7 +14,7 @@ When you set the parameters and click **Run**, the routine will create a new EEG
 
 You can also mark epochs on the basis of visual inspection by selecting the **Manual Detection** option, selecting which flags should be set for manually marked epochs, and then clicking **View & Mark**. As shown in the screenshot below, this will cause a window to appear that shows each epoch (using the plotting parameters in the **Plot Settings** panel). You can click on an epoch to mark it, which will give that epoch a yellow background. If you click on a marked epoch, it will become unmarked. 
 
-![Artifact Detection](./Images-Panels/14b_Artifact_Detection_Manual.png)
+![Manual Artifact Detection](./Studio_Manual/Images-Panels/14b_Artifact_Detection_Manula.png)
 
 Once you are done selecting which epochs should be marked, click the **Mark** button, and then the selected epochs will become marked. Note that all channels in an epoch will be marked as containing artifacts when the epoch is manually marked.
 
