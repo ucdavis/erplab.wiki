@@ -23,7 +23,7 @@ For types of scores where analytic SME does not easily apply (like peak amplitud
 
 * Watch a [3-minute video overview](https://www.youtube.com/watch?v=tEKsx0p53rs) of the SME
 * View an [infographic](https://ucdavis.box.com/v/SMEQuickGuide) providing a quick explanation of the SME
-* Read a [full-length journal article](https://doi.org/10.1111/psyp.13793) about the SME: Luck, S. J., Stewart, A. X., Simmons, A. M., & Rhemtulla, M. (2021). Standardized measurement error: A universal metric of data quality for averaged event-related potentials. *Psychophysiology*, *58*, e13793. [https://doi.org/10.1111/psyp.13793](https://doi.org/10.1111/psyp.13793) [[View on National Library of Medicine](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169536/)]
+* Read a [full-length journal article](https://doi.org/10.1111/psyp.13793) about the SME: Luck, S. J., Stewart, A. X., Simmons, A. M., & Rhemtulla, M. (2021). Standardized measurement error: A universal metric of data quality for averaged event-related potentials. *Psychophysiology*, *58*, e13793. [https://doi.org/10.1111/psyp.13793](https://doi.org/10.1111/psyp.13793) [[View on free version](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169536/)]
 
 ## What is the purpose of the ERP data quality metrics?
 Data quality metrics are initially computed for each participant at the time of averaging, but you can obtain aggregate values for a group of participants when you make a grand average. 
