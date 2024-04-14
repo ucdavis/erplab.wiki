@@ -181,7 +181,7 @@ The whole script should now look something like this:
 
 You can now go ahead and run this script. You don't need to quit and relaunch EEGLAB before running the script (although it's often a good idea).
 
-Notice that the datasets created by this script are appended onto the **Datasets** menu, so you will probably now have 2 datasets instead of 1. However, you just have the most recent ERPset, because you copied the current **ERP** structure into the **ALLERP** variable. However, you saved each **ERP** structure as a file on your hard drive, so you can always reload later. In addition, I will explain how to maintain multiple **ERP** structures in the **ERPsets** menu in the next example.
+Notice that the datasets created by this script are appended onto the **EEGsets** panel or **Datasets** menu, so you will probably now have 2 datasets instead of 1. However, you just have the most recent ERPset, because you copied the current **ERP** structure into the **ALLERP** variable. However, you saved each **ERP** structure as a file on your hard drive, so you can always reload later. In addition, I will explain how to maintain multiple **ERP** structures in the **ERPsets** panel/menu in the next example.
 
 Now you are ready to run this script on subject **S2**.  To do this, simply change the assignment of the **subject** variable in the first line to this:  
 
