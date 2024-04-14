@@ -10,15 +10,15 @@ If multiple EEGsets are selected in the EEGsets panel, a separate ERPset will be
 
 ## Data Quality Metrics
 
-During the averaging process, ERPLAB can compute several measures of data quality. This is done automatically by default (although you can disable it by selecting **No Data Quality** measures in the **Data Quality Quantification** section of the averaging panel). You can also compute and view the data quality metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). For a big-picture overview of how ERPLAB computes and stores data quality measures, see the manual page on [Data Quality Metrics](./Data-Quality-Metrics).
+During the averaging process, ERPLAB can compute several measures of data quality. This is done automatically by default (although you can disable it by selecting **No Data Quality** measures in the **Data Quality Quantification** section of the averaging panel). You can also compute and view the data quality metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). For a big-picture overview of how ERPLAB computes and stores data quality measures, see the manual page on [Data Quality Metrics](./ERPLAB-Studio:-Data-Quality-Metrics).
 
 By default, ERPLAB will compute:
 
-**Baseline Noise** - the noise level of the baseline period (the standard error across time points of the voltage during the period prior to time zero) for each waveform.
+- **Baseline Noise** - the noise level of the baseline period (the standard error across time points of the voltage during the period prior to time zero) for each waveform.
 
-**Point-wise SEM** - the standard error of the mean across trials at each time point for each waveform.
+- **Point-wise SEM** - the standard error of the mean across trials at each time point for each waveform.
 
-**aSME** - the analytic standardized measurement error (aSME) of the mean amplitude for a set of default time windows.
+- **aSME** - the analytic standardized measurement error (aSME) of the mean amplitude for a set of default time windows.
 
 The aSME quantifies the standard error of measurement for the mean voltage during a specific time window. You can change the time windows by selecting **On- custom parameters** and clicking the **Set DQ options…** button. The most common modification is to select one or more SME time windows that correspond to the time windows that you will use to measure the mean amplitudes of the ERP components. See the next subsection for more information about customizing the data quality measures.
 

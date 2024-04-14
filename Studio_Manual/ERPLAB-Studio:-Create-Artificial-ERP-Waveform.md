@@ -1,4 +1,4 @@
-./Studio_Manual/Images-PanelsThe **Create Artificial ERP Waveform** panel is used to create artificial ERP waveforms, primarily to examine the distortion produced by filtering (see [this page](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox) and [this paper](http://doi.org/10.1111/psyp.14531) for details of how to use this tool in the process of evaluating filters).
+The **Create Artificial ERP Waveform** panel is used to create artificial ERP waveforms, primarily to examine the distortion produced by filtering (see [this page](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox) and [this paper](http://doi.org/10.1111/psyp.14531) for details of how to use this tool in the process of evaluating filters).
 
 When you create a waveform, it is plotted at the top of the panel. As shown in the screenshot, you can overlay the artificial waveform and the waveform from a specific channel in bin in an ERPset by selecting **Compare with Real Data**.
 

@@ -9,4 +9,4 @@ For a conceptual overview of artifact correction and rejection, see Chapter 6 in
 
 For a detailed description of how to implement these concepts in real data, see Chapters 8 and 9 in [Applied Event-Related Potential Data Analysis](https://doi.org/10.18115/D5QG92).
 
-The ERPLAB Studio Tutorial also contains brief demonstrations of [artifact correction](./Studio-Tutorial/-Artifact-Correction-and-Related-Operations) and [artifact detection](./Studio-Tutorial:-Artifact-Detection).
+The ERPLAB Studio Tutorial also contains brief demonstrations of [artifact correction](./Studio-Tutorial:-Artifact-Correction-and-Related-Operations) and [artifact detection](./Studio-Tutorial:-Artifact-Detection).
