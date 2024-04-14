@@ -32,13 +32,13 @@ Once you have everything set up as shown in the screenshot above, click the **Cr
 
 Now take a look at the main Matlab window. As shown in the screenshot below, you can see that ERPLAB printed a bunch of information in the Command Window when you created the EventList. Most ERPLAB functions print information like this, and it can be very useful to look at this information (a) when you are first learning how to use ERPLAB and (b) if things aren’t working the way you expect them to work.
 
-[Matlab GUI](./Studio_Tutorial/Images_Part_2_EEG/18-Matlab_GUI.png)    
+![Matlab GUI](./Studio_Tutorial/Images_Part_2_EEG/18-Matlab_GUI.png)    
  
 You can also see the files that are present in the Current Folder section of the window. You should see a file named **elist.txt**, which exists because you selected the option labeled **Export EventList** to text file when you created the EventList.
 
 Double-click on the **elist.txt** file in the Current Folder section of the main Matlab window to open the file in Matlab’s text editor (see screenshot). This is much like the information shown in the EventList table that you created by clicking the **View** button.
 
-[Matlab Editor with Elist](./Studio_Tutorial/Images_Part_2_EEG/19-Matlab_editor_with_elist_file.png)  
+![Matlab Editor with Elist](./Studio_Tutorial/Images_Part_2_EEG/19-Matlab_editor_with_elist_file.png)  
 
 You can actually modify the text file and import it back into ERPLAB to modify the event codes in an EEG dataset (using the **Import.txt** button in the **EventList** panel). This is often easier by exporting the EventList as a .xls file (by clicking the **Export.xls** button), editing it in a spreadsheet program (such as Excel or Google Sheets), and then importing it (by clicking the **Import .xls** button).
 
