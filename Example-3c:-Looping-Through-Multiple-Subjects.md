@@ -1,5 +1,7 @@
 _Note: A complete version of this script is available in **Test_Data > Script_Examples > Script3c.m**._
 
+> Important: you should not include the **eeglab redraw** **erplab redraw**commands if you are using ERPLAB Studio. Instead, you will need to click the Refresh button in the EEGsets and/or ERPsets panel to see the new EEGsets/ERPsets.
+
 The script you made in the previous step can process the data for one subject at a time.  To process the next subject, you need to open the script, change the value of the **subject** variable, and then run the script again.  There must be an easier way!
 
 Of course, there is an easier way.  You can create a list of all the subject folder names in your script and loop through them.  To understand how to do this, we first need to explain two Matlab concepts, _cell arrays_ and _looping_.  We also need to go over a useful function, **fprintf()**, that provides a convenient way to print information to the command window so that you can monitor the operation of a script.  If you already understand these concepts, feel free to skip ahead to the part where we talk about the actual script.
@@ -122,7 +124,7 @@ The last line will print a message to the command line near the beginning of eac
 
  
 
-The next step is to place an **end**; statement near the end of the script, after the line with the **ALLERP=ERP** command and before the line with the **eeglab redraw** command.  It needs to go before the **eeglab redraw** command, because you only want to update the EEGLAB GUI after you've finished looping through all the subjects. [Note that you should not include the **eeglab redraw** command if you are using ERPLAB Studio.] 
+The next step is to place an **end**; statement near the end of the script, after the line with the **ALLERP=ERP** command and before the line with the **eeglab redraw** command.  It needs to go before the **eeglab redraw** command, because you only want to update the EEGLAB GUI after you've finished looping through all the subjects. 
 
 The whole script should look something like this:  
 
