@@ -122,7 +122,9 @@ The last line will print a message to the command line near the beginning of eac
 
  
 
-The next step is to place an **end**; statement near the end of the script, after the line with the **ALLERP=ERP** command and before the line with the **eeglab redraw** command.  It needs to go before the **eeglab redraw** command, because you only want to update the EEGLAB GUI after you've finished looping through all the subjects. The whole script should look something like this:  
+The next step is to place an **end**; statement near the end of the script, after the line with the **ALLERP=ERP** command and before the line with the **eeglab redraw** command.  It needs to go before the **eeglab redraw** command, because you only want to update the EEGLAB GUI after you've finished looping through all the subjects. [Note that you should not include the **eeglab redraw** command if you are using ERPLAB Studio.] 
+
+The whole script should look something like this:  
 
     subject_list = {'S1', 'S2', 'S3', 'S4', 'S5', 'S6'};
 
@@ -194,7 +196,7 @@ Notice that all of the lines between **for** and **end** have been indented.  Th
 
 Try running the script.  If you watch the command window, you should see it do the processing for each subject.
 
-In the version of the script shown above, only the final dataset (created by the artifact detection function) is saved into the ALLEEG structure with the **eeg_store** command.  If your script does this, then you should be able to look in the **Datasets** menu after running the script and see this dataset for each subject.
+In the version of the script shown above, only the final dataset (created by the artifact detection function) is saved into the ALLEEG structure with the **eeg_store** command.  If your script does this, then you should be able to look in the **EEGsets** panel or **Datasets** menu after running the script and see this dataset for each subject.
 
 However, only the final **ERP** is saved in the **ALLERP** variable and is visible in the **ERPsets** menu. To fix this, you can replace the **ALLERP = ERP**; line with the following:  
 
@@ -216,7 +218,7 @@ At the end of each iteration of your loop, you will store the **ERP** you've cre
 
 You might want to take a look at the file Script3c.m to see how all of this is supposed to look.
 
-Once you have this new stuff inserted into your script, try running the script again. You should now see all of the ERPs in your **ERPsets** menu. With this stuff in your script, you no longer need to quit and relaunch EEGLAB before running your script.
+Once you have this new stuff inserted into your script, try running the script again. You should now see all of the ERPs in your **ERPsets** panel/menu. With this stuff in your script, you no longer need to quit and relaunch ERPLAB Studio or EEGLAB before running your script.
 
 ----
 <table style="width:100%">
