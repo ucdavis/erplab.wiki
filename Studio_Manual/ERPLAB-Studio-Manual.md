@@ -24,7 +24,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Scripting](./Scripting-Guide)
 - [Boundary Events and Disabled Events](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)
 - [The EventList Structure](./ERPLAB-Studio:-EVENTLIST-Structure)
-	- [Creating an EventList](./ERPLAB-Studio:-EVENTLIST-Structure)
+	- [Creating an EventList](./ERPLAB-Studio:-Creating-An-EVENTLIST)
 	- [Exporting, Importing, and Editing an EventList](./ERPLAB-Studio:-Exporting,-Editing,-and-Importing-EVENTLISTS)
 - [Filtering Overview](./ERPLAB-Studio:-Filtering-Overview)
 - [BINLISTER Overview](./ERPLAB-Studio:-BINLISTER-Overview)
