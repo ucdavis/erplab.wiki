@@ -28,14 +28,14 @@ An important property of the **6_MMN** dataset is that all of the channels have 
 
 When you apply ICA, it is usually best to make sure that all channels have the same reference. However, it is also useful to have bipolar channels for the EOG signals so that you can better see the artifacts. Although these two goals appear to conflict, we can achieve both of them by creating additional bipolar VEOG and HEOG channels but then excluding them from the ICA process.
 
-> We recommend keeping uncorrected versions of the bipolar EOG signals so you can use them to (a) determine which independent components correspond to artifacts, (b) reject trials for which the eyes were closed or moving at the time of the stimulus, and (c) assess how well the ICA removed the artifacts. You can read Chapter 9 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92) for the logic behind this recommendation and [Zhang et al, 2024](http://doi.org/10.1111/psyp.14511) for a detailed approach to assessing the effectiveness of ICA.
+> We recommend keeping uncorrected versions of the bipolar EOG signals so you can use them to (a) determine which independent components correspond to artifacts, (b) reject trials for which the eyes were closed or moving at the time of the stimulus, and (c) assess how well the ICA removed the artifacts. You can read Chapter 9 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92) for the logic behind this recommendation and [Zhang et al (2024)](http://doi.org/10.1111/psyp.14511) for a detailed approach to assessing the effectiveness of ICA.
 
 You will create the bipolar VEOG signal by subtracting the voltage above the eyes (the **FP2** channel) from the voltage below the eyes (the **VEOG_lower** channel). You will create the bipolar HEOG signal by subtracting the voltage to the left of the eyes (the **HEOG_left** channel) from the voltage to the right of the eyes (the **HEOG_right** channel). 
 
 To implement these subtractions, go to the **Channel Operations** panel, make sure the **Mode** is set to **Modify Existing** dataset, and enter these equations as shown in the screenshot:
 
-`**ch32 = ch31 - ch15 label VEOG-bipolar**
-**ch33 = ch30 - ch29 label HEOG-bipolar**`
+`ch32 = ch31 - ch15 label VEOG-bipolar<br>
+ch33 = ch30 - ch29 label HEOG-bipolar`
 
 ![Channel Operations](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/3-Channel_Operations.png)  
 
