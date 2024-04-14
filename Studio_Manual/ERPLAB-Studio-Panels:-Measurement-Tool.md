@@ -1,6 +1,6 @@
 The **Measurement Tool** is used to measure features of the ERP waveforms, such as amplitudes and latencies.
 
-The basic idea is that you specify a set of ERPsets, a set of bins, a set of channels, and a specific measurement to be performed (e.g., peak latency between 300 and 600 ms), and then the tool performs all of the measurements and saves them in a text file. For example, the settings shown in the screenshot below would measure the peak latency between 200 and 400 ms from channels 13, 14, and 21 in bins 3 and 4 from ERPsets 1-6.
+The basic idea is that you specify a set of ERPsets, a set of bins, a set of channels, and a specific measurement to be performed (e.g., peak latency between 300 and 600 ms), and then the tool performs all of the measurements and saves them in a text file. For example, the settings shown in the screenshot below would measure the latency of the most positive peak between 200 and 400 ms from channels 13, 14, and 21 in bins 3 and 4 from ERPsets 1-6.
 
 ![Measurement Tool Panel](./images/Studio-Manual/Panels_Measurement_Tool.png)
 
@@ -8,7 +8,7 @@ We strongly recommend viewing the measures from the individual ERP waveforms to 
 
 ![Measurement Tool Panel](./images/Studio-Manual/Panels_Measurement_Tool_Preview.png)
 
-To create this screenshot, the settings on the right side of the window were set up to show **All** channels with a **Separate** plot region for each channel. In addition, **All** bins are selected. It is then possible to select which ERPset is shown by clicking the < and > buttons.
+To create this plot shown in this screenshot, the settings on the right side of the window were set up to show **All** channels with a **Separate** plot region for each channel. In addition, **All** bins are selected. It is then possible to select which ERPset is shown by clicking the < and > buttons.
 
 > Note that the main ERPLAB Studio GUI is deactivated while the Preview window is open.
 
