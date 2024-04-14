@@ -2,6 +2,8 @@ The **Filtering** panel (in both the EEG and ERP tabs) allows you to apply a bid
 
 *See the [Filtering Overview](./ERPLAB-Studio:-Filtering-Overview) page in the ERPLAB Studio Manual for a more detailed description of ERPLAB’s filtering tools.*
 
+![Filtering](./Studio_Manual/Images-Panels/37_Filtering.jpg)
+
 If you click the **Advanced** button, you can obtain additional control over the filtering and view the impulse response function and frequency response function of the filter (see the [Filtering Overview](./ERPLAB-Studio:-Filtering-Overview) page for details).
 
 A **Remove DC Offset** option is available for EEG data. You should ordinarily select this option when you are filtering continuous EEG data to avoid artifacts at the beginning and end of the data. This will remove the mean voltage from each channel prior to filtering. 
