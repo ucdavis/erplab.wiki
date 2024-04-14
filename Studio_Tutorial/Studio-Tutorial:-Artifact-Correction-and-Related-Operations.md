@@ -34,8 +34,7 @@ You will create the bipolar VEOG signal by subtracting the voltage above the eye
 
 To implement these subtractions, go to the **Channel Operations** panel, make sure the **Mode** is set to **Modify Existing** dataset, and enter these equations as shown in the screenshot:
 
-**ch32 = ch31 - ch15 label VEOG-bipolar**
-
+**ch32 = ch31 - ch15 label VEOG-bipolar**\
 **ch33 = ch30 - ch29 label HEOG-bipolar**
 
 ![Channel Operations](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/3-Channel_Operations.png)  
