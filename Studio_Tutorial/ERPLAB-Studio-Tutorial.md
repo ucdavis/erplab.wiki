@@ -20,11 +20,11 @@ If you have questions about using the software or comments of general interest, 
 - [General Overview](./Studio-Tutorial:-General-Overview)
 - [Importing EEG Data](./Studio-Tutorial:-Importing-EEG-Data)
 - [Design of the Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment)
-- [Loading and Plotting EEG and ERP Data](./Studio-Tutorial:-Loading-and-Viewing-the-Data)
+- [Loading and Viewing the Data](./Studio-Tutorial:-Loading-and-Viewing-the-Data)
 
 ### Part 2- Basic EEG Processing
 
-- [Filtering EEG](./Studio-Tutorial:-Filtering-the-EEG)
+- [Filtering the EEG](./Studio-Tutorial:-Filtering-the-EEG)
 - [Events and the EventList](./Studio-Tutorial:-Events-and-the-EventList)
 - [Assigning Events to Bins](./Studio-Tutorial:-Assigning-Events-to-Bins)
 - [Epoching and Baseline Correction](./Studio-Tutorial:-Epoching-and-Baseline-Correction)

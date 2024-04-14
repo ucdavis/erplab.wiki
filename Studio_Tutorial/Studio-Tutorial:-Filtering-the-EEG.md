@@ -1,6 +1,6 @@
 Now let’s take a look at a basic EEG processing step, namely filtering. Go back to the **EEG** tab, and make sure that **6_N400** is still loaded and selected in the **EEGsets** panel. 
 
-![EEGset](./Studio_Tutorial/Images_Part_2_EEG/10a-EEGsetspng)
+![EEGset](./Studio_Tutorial/Images_Part_2_EEG/10a-EEGsets.png)
 
 It’s very useful to look at the EEG over the entire session, which lasted about 400 seconds in this experiment. In the **Plot Settings** panel, change the **Time Range** to 400 seconds and the **Vertical Scale** to 200 microvolts, as shown in the screenshot below. If you look in the plotting region, you’ll see that the EEG drifts a tremendous amount over the 400-second recording session in this subject.
 

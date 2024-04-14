@@ -4,11 +4,11 @@ We’re now ready to begin processing the N400 data. To be efficient, the tutori
 
 ### Downloading the data
 
-You should download the tutorial from this link: https://ucdavis.app.box.com/v/studio-tutorial. Download the entire folder, which should be named **Studio_Tutorial_Files**.
+You should download the data for the tutorial from this link: https://ucdavis.app.box.com/v/studio-tutorial. Download the entire folder, which should be named **Studio_Tutorial_Files**.
 
 ### Launching ERPLAB Studio
 
-Launch ERPLAB Studio by entering `estudio` into the Matlab Command Window. Note that it may take quite a bit of time to launch.
+Launch ERPLAB Studio by entering **estudio** into the Matlab Command Window (followed by Enter or Return). Note that it may take quite a bit of time to launch.
 
 ![Launch](./Studio_Tutorial/Images_Part_1_Background/3a-Launch.png)
 
