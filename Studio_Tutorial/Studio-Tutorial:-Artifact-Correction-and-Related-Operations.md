@@ -75,7 +75,7 @@ In this particular experiment, event code 1 occasionally appears during break pe
 
 Make sure that the panel is set as shown in the screenshot, and then click **Preview**. You will see a window like the one shown in the screenshot below. Time periods that will be deleted are shaded in red. You can see that the first ~9 seconds are marked for deletion, with the deletion period ending 500 ms before the event code after the break. If you go to the end of the dataset (by typing 583 in the box between the < and > symbols), you can see that the break at the end of the dataset is also marked for deletion, with the deletion period starting 1500 ms after the last event code.
 
-![Time Deletion](./Images_Part_2_ICA_and_Interpolation/5-Time-Deletion.jpg) 
+![Time Deletion](./Studio_Tutorial/Images_Part_2_ICA_and_Interpolation/5-Time-Deletion.jpg) 
 
 Now close the preview window, click **Finalize** in the **Delete Time Segments** panel, and save the new EEGset as **6_MMN_filt_bipolar_extremefilt_del**. You can see that there is now a boundary event (code -99) at the beginning of the dataset, with the first real event (code 180) occurring 500 ms after the start of the EEGset.
 
