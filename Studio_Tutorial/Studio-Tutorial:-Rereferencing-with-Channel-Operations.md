@@ -18,12 +18,12 @@ To start the re-referencing process, go to the **Channel Operations** panel. [No
 
 Now we need to fill the text box at the top of the panel with the equations for creating the re-referenced channels. We want a series of equations like this:
 
-`nch1 = ch1 - ch21 Label FP1\
+**nch1 = ch1 - ch21 Label FP1\
 nch2 = ch2 - ch21 Label F3\
 nch3 = ch3 - ch21 Label F7`\
 [and so on for the remaining scalp channels]\
 `nch29 = ch29  Label HEOG\
-nch30 = ch30  Label VEOG`
+nch30 = ch30  Label VEOG**
 
 Note that we are not re-referencing channels 29 and 30, which are already bipolar channels. However, we want them in the new ERPset, so we are simply copying them.
 
