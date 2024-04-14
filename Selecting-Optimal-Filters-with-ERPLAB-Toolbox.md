@@ -15,7 +15,7 @@ As described in [Zhang et al. (2024a)](http://doi.org/10.1111/psyp.14531), we de
 Our approach to quantifying data quality uses the _standardized measurement error_ (SME), which assesses the noise level of a given participant’s data with respect to a specific amplitude or latency score. A smaller SME means lower noise, and filters generally decrease the SME. You can read more about the SME at:<br>
 * Blog post: [A New Metric for Quantifying ERP Data Quality](https://erpinfo.org/blog/2020/4/28/data-quality)
 * Published papers: 
-1.      [Standardized measurement error: A universal metric of data quality for averaged event-related potentials](https://onlinelibrary.wiley.com/doi/10.1111/psyp.13793)
+1.      [Standardized measurement error: A universal metric of data quality for averaged event-related potentials]](https://doi.org/10.1111/psyp.13793) ([free version](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169536/))
 2.      [Variations in ERP data quality across paradigms, participants, and scoring procedures](https://doi.org/10.1111/psyp.14264)
 
 For latency scores (e.g., peak latency, 50% area latency), we simply use the SME to quantify the data quality resulting from a given filter. For amplitude scores (e.g., peak amplitude, mean amplitude, area amplitude), a filter may reduce the score (the _signal_) in addition to reducing the noise, and it is important to assess the reduction in noise relative to the reduction in signal. Thus, our approach uses the _signal-to-noise ratio_ (SNR) to evaluate the effects of filters on amplitude scores. The signal is defined as the score itself, and the noise is defined as the SME for that score. When the SNR is quantified in this manner, we refer to it as the SNR<sub>SME</sub>.
