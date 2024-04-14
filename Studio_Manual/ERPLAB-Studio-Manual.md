@@ -85,7 +85,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Bin Operations](./ERPLAB-Studio:-Bin-Operations)
 - [Filtering](./ERPLAB-Studio:-Filtering)
 - [Baseline Correction & Linear Detrend](./ERPLAB-Studio:-Baseline-Correction-and-Linear-Detrending)
-- [Average Across ERPsets](./ERPLAB-Studio:-Average-Across_ERPsets)
+- [Average Across ERPsets](./ERPLAB-Studio:-Average-Across-ERPsets)
 - [Append ERPsets](./ERPLAB-Studio:-Append-ERPsets)
 - [Measurement Tool](./ERPLAB-Studio-Panels:-Measurement-Tool)
 - [EventList](./ERPLAB-Studio:-EventList)
