@@ -21,7 +21,7 @@ This Scripting Guide does not assume that you know anything about programming in
 	 * [Organizing your files](./Getting-Started-With-This-Scripting-Guide#organizing-your-files)
 	 * [Keeping the GUI synced with your scripts](./Getting-Started-With-This-Scripting-Guide#keeping-the-gui-synced-with-your-scripts)
 	 * [If you already know a little about scripts or programming…](./Getting-Started-With-This-Scripting-Guide#if-you-already-know-a-little-about-scripts-or-programming)
-* [Example 1: The World's Simplest EEGLAB/ERPLAB Script](./Example-1:-The-World's-Simplest-EEGLAB-ERPLAB-Script)
+* [Example 1: The World's Simplest EEGLAB/ERPLAB Script](./Example-1:-The-World's-Simplest-EEGLAB–ERPLAB-Script)
 	 * [Getting started](./Example-1:-The-World's-Simplest-EEGLAB-ERPLAB-Script#getting-started)
 	 * [Loading a dataset with the GUI to create a history](./Example-1:-The-World's-Simplest-EEGLAB-ERPLAB-Script#loading-a-dataset-with-the-gui-to-create-a-history)
 	 * [Executing a command from the command line](./Example-1:-The-World's-Simplest-EEGLAB-ERPLAB-Script#executing-a-command-from-the-command-line)
