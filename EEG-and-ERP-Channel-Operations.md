@@ -35,6 +35,10 @@ However, you could not have a list of equations that began with channel 12 (beca
 
 One of the main uses of Channel Operations is to re-reference EEG or ERP data (or to reference data that were recorded without a reference). Detailed examples are given in the section of the Studio Tutorial on [re-referencing](./Studio-Tutorial/-Re%E2%80%90Referencing-with-Channel-Operations). That example involves re-referencing an ERPset, but the same principles apply to re-referencing an EEGset.
 
+
+### The Reference Assistant
+Re-referencing your electrodes will require you to create an equation for each channel being re-referenced. This could be a lot of equations.  To make life easier (and reduce typos), Channel Operations contains a **Reference assistant** button that can create the equations for you.  You simply specify what you want subtracted away from each channel, and which channels should be re-referenced, and it will fill in the appropriate equations. For details, see the section of the Studio Tutorial on [re-referencing](./Studio-Tutorial/-Re%E2%80%90Referencing-with-Channel-Operations).
+
 ## Deleting Channels
 
 In ERPLAB Studio, you can delete channels using the **Edit/Delete Channels & Locations** panel (in either the EEG tab or the ERP tab).
@@ -96,6 +100,3 @@ Equations can be added together to combine noise, like in this example:
 ```
 nch1 = ch1 + 2*whitenoise(1) + 2*linenoise(60, ‘random’, 1) label F3 plus white noise and line noise
 ```
-
-## The Reference Assistant
-Re-referencing your electrodes will require you to create an equation for each channel being re-referenced. This could be a lot of equations.  To make life easier (and reduce typos), Channel Operations contains a **Reference assistant** button that can create the equations for you.  You simply specify what you want subtracted away from each channel, and which channels should be re-referenced, and it will fill in the appropriate equations. For details, see the section of the Studio Tutorial on [re-referencing](./Studio-Tutorial/-Re%E2%80%90Referencing-with-Channel-Operations).
