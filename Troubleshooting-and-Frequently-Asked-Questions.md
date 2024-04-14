@@ -26,7 +26,7 @@
 
 * [I have just imported my data, and I tried looking at it with EEGLAB's plot scrolling data function, and I cannot see any (or some) of my channels. What is wrong?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-have-just-imported-my-data-and-i-tried-looking-at-it-with-eeglabs-plot-scrolling-data-function-and-i-cannot-see-any-or-some-of-my-channels--what-is-wrong)
 
-### [Importing Epochs](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#importing-epoched-data)
+### [Problems with Epoched Data](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#problems-with-epoched-data)
 * [I have already epoched my data in EEGLAB. Is it possible to add an EventList to a dataset that was epoched using EEGLAB?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-have-already-epoched-my-data-in-eeglab--is-it-possible-to-add-an-eventlist-to-a-dataset-that-was-epoched-using-eeglab)
 * [I want to use BINLISTER on data that have already been epoched (in EEGLAB or ERPLAB). Is there any way to do this?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-want-to-use-binlister-on-data-that-have-already-been-epoched-in-eeglab-or-erplab--is-there-any-way-to-do-this)
 
@@ -103,7 +103,7 @@ ERPLAB Studio sometimes gets slow if it has been running for a long time, and yo
 
 You probably recorded at DC, and many or all of your channels may have a large DC offset that puts them out of the range of values shown in the window.  You can solve this by high-pass filtering your data before plotting. Alternatively, you can select the **Remove DC** option in the Plot Settings panel (ERPLAB Studio) or in the `Plot > Channel data (scroll) window`, go to ``'Display' menu -> 'Remove DC offset'`` (ERPLAB Classic).
 
-## Importing Epoched Data
+## Problems with Epoched Data
 #### I have already epoched my data in EEGLAB.  Is it possible to add an EventList to a dataset that was epoched using EEGLAB?
 
 Not usually (see next question for a trick).  To use most ERPLAB functions, you must create the EventList in the continuous data and use ERPLAB's "bin epoching" function to epoch your data.  ERPLAB creates links between the EventList and the event information in the continuous data, and many ERPLAB functions would "break" if we tried to create an EventList on an epoched dataset.  The next answer also provides a trick that works in many cases.  If this does not work, you may need to write your own scripts to do this.
