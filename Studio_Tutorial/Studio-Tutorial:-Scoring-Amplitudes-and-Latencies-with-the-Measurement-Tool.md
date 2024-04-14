@@ -24,7 +24,7 @@ You can now see the waveforms overlaid on top of the measurement window (indicat
 
 Once you are finished previewing the scores, click **Close** to close the preview window and go back to the **Measurement Tool** panel. We're almost ready to save the measured values to a text file, but first we need to specify the format of the information that will be saved in the file. To do this, click the **Options** button on the **Output** line, select **One ERPset per line (wide format)**, and click **OK**.
 
-![Measurement Tool Options](./Studio_Tutorial/Images_Part_3_ERP/32-Measurement-Tool-Options)  
+![Measurement Tool Options](./Studio_Tutorial/Images_Part_3_ERP/32-Measurement-Tool-Options.jpg)  
 
 Now go back to the **Measurement Tool** panel and click **Save measures**. This will cause a file named **N400_mean_amplitude.txt** to be created in the Current Folder. If you open the file in a spreadsheet program such as Excel, you should see something like the screenshot below. With the **wide** format, each row corresponds to one ERPset (typically one participant) and each column corresponds to a combination of a bin and channel. This format is useful for creating spreadsheets and for ANOVA-oriented programs such as JASP.
 
