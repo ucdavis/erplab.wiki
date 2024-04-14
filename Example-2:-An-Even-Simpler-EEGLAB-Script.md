@@ -1,4 +1,3 @@
-## Example 2: An Even Simpler EEGLAB Script
 _Note: A complete version of this script is available in **Test_Data > Script_Examples > Script2.m**._
 
 I know I said that the last example was the world's simplest EEGLAB script, but that was a little fib. Now we're going to make that script even simpler to show you a little more about Matlab commands.  Remember that your previous script looked something like this:  

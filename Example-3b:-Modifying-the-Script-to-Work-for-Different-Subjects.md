@@ -1,4 +1,3 @@
-## Example 3b: Modifying the Script to Work for Different Subjects
 _Note: A complete version of this script is available in **Test_Data > Script_Examples > Script3b.m**._
 
 The script you made in the previous step is nice for processing the data from subject **S1**, but it would be a hassle to make it work for subject **S2**, because you'd have to change every instance of **S1** to **S2** in the script.  In this example, you'll learn how to make the script more flexible so that it can easily work for other subjects.

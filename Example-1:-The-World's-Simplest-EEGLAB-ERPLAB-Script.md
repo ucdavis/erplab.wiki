@@ -1,4 +1,3 @@
-## Example 1: The World's Simplest EEGLAB/ERPLAB Script
 _Note: A complete version of this script is available in **Test_Data > Script_Examples > Script1.m**.  However, this script may not work on your computer, because it assumes that the **Test_Data** folder is in a specific location.  See instructions below for details._
 
 In this example, we will do a single EEGLAB step—loading a dataset—in the GUI, look at the history this creates, and then turn it into the world's simplest EEGLAB script.  This will give you the basic idea, and more useful scripts will be shown in the following sections.

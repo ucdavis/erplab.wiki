@@ -1,4 +1,3 @@
-## Example 4: A Complete Data Processing Script
 _Note: A complete version of this script is available in **Test_Data > Script_Examples > Script4.m**.  There is also a script named **Script4_cleanup.m**, which you can use to delete the files created by this script._
 
 Our next example is a more sophisticated and complete script for processing.  The script has plenty of internal documentation, so we won't explain it line by line here.  However, we'll describe a few new things that were not covered in the previous scripts.

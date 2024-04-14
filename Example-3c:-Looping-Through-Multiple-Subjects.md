@@ -1,4 +1,3 @@
-## Example 3c: Looping Through Multiple Subjects
 _Note: A complete version of this script is available in **Test_Data > Script_Examples > Script3c.m**._
 
 The script you made in the previous step can process the data for one subject at a time.  To process the next subject, you need to open the script, change the value of the **subject** variable, and then run the script again.  There must be an easier way!
