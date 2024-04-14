@@ -4,7 +4,7 @@ The **Spectral Analysis** panel in the ERP tab allows you to view the frequency 
 
 You can show the amplitude, the power, the phase, or the log of the amplitude (dB). Ordinarily, a Hamming window is applied to the data before the spectrum is computed, but this can be disabled.
 
-![Spectral Analysis](../Studio_Manual/Images-Panels/29_Spectral_Analysis.png) 
+![Spectral Analysis](./Studio_Manual/Images-Panels/29_Spectral_Analysis.png) 
 
 Here is an example, showing the spectra for two bins at each of six different channels:
 
