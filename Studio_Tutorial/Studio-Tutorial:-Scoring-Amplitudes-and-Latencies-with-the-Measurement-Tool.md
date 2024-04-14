@@ -12,8 +12,28 @@ Now go to the **Measurement Tool** panel and set it up as shown in the screensho
 
 ![Measurement Tool](./Studio_Tutorial/Images_Part_3_ERP/31-Measurement-Tool.jpg)  
 
-We are going to measure from the Cz, CPz, and Pz channels. You can select these channels by clicking **Browse** on the **Channel** line. That will give you channels 13, 14, and 21 (corresponding to Pz, CPz, and Cz, respectively). But let’s order them from front to back, so put **24 14 13** in the **Channel** box. 
+We are going to measure from the Cz, CPz, and Pz channels. You can select these channels by clicking **Browse** on the **Channel** line. That will give you channels 13, 14, and 21 (corresponding to Pz, CPz, and Cz, respectively). 
 
 We’re going to measure the mean voltage from 300–500 ms, so put **300 500** in the **Window** box. Finally, put **N400_mean_amplitude** in the **Output** box. This is the name of the text file where the amplitude values will be written (in the current folder).
 
-It’s a very good idea to visualize the measurements on the actual ERP waveforms so you can make sure that the measurement parameters are actually appropriate for the data. To do this, click the **Preview** button.
+It’s a very good idea to visualize the measurements on the actual ERP waveforms so you can make sure that the measurement parameters are actually appropriate for the data. To do this, click the **Preview** button. In the window that appears, set **Show bins** to **All** and set **Show chans** to **All** and **Separate** as shown in the screenshot below.
+
+![Measurement Tool Preview](./Studio_Tutorial/Images_Part_3_ERP/32-Measurement-Tool-Preview.jpg)  
+
+You can now see the waveforms overlaid on top of the measurement window (indicated with the gray shading). The measured values are shown in the table at the bottom of the window. The data from the first ERPset are currently being shown, but you can see the data for the other ERPsets by clicking the **<** or **>** buttons in the **Show ERPsets** line (or typing a number in the text box). You can also overlay the data for all the ERPsets by selecting **All** in the **Show ERPsets** line.
+
+Once you are finished previewing the scores, click **Close** to close the preview window and go back to the **Measurement Tool** panel. We're almost ready to save the measured values to a text file, but first we need to specify the format of the information that will be saved in the file. To do this, click the **Options** button on the **Output** line, select **One ERPset per line (wide format)**, and click **OK**.
+
+![Measurement Tool Options](./Studio_Tutorial/Images_Part_3_ERP/32-Measurement-Tool-Options)  
+
+Now go back to the **Measurement Tool** panel and click **Save measures**. This will cause a file named **N400_mean_amplitude.txt** to be created in the Current Folder. If you open the file in a spreadsheet program such as Excel, you should see something like the screenshot below. With the **wide** format, each row corresponds to one ERPset (typically one participant) and each column corresponds to a combination of a bin and channel. This format is useful for creating spreadsheets and for ANOVA-oriented programs such as JASP.
+
+![N400 Measures](./Studio_Tutorial/Images_Part_3_ERP/34-Measures.jpg)  
+
+Now let's try it with the **long** format. Click the **Options** button on the **Output** line, select **One measurement per line (long format)**, and click **OK**.  Go back to the **Measurement Tool** panel and click **Save measures** again. This will overwrite the **N400_mean_amplitude.txt** file. If you open the file in a spreadsheet program, you should see something like the screenshot below. With the **long** format, each row contains the value from a single ERPset, channel, and bin. This format is useful for
+ (typically one participant) and each column corresponds to a combination of a bin and channel. This format is useful for regression-oriented statistics packages such as R.
+
+![N400 Measures](./Studio_Tutorial/Images_Part_3_ERP/35-Measures2.jpg)  
+
+
+
