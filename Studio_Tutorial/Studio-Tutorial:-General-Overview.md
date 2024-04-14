@@ -14,7 +14,7 @@ Here’s a little trick that can make it easier: If you have two versions of Mat
 
 ### Installing ERPLAB Studio
 
-ERPLAB Studio requires that you have a recent version of Matlab and a recent version of EEGLAB. ERPLAB Studio and ERPLAB Classic share a great deal of code are downloaded together. [Click here](./Installation) for detailed installation instructions or watch [this video](ADD LINK).
+ERPLAB Studio requires that you have a recent version of Matlab and a recent version of EEGLAB. ERPLAB Studio and ERPLAB Classic share a great deal of code are downloaded together. [Click here](./Installation) for detailed installation instructions.
 
 ### Troubleshooting and Other Resources
 
@@ -62,5 +62,5 @@ The next step is to create averaged ERP waveforms by averaging multiple EEG epoc
 
 ![ERP Tab Example](./Studio_Tutorial/Images_Part_1_Background/1b-ERP_Tab_Example.png) 
 
-You may then perform additional processing operations (e.g., filtering, making difference waves). You can then measure the amplitudes and latencies of the ERP components using the **Measurement Tool**. You can make publication-quality ERP waveform figures using the **Advanced Waveform Viewer**.
+You may then perform additional processing operations (e.g., filtering, making difference waves). You can then measure the amplitudes and latencies of the ERP components using the [**Measurement Tool**](./ERPLAB-Studio-Panels:-Measurement-Tool). You can make publication-quality ERP waveform figures using the **Advanced Waveform Viewer** (access from the [**Plotting Options**](./ERPLAB-Studio:-Plotting-Options-Popup-Menu) popup menu).
 
