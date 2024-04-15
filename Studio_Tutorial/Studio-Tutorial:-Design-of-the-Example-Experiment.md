@@ -12,8 +12,8 @@ Many studies have shown that a word will elicit a larger N400 component if it is
 
 The table below lists the event codes for the N400 experiment. An event code was produced for each prime word and each target word, and different codes were used depending on whether the target was semantically related or unrelated to the prime on that trial. Note that we used two different lists of words (for counterbalancing purposes), and that was also indicated by the event codes. An event code was also generated for each buttonpress response, with a code of 201 for correct responses and 202 for incorrect responses. Thus, a sequence of three event codes occurred on each trial (prime, target, and response).
 
-|-------|**Word Type**|**Relatedness**|**Word List**|**Event Code**|**Occurrences**|
-|**Stimuli**|Prime|Related|List 1|111|30| |
+|-------|Word Type|Relatedness|Word List|Event Code|Occurrences|
+|Stimuli|Prime|Related|List 1|111|30| |
 |-------|Prime|Related|List 2|112|30| |
 |-------|Prime|Unrelated|List 1|121|30| |
 |-------|Prime|Unrelated|List 2|122|30| |
@@ -22,8 +22,8 @@ The table below lists the event codes for the N400 experiment. An event code was
 |-------|Target|Unrelated|List 1|221|30| |
 |-------|Target|Unrelated|List 2|222|30| |
 |-------|-------|-------|-------|-------|-------|					
-|-------|**Accuracy**|-------|-------|**Event Code**|-------|	
-|**Responses**|correct|-------|-------|201|Variable|
+|-------|Accuracy|-------|-------|Event Code|-------|	
+|Responses|correct|-------|-------|201|Variable|
 |-------|incorrect|-------|-------|202|Variable|
 
 You can see these event codes in the screenshot below, which shows a 5-second period of EEG data. Event code 121 (a prime from list 1 that will be followed by an unrelated target) is followed by event code 221 (a target from list 2 that was preceded by an unrelated prime) and then by event code 201 (a correct response).
