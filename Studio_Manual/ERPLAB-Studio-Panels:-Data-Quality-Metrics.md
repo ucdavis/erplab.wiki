@@ -2,7 +2,7 @@
 ERPLAB contains multiple routines designed to allow users to quantify the quality of their data. This page provides a general overview of how these routines work together. Details of implementation are provided in the manual pages for the **Compute Averaged ERPs** panel and the **Average Across ERPsets** panel. Here, we provide the big picture.
 
 ### Continuous EEG Data Quality Metrics
-Most of this page is devoted to data quality metrics that focus on the quality of amplitude and latency values obtained from averaged ERP waveforms. However, we also provide a [**Spectral Data Quality**](./ERPLAB-Studio:-Spectral-Data-Quality) routine for continuous EEG that can give you coarse information about the amount of power in different frequency bands (e.g., line noise at 50 or 60 Hz).
+Most of this page is devoted to data quality metrics that focus on the quality of amplitude and latency values obtained from averaged ERP waveforms. However, we also provide a [**Spectral Data Quality**](./ERPLAB-Studio-Panels:-Spectral-Data-Quality) routine for continuous EEG that can give you coarse information about the amount of power in different frequency bands (e.g., line noise at 50 or 60 Hz).
 
 ### ERP Data Quality Metrics
 At present, we directly support four classes of metrics of data quality that are automatically computed at the time of averaging and stored in the ERPset. You can also compute and view these metrics without averaging using the **Compute Data Quality Metrics** panel (in the EEG tab). Here are the metrics:

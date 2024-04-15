@@ -1,4 +1,4 @@
-The **Artifact Detection** panel is an interface into ERPLAB’s artifact detection tools (see the [Manual page on Artifact Detection](./ERPLAB-Studio:-Artifact-Detection-in-Epoched-EEG) for an extended description).
+The **Artifact Detection** panel is an interface into ERPLAB’s artifact detection tools (see the [Manual page on Artifact Detection](./ERPLAB-Studio-Panels:-Artifact-Detection-in-Epoched-EEG) for an extended description).
 
 This panel uses either visual inspection or automated algorithms to "mark" epochs containing artifacts. The marked epochs still remain in the dataset, but they are excluded when averaged ERPs are created (unless you tell the averaging routine to include them). If an artifact is confined to a single channel, you may instead interpolate the voltages for the channel in epochs containing artifacts using the **Interpolate marked epochs** option in the **Interpolate Channels** panel. You can select epochs to be marked using either automatic or manual detection.
 
