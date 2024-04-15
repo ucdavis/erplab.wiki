@@ -10,7 +10,7 @@ Here we are going to detect epochs with blinks in the VEOG channel (channel 30).
 
 The **Moving window** width should be set to **200** ms, with a **Window step** of **50** ms. The **Threshold** should be set to **50**.
 
-This algorithm will scan the selected channel(s) in each epoch, sliding a moving window across the epoch. For each window position, it will calculate the difference in mean voltage between the first half and the second half of the moving window. If this difference exceeds the threshold, the epoch will be marked. See the [manual page on artifact detection](./ERPLAB-Studio:-Artifact-Detection-in-Epoched-EEG) for more details.
+This algorithm will scan the selected channel(s) in each epoch, sliding a moving window across the epoch. For each window position, it will calculate the difference in mean voltage between the first half and the second half of the moving window. If this difference exceeds the threshold, the epoch will be marked. See the [manual page on artifact detection](./ERPLAB-Studio-Panels:-Artifact-Detection-in-Epoched-EEG) for more details.
 
 Click **Run**, and you will then see the standard window for naming the EEGset that will be created by this operation. Click **Okay** to confirm the name of the new EEGset, which adds **_ar** to the end of the previous EEGset name.
 

@@ -1,6 +1,6 @@
 When we create an ERPset containing averaged ERP waveforms, we often want to combine trials with different event codes into the same average. For example, the N400 experiment used separate event codes to indicate which of the two word lists was used for a given trial, but we want to average together the trials from the different word lists. 
 
-Also, we won’t be making averages for the response event codes, but we want to use those codes to exclude trials with incorrect responses from our averaged ERPs. Thus, we need a sophisticated way of indicating which events should be combined together when we average the data to create an ERPset. We call this process *assigning events to bins*, and ERPLAB accomplishes this with a routine called **BINLISTER** ([click here](./ERPLAB-Studio:-BINLISTER-Overview) for details of how BINLISTER works).
+Also, we won’t be making averages for the response event codes, but we want to use those codes to exclude trials with incorrect responses from our averaged ERPs. Thus, we need a sophisticated way of indicating which events should be combined together when we average the data to create an ERPset. We call this process *assigning events to bins*, and ERPLAB accomplishes this with a routine called **BINLISTER** ([click here](./ERPLAB-Studio-Panels:-BINLISTER-Overview) for details of how BINLISTER works).
 
 A **bin** is a set of averaged ERP waveforms—one for each electrode site—that were created by averaging together a specific set of trials. In our N400 experiment, for example, we will create four bins:
 - Bin 1: Primes followed by a related target
@@ -65,7 +65,7 @@ Bin 4
 Target word, unrelated to previous prime, followed by correct response
 .{221;222}{t<200-1500>201}`
 
-The details of the bin descriptor file syntax are described in the [BINLISTER Overview](./ERPLAB-Studio:-BINLISTER-Overview) and Chapter 6 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92), but some aspects of the syntax are fairly obvious here. Each bin is described with three lines. The first line just gives the bin number. The second line is a text label that describes the contents of the bin (and can be whatever you want). The third line is the actual bin descriptor. 
+The details of the bin descriptor file syntax are described in the [BINLISTER Overview](./ERPLAB-Studio-Panels:-BINLISTER-Overview) and Chapter 6 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92), but some aspects of the syntax are fairly obvious here. Each bin is described with three lines. The first line just gives the bin number. The second line is a text label that describes the contents of the bin (and can be whatever you want). The third line is the actual bin descriptor. 
 
 Each bin descriptor contains one or more event codes inside curly brackets. For example, Bin 2 contains **121;122** inside the curly brackets, indicating that event codes 121 or 122 should be used as the time-locking event for this bin. Bins 3 and 4 contain a second set of curly brackets that indicate what must follow the time-locking event code. The text **t<200-1500>201** means that the time-locking event code must be followed within 200-1500 ms by an event code 201. For example, an event code of 221 will be assigned to Bin 4 if and only if it is followed by a correct response (event code 201) within 200 to 1500 ms.
 
