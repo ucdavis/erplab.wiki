@@ -6,7 +6,7 @@ You should set it up as shown in the screenshot below. It should be set to exclu
 
 ![Averaging Panel](./Studio_Tutorial/Images_Part_2_EEG/28-Averaging_Panel.png)  
 
-The averaging tool also runs a set of functions to estimate the data quality of the averaged ERPs. To find out about these functions, you can read the [manual page about ERPLAB’s data quality metrics](./ERPLAB-Studio:-Data-Quality-Metrics). For now, you can leave the panel set to **On – default parameters**. Note that you can use the **Compute Data Quality Metrics** panel to compute the data quality metrics without averaging.
+The averaging tool also runs a set of functions to estimate the data quality of the averaged ERPs. To find out about these functions, you can read the [manual page about ERPLAB’s data quality metrics](./ERPLAB-Studio-Panels:-Data-Quality-Metrics). For now, you can leave the panel set to **On – default parameters**. Note that you can use the **Compute Data Quality Metrics** panel to compute the data quality metrics without averaging.
 
 Click **Run** to create an ERPset containing the averaged ERPs for this subject. You will see a window that will allow you to name the ERPset and (optionally) save it to disk. Change the ERP name to **6_N400** and click **Okay**.
 
