@@ -52,21 +52,23 @@ How did BINLISTER know what bins we wanted and which event codes should be assig
 
 Double-click the **BDF_N400.txt** file in the Current Folder area of the main Matlab window to open it in a text editor. Here’s what you should see:
 
-`Bin 1
+```
+Bin 1
 Prime word, related to subsequent target word
-.{111;112}`
+.{111;112}
 
-`Bin 2
+Bin 2
 Prime word, unrelated to subsequent target word
-.{121;122}`
+.{121;122}
 
-`Bin 3
+Bin 3
 Target word, related to previous prime, followed by correct response
-.{211;212}{t<200-1500>201}`
+.{211;212}{t<200-1500>201}
 
-`Bin 4
+Bin 4
 Target word, unrelated to previous prime, followed by correct response
-.{221;222}{t<200-1500>201}`
+.{221;222}{t<200-1500>201}
+```
 
 The details of the bin descriptor file syntax are described in the [BINLISTER Overview](./ERPLAB-Studio-Panels:-BINLISTER-Overview) and Chapter 6 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92), but some aspects of the syntax are fairly obvious here. Each bin is described with three lines. The first line just gives the bin number. The second line is a text label that describes the contents of the bin (and can be whatever you want). The third line is the actual bin descriptor. 
 
