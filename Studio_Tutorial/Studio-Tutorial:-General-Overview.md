@@ -68,7 +68,8 @@ You may then perform additional processing operations (e.g., filtering, making d
 ***
 ### Navigation
 
-|Previous|Current|Next|Home|
+|Next Page: [Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment) ▶️ |:house:[Home](./ERPLAB-Studio-Tutorial)|
+|---------|--------|
 
 |Part 1|Part 2|Part 3|Part 4|
 |------|---------|--------|-------|
