@@ -5,7 +5,7 @@ The first step in processing a subject’s data is usually to import the data fr
 > If you run into trouble, we recommend using [EEGLAB’s support systems](https://eeglab.org/support/), including subscribing to the [EEGLAB email list](https://eeglab.org/others/EEGLAB_mailing_lists.html) and searching the [email list archives](https://sccn.ucsd.edu/pipermail/eeglablist/).
 
 ***
-|:arrow_backward: [General Overview](./Studio-Tutorial:-General-Overview)|[Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment) ▶️ |:house:[Home](./ERPLAB-Studio-Tutorial)|
+|:arrow_backward:Prev [General Overview](./Studio-Tutorial:-General-Overview)|[Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment) Next▶️ |:house:[Home](./ERPLAB-Studio-Tutorial)|
 |---------|--------|-------|
 
 |Part 1|Part 2|Part 3|Part 4|
