@@ -64,3 +64,20 @@ The next step is to create averaged ERP waveforms by averaging multiple EEG epoc
 
 You may then perform additional processing operations (e.g., filtering, making difference waves). You can then measure the amplitudes and latencies of the ERP components using the [**Measurement Tool**](./ERPLAB-Studio-Panels:-Measurement-Tool). You can make publication-quality ERP waveform figures using the **Advanced Waveform Viewer** (accessed from the [**Plotting Options**](./ERPLAB-Studio-Panels:-Plotting-Options-Popup-Menu) popup menu).
 
+
+***
+### Navigation
+
+|Previous|Current|Next|Home|
+
+|Part 1|Part 2|Part 3|Part 4|
+|------|---------|--------|-------|
+|[General Overview](./Studio-Tutorial:-General-Overview) :arrow_left:|[Filtering EEG](./Studio-Tutorial:-Filtering-the-EEG)|[Plotting ERPs](./Studio-Tutorial:-Plotting-Averaged-ERPs) |[Shifting Event Codes](./Studio-Tutorial:-Shifting-Event-Codes)|
+|[Importing EEG Data](./Studio-Tutorial:-Importing-EEG-Data)|[Events and the EventList](./Studio-Tutorial:-Events-and-the-EventList)|[Viewing ERP Information](./Studio-Tutorial:-Viewing-ERP-Info)|[Convert Epoched to Continuous EEG](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG)|
+|[Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment)|[BINLISTER](./Studio-Tutorial:-Assigning-Events-to-Bins)|[Making a Grand Average](./Studio-Tutorial:-Making-a-Grand-Average)|[Spectral Data Quality](./Studio-Tutorial:-Spectral-Data-Quality)|
+|[Loading and Viewing Data](./Studio-Tutorial:-Loading-and-Viewing-the-Data)|[Epoching and Baseline Correction](./Studio-Tutorial:-Epoching-and-Baseline-Correction)|[Bin Operations](./Studio-Tutorial:-Making-Difference-Waves-and-Other-Bin-Operations)|[Editing Channels and Locations](./Studio-Tutorial:-Editing-Channel-Locations)|
+||[Artifact Detection](./Studio-Tutorial:-Artifact-Detection)|[Filtering ERPs](./Studio-Tutorial:-Filtering-ERPs)|[Re-Sampling and Re-Epoching](./Studio-Tutorial:-Resampling-and-Reepoching)|
+||[Averaging and Data Quality](./Studio-Tutorial:-Averaging-and-Data-Quality)|[Averaging Across Channels](./Studio-Tutorial:-Averaging-Across-Channels-with-Channel-Operations)|[Converting Voltage to CSD](./Studio-Tutorial:-Converting-Voltage-to-CSD)|
+||[Artifact Correction](./Studio-Tutorial:-Artifact-Correction-and-Related-Operations)|[Channel Operations](./Studio-Tutorial:-ReReferencing-with-Channel-Operations)||
+||[Interpolation](./Studio-Tutorial:-Interpolating-Bad-Channels)|[Measurement Tool](./Studio-Tutorial:-Scoring-Amplitudes-and-Latencies-with-the-Measurement-Tool)||
+
