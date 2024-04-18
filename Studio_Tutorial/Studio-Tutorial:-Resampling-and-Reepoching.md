@@ -19,3 +19,19 @@ Click **Apply**. If you look at the new EEGset, you will see flat periods (volta
 ![Epoched Data](./Studio_Tutorial/Images_Part_4_Other/62-Epoched-Data.jpg) 
 
 Re-epoching works in exactly the same way for epoched EEGset and ERPsets. For continuous EEGsets, you can use this tool to change the duration of the EEGset as a whole. You will specify the start and end times in seconds rather than milliseconds, and then click **Apply**. You can instead click the **Trim continuous data** button to specify the timing relative to the first and last event codes in the EEGset (in milliseconds).
+
+***
+|Previous Page|Next Page|:house:|
+|---------|--------|-------|
+|:arrow_backward: [Channels and Locations](./Studio-Tutorial:-Editing-Channel-Locations)|[Converting to CSD](./Studio-Tutorial:-Converting-Voltage-to-CSD) ▶️ |[Home](./ERPLAB-Studio-Tutorial)|
+
+|Part 1|Part 2|Part 3|Part 4|
+|------|---------|--------|-------|
+|[General Overview](./Studio-Tutorial:-General-Overview)|[Filtering EEG](./Studio-Tutorial:-Filtering-the-EEG)|[Plotting ERPs](./Studio-Tutorial:-Plotting-Averaged-ERPs) |[Shifting Event Codes](./Studio-Tutorial:-Shifting-Event-Codes)|
+|[Importing EEG Data](./Studio-Tutorial:-Importing-EEG-Data)|[The EventList](./Studio-Tutorial:-Events-and-the-EventList)|[ERP Information](./Studio-Tutorial:-Viewing-ERP-Info)|[Epoch Continuous EEG](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG)|
+|[Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment)|[BINLISTER](./Studio-Tutorial:-Assigning-Events-to-Bins)|[Grand Average](./Studio-Tutorial:-Making-a-Grand-Average)|[Spectral Data Quality](./Studio-Tutorial:-Spectral-Data-Quality)|
+|[Load and View Data](./Studio-Tutorial:-Loading-and-Viewing-the-Data)|[Epoch and Baseline](./Studio-Tutorial:-Epoching-and-Baseline-Correction)|[Bin Operations](./Studio-Tutorial:-Making-Difference-Waves-and-Other-Bin-Operations)|[Channels and Locations](./Studio-Tutorial:-Editing-Channel-Locations)|
+||[Artifact Detection](./Studio-Tutorial:-Artifact-Detection)|[Filtering ERPs](./Studio-Tutorial:-Filtering-ERPs)|:arrow_right: [Re-Sampling; Re-Epoching](./Studio-Tutorial:-Resampling-and-Reepoching)|
+||[Averaging (ERPs)](./Studio-Tutorial:-Averaging-and-Data-Quality)|[Averaging (Channels)](./Studio-Tutorial:-Averaging-Across-Channels-with-Channel-Operations)|[Converting to CSD](./Studio-Tutorial:-Converting-Voltage-to-CSD)|
+||[Artifact Correction](./Studio-Tutorial:-Artifact-Correction-and-Related-Operations)|[Channel Operations](./Studio-Tutorial:-ReReferencing-with-Channel-Operations)||
+||[Interpolation](./Studio-Tutorial:-Interpolating-Bad-Channels)|[Measurement Tool](./Studio-Tutorial:-Scoring-Amplitudes-and-Latencies-with-the-Measurement-Tool)||
