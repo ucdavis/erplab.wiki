@@ -1,6 +1,6 @@
 When we create an ERPset containing averaged ERP waveforms, we often want to combine trials with different event codes into the same average. For example, the N400 experiment used separate event codes to indicate which of the two word lists was used for a given trial, but we want to average together the trials from the different word lists. 
 
-Also, we won’t be making averages for the response event codes, but we want to use those codes to exclude trials with incorrect responses from our averaged ERPs. Thus, we need a sophisticated way of indicating which events should be combined together when we average the data to create an ERPset. We call this process *assigning events to bins*, and ERPLAB accomplishes this with a routine called **BINLISTER** ([click here](./ERPLAB-Studio:-BINLISTER-Overview) for details of how BINLISTER works).
+Also, we won’t be making averages for the response event codes, but we want to use those codes to exclude trials with incorrect responses from our averaged ERPs. Thus, we need a sophisticated way of indicating which events should be combined together when we average the data to create an ERPset. We call this process *assigning events to bins*, and ERPLAB accomplishes this with a routine called **BINLISTER** ([click here](./ERPLAB-Studio-Panels:-BINLISTER-Overview) for details of how BINLISTER works).
 
 A **bin** is a set of averaged ERP waveforms—one for each electrode site—that were created by averaging together a specific set of trials. In our N400 experiment, for example, we will create four bins:
 - Bin 1: Primes followed by a related target
@@ -52,23 +52,44 @@ How did BINLISTER know what bins we wanted and which event codes should be assig
 
 Double-click the **BDF_N400.txt** file in the Current Folder area of the main Matlab window to open it in a text editor. Here’s what you should see:
 
-`Bin 1
+```
+Bin 1
 Prime word, related to subsequent target word
 .{111;112}
+
 Bin 2
 Prime word, unrelated to subsequent target word
 .{121;122}
+
 Bin 3
 Target word, related to previous prime, followed by correct response
 .{211;212}{t<200-1500>201}
+
 Bin 4
 Target word, unrelated to previous prime, followed by correct response
-.{221;222}{t<200-1500>201}`
+.{221;222}{t<200-1500>201}
+```
 
-The details of the bin descriptor file syntax are described in the [BINLISTER Overview](./ERPLAB-Studio:-BINLISTER-Overview) and Chapter 6 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92), but some aspects of the syntax are fairly obvious here. Each bin is described with three lines. The first line just gives the bin number. The second line is a text label that describes the contents of the bin (and can be whatever you want). The third line is the actual bin descriptor. 
+The details of the bin descriptor file syntax are described in the [BINLISTER Overview](./ERPLAB-Studio-Panels:-BINLISTER-Overview) and Chapter 6 of [Applied ERP Data Analysis](https://doi.org/10.18115/D5QG92), but some aspects of the syntax are fairly obvious here. Each bin is described with three lines. The first line just gives the bin number. The second line is a text label that describes the contents of the bin (and can be whatever you want). The third line is the actual bin descriptor. 
 
 Each bin descriptor contains one or more event codes inside curly brackets. For example, Bin 2 contains **121;122** inside the curly brackets, indicating that event codes 121 or 122 should be used as the time-locking event for this bin. Bins 3 and 4 contain a second set of curly brackets that indicate what must follow the time-locking event code. The text **t<200-1500>201** means that the time-locking event code must be followed within 200-1500 ms by an event code 201. For example, an event code of 221 will be assigned to Bin 4 if and only if it is followed by a correct response (event code 201) within 200 to 1500 ms.
 
 BINLISTER reads in the bin descriptor file and then goes through all of the event codes in the EventList. When it finds an event code that matches the bin descriptor for a given bin, it puts that bin number into the bin column for that event code. Note that a given event code can be assigned to more than one bin. For example, we could have one bin for target words that are followed by a correct response and a separate bin for target words irrespective of whether the response was correct.
 
 Now that you’ve seen the basics, it’s a good idea to go through the EventList in detail and make sure you understand why a given event was assigned to a given bin (or to no bin).
+
+***
+|Previous Page|Next Page|:house:|
+|---------|--------|-------|
+|:arrow_backward: [The EventList](./Studio-Tutorial:-Events-and-the-EventList)|[Epoch and Baseline](./Studio-Tutorial:-Epoching-and-Baseline-Correction) ▶️ |[Home](./ERPLAB-Studio-Tutorial)|
+
+|Part 1|Part 2|Part 3|Part 4|
+|------|---------|--------|-------|
+|[General Overview](./Studio-Tutorial:-General-Overview)|[Filtering EEG](./Studio-Tutorial:-Filtering-the-EEG)|[Plotting ERPs](./Studio-Tutorial:-Plotting-Averaged-ERPs) |[Shifting Event Codes](./Studio-Tutorial:-Shifting-Event-Codes)|
+|[Importing EEG Data](./Studio-Tutorial:-Importing-EEG-Data)|[The EventList](./Studio-Tutorial:-Events-and-the-EventList)|[ERP Information](./Studio-Tutorial:-Viewing-ERP-Info)|[Epoch Continuous EEG](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG)|
+|[Example Experiment](./Studio-Tutorial:-Design-of-the-Example-Experiment)|:arrow_right: [BINLISTER](./Studio-Tutorial:-Assigning-Events-to-Bins)|[Grand Average](./Studio-Tutorial:-Making-a-Grand-Average)|[Spectral Data Quality](./Studio-Tutorial:-Spectral-Data-Quality)|
+|[Load and View Data](./Studio-Tutorial:-Loading-and-Viewing-the-Data)|[Epoch and Baseline](./Studio-Tutorial:-Epoching-and-Baseline-Correction)|[Bin Operations](./Studio-Tutorial:-Making-Difference-Waves-and-Other-Bin-Operations)|[Channels and Locations](./Studio-Tutorial:-Editing-Channel-Locations)|
+||[Artifact Detection](./Studio-Tutorial:-Artifact-Detection)|[Filtering ERPs](./Studio-Tutorial:-Filtering-ERPs)|[Re-Sampling; Re-Epoching](./Studio-Tutorial:-Resampling-and-Reepoching)|
+||[Averaging (ERPs)](./Studio-Tutorial:-Averaging-and-Data-Quality)|[Averaging (Channels)](./Studio-Tutorial:-Averaging-Across-Channels-with-Channel-Operations)|[Converting to CSD](./Studio-Tutorial:-Converting-Voltage-to-CSD)|
+||[Artifact Correction](./Studio-Tutorial:-Artifact-Correction-and-Related-Operations)|[Channel Operations](./Studio-Tutorial:-ReReferencing-with-Channel-Operations)||
+||[Interpolation](./Studio-Tutorial:-Interpolating-Bad-Channels)|[Measurement Tool](./Studio-Tutorial:-Scoring-Amplitudes-and-Latencies-with-the-Measurement-Tool)||
