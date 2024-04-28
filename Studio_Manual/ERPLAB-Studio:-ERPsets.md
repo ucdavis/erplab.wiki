@@ -4,6 +4,12 @@ You select an ERPset by clicking on it, and you can select multiple ERPsets by s
 
 You can **Duplicate** or **Rename** the selected ERPsets, and you can click **Add Suffix** to add the same suffix to the ERPset name for each selected ERPset. You can **Append** multiple ERPsets together (assuming they have the same number of channels, the same sampling rate, etc.). You can also change Matlab’s **Current Folder** (the folder where it will first look for files).
 
+The **Save** button saves the selected ERPsets to disk as .erp files. If a selected ERPset is already linked to a file (e.g., it was loaded from disk or saved to disk in the current session), the current version will simply overwrite the previous file. If the ERPset is not linked to a file, it will be saved as a file in the Current Folder using the setname for the filename.
+
+The **Save a Copy** button is similar to the **Save As...** operation that is used in many software packages. It duplicates the current ERPsets and then saves them to .erp files on disk (using filenames that you select).
+
+![ERPsets Panel](./images/Studio-Manual/Panels_ERPsets.png)
+
 The **Refresh** button is used to synchronize ERPLAB Studio with the **ALLERP** data structure. It is typically used when a script has created or modified one or more ERPsets while ERPLAB Studio is running. For example, imagine that you run a script that adds new ERPsets to the **ALLERP** variable. ERPLAB Studio won’t know that this variable has changed, so it won’t change the list of ERPsets in the **ERPsets** panel. If you click **Refresh**, the **ERPsets** panel will be updated to include the new ERPsets.
 
 ### Importing and Exporting ERPsets
