@@ -30,7 +30,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [BINLISTER Overview](./ERPLAB-Studio-Panels:-BINLISTER-Overview)
 - [Artifact Correction and Rejection](./ERPLAB-Studio:-Artifact-Correction-and-Rejection)
 	- [Artifact Correction with ICA](./ERPLAB-Studio-Panels:-Artifact-Correction-with-ICA)
-	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio:-Artifact-Rejection-in-Continuous-EEG)
+	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio-Panels:-Artifact-Rejection-in-Continuous-EEG)
 	- [Artifact Detection in Epoched EEG](./ERPLAB-Studio-Panels:-Artifact-Detection-in-Epoched-EEG)
 - [ERP Bin Operations](./ERP-Bin-Operations)
 - [EEG and ERP Channel Operations](./EEG-and-ERP-Channel-Operations)
