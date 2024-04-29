@@ -1,4 +1,4 @@
-The **Reject Artifactual Time Segments** panel in the **EEG** tab allows you to delete periods of EEG in which there are large, idiosyncratic artifacts (e.g., large movement artifacts). Typically, this tool is used to reject “crazy” periods of EEG rather than ordinary artifacts such as blinks or eye movements. See the manual page on [Artifact Correction and Rejection](./ERPLAB-Studio-Panels:-Artifact-Correction-and-Rejection) for an overview. 
+The **Reject Artifactual Time Segments** panel in the **EEG** tab allows you to delete periods of EEG in which there are large, idiosyncratic artifacts (e.g., large movement artifacts). Typically, this tool is used to reject “crazy” periods of EEG rather than ordinary artifacts such as blinks or eye movements. See the manual page on [Artifact Correction and Rejection](./ERPLAB-Studio:-Artifact-Correction-and-Rejection) for an overview. 
 
 This routine actually deletes the segments of artifactual data rather than marking segments for later exclusion. A boundary event code (-99) is inserted into the EEGset where the EEG was deleted. 
 

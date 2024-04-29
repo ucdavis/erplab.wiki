@@ -14,28 +14,28 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 
 - [Installation Information](./Installation)
 - [Release Notes For This Version](https://github.com/ucdavis/erplab/releases)
-- [Learning To Use ERPLAB Studio](./ERPLAB-Studio-Panels:-Learning-to-Use-ERPLAB-Toolbox)
-- [Basic Processing Steps](./ERPLAB-Studio-Panels:-Basic-Processing-Steps)
+- [Learning To Use ERPLAB Studio](./ERPLAB-Studio:-Learning-to-Use-ERPLAB-Toolbox)
+- [Basic Processing Steps](./ERPLAB-Studio:-Basic-Processing-Steps)
 - [Important Background Concepts and Data Structures](./Important-Background-Concepts-and-Data-Structures)
-- [Using EEGLAB and ERPLAB Classic in Conjunction with ERPLAB Studio](./ERPLAB-Studio-Panels:-Combining-ERPLAB-Classic-and-ERPLAB-Studio)
+- [Using EEGLAB and ERPLAB Classic in Conjunction with ERPLAB Studio](./ERPLAB-Studio:-Combining-ERPLAB-Classic-and-ERPLAB-Studio)
 
 ### General Information
 
 - [Scripting](./Scripting-Guide)
-- [Boundary Events and Disabled Events](./ERPLAB-Studio-Panels:-Boundary-Events-and-Disabled-Events)
-- [The EventList Structure](./ERPLAB-Studio-Panels:-EVENTLIST-Structure)
-	- [Creating an EventList](./ERPLAB-Studio-Panels:-Creating-An-EVENTLIST)
-	- [Exporting, Importing, and Editing an EventList](./ERPLAB-Studio-Panels:-Exporting,-Editing,-and-Importing-EVENTLISTS)
-- [Filtering Overview](./ERPLAB-Studio-Panels:-Filtering-Overview)
+- [Boundary Events and Disabled Events](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)
+- [The EventList Structure](./ERPLAB-Studio:-EVENTLIST-Structure)
+	- [Creating an EventList](./ERPLAB-Studio:-Creating-An-EVENTLIST)
+	- [Exporting, Importing, and Editing an EventList](./ERPLAB-Studio:-Exporting,-Editing,-and-Importing-EVENTLISTS)
+- [Filtering Overview](./ERPLAB-Studio:-Filtering-Overview)
 - [BINLISTER Overview](./ERPLAB-Studio-Panels:-BINLISTER-Overview)
-- [Artifact Correction and Rejection](./ERPLAB-Studio-Panels:-Artifact-Correction-and-Rejection)
+- [Artifact Correction and Rejection](./ERPLAB-Studio:-Artifact-Correction-and-Rejection)
 	- [Artifact Correction with ICA](./ERPLAB-Studio-Panels:-Artifact-Correction-with-ICA)
-	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio-Panels:-Artifact-Rejection-in-Continuous-EEG)
+	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio:-Artifact-Rejection-in-Continuous-EEG)
 	- [Artifact Detection in Epoched EEG](./ERPLAB-Studio-Panels:-Artifact-Detection-in-Epoched-EEG)
 - [ERP Bin Operations](./ERP-Bin-Operations)
 - [EEG and ERP Channel Operations](./EEG-and-ERP-Channel-Operations)
 - [Behavioral Analyses](./Behavioral-Analyses)
-- [Data Quality Metrics](./ERPLAB-Studio-Panels:-Data-Quality-Metrics)
+- [Data Quality Metrics](./ERPLAB-Studio:-Data-Quality-Metrics)
 - [Timing Details](./Timing-Details)
 - [Selecting Optimal Filters](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox)
 
@@ -47,7 +47,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Bin and Channel Selection for ERP Tab](./ERPLAB-Studio-Panels:-Bin-and-Channel-Selection)
 - [Plot Settings for EEG Tab](./ERPLAB-Studio-Panels:-Plot-Settings-for-EEG)
 - [Plot Settings for ERP Tab](./ERPLAB-Studio-Panels:-Plot-Settings-for-ERP)
-- [Plotting Options Popup Menu](./ERPLAB-Studio-Panels:-Plotting-Options-Popup-Menu)
+- [Plotting Options Popup Menu](./ERPLAB-Studio:-Plotting-Options-Popup-Menu)
 - [Plot ERP Scalp Maps](./ERPLAB-Studio-Panels:-Plot-ERP-Scalp-Maps)
 
 ### EEG Processing Panels
