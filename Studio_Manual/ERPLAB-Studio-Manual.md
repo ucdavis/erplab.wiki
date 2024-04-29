@@ -27,7 +27,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 	- [Creating an EventList](./ERPLAB-Studio:-Creating-An-EVENTLIST)
 	- [Exporting, Importing, and Editing an EventList](./ERPLAB-Studio:-Exporting,-Editing,-and-Importing-EVENTLISTS)
 - [Filtering Overview](./ERPLAB-Studio:-Filtering-Overview)
-- [BINLISTER Overview](./ERPLAB-Studio-Panels:-BINLISTER-Overview)
+- [BINLISTER Overview](./ERPLAB-Studio:-BINLISTER-Overview)
 - [Artifact Correction and Rejection](./ERPLAB-Studio:-Artifact-Correction-and-Rejection)
 	- [Artifact Correction with ICA](./ERPLAB-Studio-Panels:-Artifact-Correction-with-ICA)
 	- [Artifact Rejection in Continuous EEG](./ERPLAB-Studio-Panels:-Artifact-Rejection-in-Continuous-EEG)
