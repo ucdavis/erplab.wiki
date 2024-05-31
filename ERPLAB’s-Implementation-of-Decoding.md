@@ -42,7 +42,7 @@ To sort the event codes into bins in this manner, select **ERPLAB > Assign bins 
 <img width="606" alt="Binlister_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/35588dff-9223-4bc0-a8c1-b269ac6ca02d">
 
 The next step is to take the continuous EEG and break it into epochs. We’ll use an epoch length of -200 to +800 ms (i.e., from 200 ms before stimulus onset to 800 ms after stimulus onset). To do this, select **ERPLAB > Extract bin-based epochs** and enter the parameters as shown in the screenshot below. Use the recommended dataset name (301_preprocessed_bins_be). You might want to save the resulting dataset to disk so that you can recover it if you need to quit from EEGLAB.
-
+ 
 ![GUI](./images/other/Epoching_GUI.png)
 
 Ordinarily, the next step would be to apply artifact detection to mark epochs with large voltage deflections arising from skin potentials, movement, muscle contraction, etc. However, the data were analyzing in this tutorial were exceptionally clean, so we will skip that step.
