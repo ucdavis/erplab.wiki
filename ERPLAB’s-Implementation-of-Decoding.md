@@ -74,7 +74,7 @@ The actual data are stored in BEST.binwise_data. This is a structure that contai
 We’re finally ready to start the actual decoding! To do this, make sure that the BESTset from the previous step (301) is the active BESTset in **ERPLAB > Bin-Epoched Single Trial (BEST) Tools > Currently Loaded BESTsets**. Now select **ERPLAB > Multivariate Pattern Classification (MVPC) Tools > ERP Decoding**. You’ll see a GUI like the one shown in Figure 8.
 
 ![Slide8](https://github.com/ucdavis/erplab/assets/97117923/82978a74-34a0-4a0a-98a3-8aacc474bcf5)
-<img width="852" alt="Channel_Selection_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/de852606-4d19-423c-9611-b4b4a3ebada1">
+<img width="426" alt="Channel_Selection_GUI" src="https://github.com/ucdavis/erplab/assets/97117923/de852606-4d19-423c-9611-b4b4a3ebada1">
  
 ### Choosing What to Decode
 The left side of the GUI indicates the BESTsets and bins (classes) that are available. We have only one BESTset loaded currently, and you can see the 8 bins (classes) that we created using BINLISTER. We’re going to start by decoding face identity, so we want to use only classes 1, 2, 3, and 4. We specify this in the area of the GUI labeled **Select Classes to Decode Across** by changing it from **All** to **Custom** and putting **1 2 3 4** in the Class ID field (or, alternatively, **1:4**, which is Matlab’s way of specifying all values between 1 and 4). 
