@@ -1,8 +1,8 @@
 ### Downloading the Example Data
-If you haven't already done so, you need to download the ERPLAB Test_Data folder, which contains the data and other files that will be used in the examples below. You can download it from the [ERPLAB documentation area of this web site](.).  You can put this folder anywhere on your computer's file system.
+If you haven't already done so, you need to download the ERPLAB Test_Data folder, which contains the data and other files that will be used in the examples below. You can download it from the ["Data Files" section in the ERPLAB documentation area of this web site](.). You can put this folder anywhere on your computer's file system.
 
 ### Accessing the History
-To see the history of everything that led up to the current EEG or ERP structure, you can simply type **EEG.history** or **ERP.history** in the Command Window (or look in the **History** panel in ERPLAB Studio.  You will then see something like this (assuming that you've done some processing steps in the EEGLAB GUI since it was last launched):  
+To see the history of everything that led up to the current EEG or ERP structure, you can simply type **EEG.history** or **ERP.history** in the Command Window (or look in the **History** panel in ERPLAB Studio. You will then see something like this (assuming that you've done some processing steps in the EEGLAB GUI since it was last launched):  
 
     EEG = pop_loadset( 'filename', 'S1_EEG.set', 'filepath', '/Users/luck/Documents/Software Development/ERPLAB Toolbox/Documentation/Tutorial/s1/');
 
