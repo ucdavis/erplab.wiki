@@ -68,6 +68,6 @@ The next few examples are designed for people who have little or no experience w
   <tr>
     <td></td>
     <td><a href="./Scripting-Guide"> Scripting Guide</a></td>
-    <td><a href="./Example-1:-The-World's-Simplest-EEGLAB-ERPLAB-Script">  Example 1: The World's Simplest EEGLAB ERPLAB Script >>  </a></td>
+    <td><a href="./Example-1:-The-World's-Simplest-EEGLAB–ERPLAB-Script">  Example 1: The World's Simplest EEGLAB ERPLAB Script >>  </a></td>
   </tr>
 </table>
