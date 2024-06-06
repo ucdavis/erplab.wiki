@@ -3,7 +3,7 @@
 A free, open-source Matlab package for analyzing ERP data.  ERPLAB extends [EEGLAB's](http://sccn.ucsd.edu/eeglab/) capabilities to provide robust, industrial-strength tools for ERP processing, visualization, and analysis.  ERPLAB's graphical user interface makes it easy for beginners to learn, and Matlab scripting provides enormous power for intermediate and advanced users.
 
 
-[Studio Tutorial](./ERPLAB-Studio-Tutorial)|[Studio Manual](./ERPLAB-Studio-Manual)|[Studio Videos](./ERPLAB-Studio-Manual)|[Studio Decoding](./ERPLAB-Studio-Manual)
+[Studio Tutorial](./ERPLAB-Studio-Tutorial)|[Studio Manual](./ERPLAB-Studio-Manual)|[Studio Videos](./ERPLAB-Studio-Manual)|[Studio Decoding](./ERPLAB-Studio-Decoding)
 |:--:|:--:|:--:|:--:|
 <a href="./ERPLAB-Studio-Tutorial"> <img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-bookmarks.png" alt="Tutorial" height="75"></a>|<a href="./ERPLAB-Studio-Manual"> <img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-browsers.png" alt="Videos" height="75"></a>|<a href="./ERPLAB-Studio-Tutorial"> <img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-monitor.png" alt="Videos" height="75"></a>|<a href="./ERPLAB-Studio-Manual"> <img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-keypad.png" alt="Videos" height="75"></a> 
 [Classic Tutorial](./ERPLAB-Studio-Tutorial)|[Classic Manual](./Manual)|[Classic Videos](./Videos)|[Classic Decoding](https://github.com/ucdavis/erplab/wiki/ERPLAB-Decoding-Tutorial)
