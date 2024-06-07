@@ -1,4 +1,4 @@
-This tutorial uses data from 6 subjects from the N400 paradigm in the [ERP CORE](https://doi.org/10.1016/j.neuroimage.2020.117465) dataset. This section will provide a brief overview of the experimental paradigm and event codes.
+This tutorial uses data from 6 subjects from the N400 paradigm in the [ERP CORE](https://doi.org/10.1016/j.neuroimage.2020.117465) dataset. To make this tutorial simpler, we've done some minor preprocessing to the data. We will explain how to download the preprocessed data on the next page. This section will provide a brief overview of the experimental paradigm and event codes.
 
 ### Experimental Design and Results
 
