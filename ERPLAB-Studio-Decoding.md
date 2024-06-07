@@ -1,1 +1,1 @@
-Coming soon!
+Currently, decoding is possible only with ERPLAB Classic. We will add it to ERPLAB Studio eventually.
