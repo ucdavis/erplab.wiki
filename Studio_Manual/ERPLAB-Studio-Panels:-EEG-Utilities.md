@@ -30,4 +30,13 @@ This routine is used when spurious bits are set in the event codes. This can occ
 
 You can also zero out the bottom 8 bits (Reset lower byte), or you can set specific bits to have a value of 0 or 1 (with bit-by-bit setting in Option 2).
 
+## Delete Spurious Additional Responses
+
+This routine is used when subjects sometimes make a second response (e.g., when they realize that their first response was a mistake). If you want to ignore the following responses when assigning events to bins, this routine can make it easier to create a simple bin descriptor file.
+
+As shown in the screenshot below, you specify the event codes corresponding to the stimuli and to the responses. The routine will then delete all responses following a given stimulus except for the first response.
+
+![Delete Mistakes](./images/Studio-Manual/Manual_Remove_Mistakes.png)
+
+
 
