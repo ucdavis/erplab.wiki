@@ -2,7 +2,9 @@
 
 ### [Installation Section](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#installation)
 * [I’ve just installed the latest release of ERPLAB, and only some of the functions work. Other functions do not seem to work at all. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#ive-just-installed-the-latest-release-of-erplab-and-only-some-of-the-functions-work--other-functions-do-not-seem-to-work-at-all--what-is-going-on)
+
 * [I have installed EEGLAB successfully, but ERPLAB does not show up in the EEGLAB window. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-have-installed-eeglab-successfully-but-erplab-does-not-show-up-in-the-eeglab-window--what-is-going-on)
+
 * [I’ve just installed the latest release of EEGLAB, and I get warning messages anytime I try to do anything in EEGLAB or ERPLAB. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#ive-just-installed-the-latest-release-of-eeglab-and-i-get-warning-messages-anytime-i-try-to-do-anything-in-eeglab-or-erplab--what-is-going-on)
 
 
@@ -12,18 +14,22 @@
 * [The example dataset doesn't successfully download](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#the-example-datasets-dont-download-successfully)
 
 * [Things that worked before aren't working now. Or most things work, but a few things generate error messages. How can I fix this?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#things-that-worked-before-arent-working-now--or-most-things-work-but-a-few-things-generate-error-messages--how-can-i-fix-this)
+
 * [How do I replace a bad channel with interpolated data?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#how-do-i-replace-a-bad-channel-with-interpolated-data)
+
+* [I am trying to use a panel or button in ERPLAB Studio, but it’s grayed out. Why can’t I access it?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-am-trying-to-use-a-panel-or-button-in-ERPLAB-Studio-but-it-is-grayed-out)
+
 * [How do I make contra and ipsi waveforms (for N2pc, CDA, LRP, etc.)?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#how-do-i-make-contra-and-ipsi-waveforms-for-n2pc-cda-lrp-etc)
 
 * [Problems with missing events (especially in Brain Products or EGI systems)](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#problems-with-missing-events-especially-in-brain-products-or-egi-systems)
 
 * [ERPLAB does not seem to recognize my event markers. For example, when I run BINLISTER, it can't find any events that match my bin descriptors.](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#erplab-does-not-seem-to-recognize-my-event-markers--for-example-when-i-run-binlister-it-cant-find-any-events-that-match-my-bin-descriptors)
 
+* [I would like to create a single plot that overlays the waveforms from different files (or make a difference wave across ERPsets). How do I do this?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-would-like-to-create-a-single-plot-that-overlays-the-waveforms-from-different-files-or-make-a-difference-wave-across-erpsets--how-do-i-do-this)
+
 ### [Speed](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#speed)
 
 * [Some operations are very slow. How can I make ERPLAB run faster?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#some-operations-are-very-slow--how-can-i-make-erplab-run-faster)
-
-* [I would like to create a single plot that overlays the waveforms from different files (or make a difference wave across ERPsets). How do I do this?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-would-like-to-create-a-single-plot-that-overlays-the-waveforms-from-different-files-or-make-a-difference-wave-across-erpsets--how-do-i-do-this)
 
 * [I have just imported my data, and I tried looking at it with EEGLAB's plot scrolling data function, and I cannot see any (or some) of my channels. What is wrong?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-have-just-imported-my-data-and-i-tried-looking-at-it-with-eeglabs-plot-scrolling-data-function-and-i-cannot-see-any-or-some-of-my-channels--what-is-wrong)
 
@@ -73,6 +79,10 @@ Another possibility is that you've upgraded to a new version of Matlab.  New ver
 #### How do I replace a bad channel with interpolated data?
 
 This is done with with the **Interpolate Channels** panel in the **EEG** tab of ERPLAB Studio, or with **ERPLAB > Preprocess EEG > Selective Electrode Interpolation** in ERPLAB Classic.
+
+#### I am trying to use a panel or button in ERPLAB Studio but it is grayed out.
+
+In most cases, this means that you don’t have the right number or type of datasets/ERPsets selected in the EEGsets or ERPsets panel. For example, most processing operations are unavailable if you don’t have any EEGsets loaded (in the EEG tab) or an ERPsets loaded (in the ERP tab). In the EEG tab, many operations work only for continuous EEG or only for epoched EEG, so you need to make sure that the appropriate type (Continuous or Epoched) is selected at the top of the EEGsets panel. Some of the tools (e.g., EEGLAB Tools and EEGLAB ICA) require that only a single EEGsets is selected, and they will be grayed out if multiple EEGsets are selected. Some of the tools (e.g., Extract Bin-Based Epochs) will be inactive unless BINLISTER has been run on all selected EEGsets.
 
 #### How do I make contra and ipsi waveforms (for N2pc, CDA, LRP, etc.)?
 
