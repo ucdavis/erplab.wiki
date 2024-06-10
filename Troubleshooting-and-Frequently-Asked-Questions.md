@@ -3,7 +3,7 @@
 ### [Installation Section](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#installation)
 * [I’ve just installed the latest release of ERPLAB, and only some of the functions work. Other functions do not seem to work at all. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#ive-just-installed-the-latest-release-of-erplab-and-only-some-of-the-functions-work--other-functions-do-not-seem-to-work-at-all--what-is-going-on)
 
-* [I have installed EEGLAB successfully, but ERPLAB does not show up in the EEGLAB window. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-have-installed-eeglab-successfully-but-erplab-does-not-show-up-in-the-eeglab-window--what-is-going-on)
+* [I have installed EEGLAB successfully, but ERPLAB Classic does not show up in the EEGLAB window. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-have-installed-eeglab-successfully-but-erplab-does-not-show-up-in-the-eeglab-window--what-is-going-on)
 
 * [I’ve just installed the latest release of EEGLAB, and I get warning messages anytime I try to do anything in EEGLAB or ERPLAB. What is going on?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#ive-just-installed-the-latest-release-of-eeglab-and-i-get-warning-messages-anytime-i-try-to-do-anything-in-eeglab-or-erplab--what-is-going-on)
 
