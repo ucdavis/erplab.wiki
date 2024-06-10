@@ -2,7 +2,7 @@
 
 [ERPLAB Toolbox](https://doi.org/10.3389/fnhum.2014.00213) is an open-source Matlab package for analyzing event-related potentials (ERPs). The original version of ERPLAB, now called **ERPLAB Classic**, is a plugin that operates within the [EEGLAB](https://eeglab.org) package. **ERPLAB Studio** is a standalone application that implements the same underlying ERPLAB and EEGLAB code from a more user-friendly GUI. 
 
-This manual is for ERPLAB Classic; there is a [separate manual for ERPLAB Studio](./Studio-Manual) and a detailed wiki for [EEGLAB](https://eeglab.org). Additional ERPLAB documentation is available on our [GitHub Wiki page](https://github.com/lucklab/erplab/wiki).
+This manual is for ERPLAB Classic; there is a [separate manual for ERPLAB Studio](./ERPLAB-Studio-Manual) and a detailed wiki for [EEGLAB](https://eeglab.org). Additional ERPLAB documentation is available on our [GitHub Wiki page](https://github.com/lucklab/erplab/wiki).
 
 When you use ERPLAB Classic, EEGLAB is used to read in EEG data files and perform various operations on the EEG, and ERPLAB contains a set of additional functions that are accessed from the ERPLAB plugin within EEGLAB These functions include additional EEG processing manipulations (e.g., new functions for marking trials with artifacts) along with functions that provide powerful methods for sorting EEG epochs and averaging them together.  Once a set of averages has been created, they are saved in binary files and can be exported into text files (allowing them to be imported into other ERP analysis systems). ERPLAB also contains  routines that operate on the averaged ERP waveforms (e.g., making difference waves, plotting, filtering, measurement, etc.).
 
