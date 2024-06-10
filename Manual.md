@@ -1,4 +1,4 @@
-** ERPLAB Classic User's Manual
+# ERPLAB Classic User's Manual
 
 [ERPLAB Toolbox](https://doi.org/10.3389/fnhum.2014.00213) is an open-source Matlab package for analyzing event-related potentials (ERPs). The original version of ERPLAB, now called **ERPLAB Classic**, is a plugin that operates within the [EEGLAB](https://eeglab.org) package. **ERPLAB Studio** is a standalone application that implements the same underlying ERPLAB and EEGLAB code from a more user-friendly GUI. 
 
