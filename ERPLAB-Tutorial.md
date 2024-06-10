@@ -1,3 +1,5 @@
+# ERPLAB Classic Tutorial
+
 This tutorial shows you how to process EEG and ERP data using ERPLAB Classic, which is an EEGLAB plugin. We have a [separate tutorial for ERPLAB Studio](./ERPLAB-Studio-Tutorial), a standalone program that provides a more intuitive and easy-to-use interfact to the same underlying EEGLAB and ERPLAB functions.
 
 In this tutorial, we provide step-by-step instructions for processing a simple data set. The goal will be to view and measure ERPs from each subject, from the provided simple EEG datasets.
