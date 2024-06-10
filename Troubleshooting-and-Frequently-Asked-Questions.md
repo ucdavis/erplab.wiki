@@ -11,7 +11,7 @@
 
 ### [General Problems](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#general-weird-problems)
 
-* [The example dataset doesn't successfully download](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#the-example-datasets-dont-download-successfully)
+* [The example dataset for the tutorial doesn't successfully download](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#the-example-datasets-dont-download-successfully)
 
 * [Things that worked before aren't working now. Or most things work, but a few things generate error messages. How can I fix this?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#things-that-worked-before-arent-working-now--or-most-things-work-but-a-few-things-generate-error-messages--how-can-i-fix-this)
 
@@ -64,7 +64,7 @@ The Matlab path may include a set of routines that are used to take the place of
 
 ## General Weird Problems
 #### The example datasets don't download successfully.
-It may be that Box.com is blocked from some countries. Try alternative example datasets, like https://osf.io/574vp/download
+The data are hosted on Box.com, which may be blocked from your countries. Try using a VPN to connect to the Internet.
 
 #### Things that worked before aren't working now.  Or most things work, but a few things generate error messages.  How can I fix this?
 
