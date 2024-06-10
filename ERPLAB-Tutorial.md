@@ -1,15 +1,8 @@
-<h2 align="center">ERPLAB TOOLBOX TUTORIAL </h2>
-<h5 align="center">
-Version 8.0 tutorial written by Andrew X Stewart <br><br>
-ERPLAB Toolbox team -  Andrew X Stewart, Javier Lopez-Calderon and Steve Luck<br><br>
-</h5>
-
-
-ERPLAB is a toolbox to create, process, view, and measure ERPs (Event Related Potentials) from EEG data. It uses the Matlab programming environment and some functions from the EEGLAB toolbox.
+This tutorial shows you how to process EEG and ERP data using ERPLAB Classic, which is an EEGLAB plugin. We have a [separate tutorial for ERPLAB Studio](./ERPLAB-Studio-Tutorial), a standalone program that provides a more intuitive and easy-to-use interfact to the same underlying EEGLAB and ERPLAB functions.
 
 In this tutorial, we provide step-by-step instructions for processing a simple data set. The goal will be to view and measure ERPs from each subject, from the provided simple EEG datasets.
 
-More documentation is provided for specific functions in the [ERPLAB User Manual](https://github.com/lucklab/erplab/wiki/Manual), which can also be accessed from the '?' links within the ERPLAB GUI.
+More documentation is provided for specific functions in the [ERPLAB User Manual](https://github.com/lucklab/erplab/wiki/Manual).
 
 # Tutorial Table of Contents
 
