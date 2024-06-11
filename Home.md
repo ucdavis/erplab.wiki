@@ -13,9 +13,13 @@ A free, open-source Matlab package for analyzing ERP data.  ERPLAB extends [EEGL
 <a href="https://github.com/ucdavis/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-information.png" alt="Tutorial" height="75"></a>|<a href="https://github.com/ucdavis/erplab/wiki/Scripting-Guide"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-paper.png" alt="Videos" height="75"></a>|<a href="https://github.com/ucdavis/erplab/wiki/BDF-Library"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-filing.png" alt="Videos" height="75"></a>|<a href="./Data"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-download.png" alt="Videos" height="75"></a> 
 
 <br>
+[Click here](https://github.com/ucdavis/erplab/wiki/installation) for installation instructions.
+
+[Click here](https://github.com/ucdavis/erplab/wiki/Compatability-and-Required-Toolboxes) for information about required Matlab toolboxes and compatibility with different versions of Matlab, EEGLAB, Windows, MacOS, and Linux.
 
 [Click here](https://github.com/ucdavis/erplab/wiki/ERPLAB-email-list) to join our email list (and get access to our email archive).
 
+We encourage most users to use this latest major version.
 <br>
 
 Please cite the paper below in any publications that make use of ERPLAB:
