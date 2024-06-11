@@ -19,7 +19,7 @@ Here is a list of some confirmed-working environments for ERPLAB.
 **ERPLAB v10.0+ works with...**
 | **OS** | **Matlab** | **EEGLAB** | Working for Classic? | Working for Studio? |
 | --- | --- | --- | --- | --- |
-| Mac OS 14.2.1 'Sonoma'  | Matlab R 2023a | EEGLAB v2024 | ✓| ✓|
+| Mac OS 14.5 'Sonoma'  | Matlab R 2023a | EEGLAB v2024 | ✓| ✓|
 | Mac OS 11.7.6 'Big Sur'  | Matlab R 2020a | EEGLAB v2023.0 | ✓| UNTESTED |
 | Mac OS 10.15.7 'Catalina' | Matlab R2020b | EEGLAB v2023.0 | ✓ | UNTESTED |
 | Mac OS 10.15 'Catalina' | Matlab R2016a | EEGLAB v2019_1  | ✓ | UNTESTED |
