@@ -54,7 +54,7 @@ Ensure that the path is formatted correctly, such that something like C:\your_pa
 ## For ERPLAB Studio:
 After you download and install ERPLAB, make sure you run EEGLAB at least once before trying to Launch ERPLAB Studio.
 
-To start ERPLAB Studio, type `studio` (followed by Return/Enter) in the Matlab Command Window. You will then see messages in the Command Window while ERPLAB Studio is loading (which can take 20-30 seconds or even longer).
+To start ERPLAB Studio, type `estudio` (followed by Return/Enter) in the Matlab Command Window. You will then see messages in the Command Window while ERPLAB Studio is loading (which can take 20-30 seconds or even longer).
 
 
 ## For ERPLAB Classic:
