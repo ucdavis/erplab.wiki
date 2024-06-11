@@ -38,7 +38,7 @@ When this happens, the background of the frequency response function changes col
 
 ### DC Offset
 
-The filters used by most EEG/ERP processing systems (including ERPLAB) use time points before the beginning of the actual data and after the end of the actual data. The voltages at these time points are undefined, and many systems treat these points as having an amplitude of zero microvolts. This can create artifacts at the beginning and end of the sequence of data points (*edge artifacts*.
+The filters used by most EEG/ERP processing systems (including ERPLAB) use time points before the beginning of the actual data and after the end of the actual data. The voltages at these time points are undefined, and many systems treat these points as having an amplitude of zero microvolts. This can create artifacts at the beginning and end of the sequence of data points (*edge artifacts*).
 
 ERPLAB uses the Matlab **filtfilt()** routine to implement the filters, which implements a very sophisticated scheme that essentially extrapolates the data beyond the beginning and end points. This minimizes the *edge artifacts*. 
 
