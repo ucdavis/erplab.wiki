@@ -64,6 +64,8 @@ The next step is to create averaged ERP waveforms by averaging multiple EEG epoc
 
 You may then perform additional processing operations (e.g., filtering, making difference waves). You can then measure the amplitudes and latencies of the ERP components using the [**Measurement Tool**](./ERPLAB-Studio-Panels:-Measurement-Tool). You can make publication-quality ERP waveform figures using the **Advanced Waveform Viewer** (accessed from the [**Plotting Options**](./ERPLAB-Studio-Panels:-Plotting-Options-Popup-Menu) popup menu).
 
+[Click here](./Statistical-Analysis) to read about statistical analysis.
+
 
 ***
 |Next Page|:house:|
