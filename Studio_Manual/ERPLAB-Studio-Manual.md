@@ -38,6 +38,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Data Quality Metrics](./ERPLAB-Studio:-Data-Quality-Metrics)
 - [Timing Details](./Timing-Details)
 - [Selecting Optimal Filters](./Selecting-Optimal-Filters-with-ERPLAB-Toolbox)
+- [Statistical Analysis](./Statistical-Analysis)
 
 ### Panels for Importing, Loading, and Plotting EEG and ERP Data
 
