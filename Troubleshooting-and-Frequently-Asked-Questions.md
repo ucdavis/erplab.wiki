@@ -27,6 +27,8 @@
 
 * [I would like to create a single plot that overlays the waveforms from different files (or make a difference wave across ERPsets). How do I do this?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#i-would-like-to-create-a-single-plot-that-overlays-the-waveforms-from-different-files-or-make-a-difference-wave-across-erpsets--how-do-i-do-this)
 
+* [How can I perform statistical analyses on my ERP data?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#how-can-i-perform-statistical-analyses-on-my-ERP-data)
+
 ### [Speed](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#speed)
 
 * [Some operations are very slow. How can I make ERPLAB run faster?](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#some-operations-are-very-slow--how-can-i-make-erplab-run-faster)
@@ -87,6 +89,12 @@ In most cases, this means that you don’t have the right number or type of data
 #### How do I make contra and ipsi waveforms (for N2pc, CDA, LRP, etc.)?
 
 This is done with ERP Bin Operations (see the ERP Bin Operations page in the User's Manual).
+
+#### How can I perform statistical analyses on my ERP data?
+
+For conventional amplitude and latency analyses, you can measure the amplitudes or latencies from the averaged ERP waveforms using the Measurement Tool, export the data as a text file, and then read the data into a statistical analysis program such as R or JASP.
+
+If you would like to use the mass univariate approach, in which the amplitude at each time point is analyzed individually with a correction for multiple comparisons (e.g., the cluster-based permuation method), you can use the [Mass Univariate Toolbox](https://github.com/dmgroppe/Mass_Univariate_ERP_Toolbox). This is a Matlab package that can directly read the ERPsets created by ERPLAB.
 
 ## Problems with missing events (especially in Brain Products or EGI systems)
 #### ERPLAB does not seem to recognize my event markers.  For example, when I run BINLISTER, it can't find any events that match my bin descriptors.
