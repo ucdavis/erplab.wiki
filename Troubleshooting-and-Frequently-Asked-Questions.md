@@ -9,7 +9,7 @@
 
 
 
-### [General Problems](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#general-weird-problems)
+### [General Questions](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#general-questions)
 
 * [The example dataset for the tutorial doesn't successfully download](https://github.com/lucklab/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions#the-example-datasets-dont-download-successfully)
 
@@ -64,7 +64,7 @@ Also, we recommend that you do not install EEGLAB inside the Toolbox folder of t
 
 The Matlab path may include a set of routines that are used to take the place of the Matlab Signal Processing Toolbox. To avoid this problem, update the Matlab path by selecting [Set Path](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html) from the main Matlab window.  Delete any paths with external/fieldtrip in them and save.
 
-## General Weird Problems
+## General Questions
 #### The example datasets don't download successfully.
 The data are hosted on Box.com, which may be blocked from your countries. Try using a VPN to connect to the Internet.
 
