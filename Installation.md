@@ -33,6 +33,7 @@ In the new EEGLAB window, select **File > Manage EEGLAB extensions**.
 
 In the EEGLAB Plugin Manger, select **ERPLAB** and select **install/update**
 
+**Save the path if you plan to use ERPLAB Studio**: quit from EEGLAB, select Set Path in the Matlab GUI, and click Save in the PATH window that appears. This is necessary to make sure that ERPLAB remains in your path after you quit from Matlab.
 
 
 ## Install Method 2 - Manually place the ERPLAB folder in EEGLAB/plugins
@@ -50,14 +51,15 @@ Unzip the ERPLAB folder ([download here](https://github.com/lucklab/erplab/relea
 Ensure that the path is formatted correctly, such that something like C:\your_path_here\EEGLAB\plugins\erplabX.X\eegplugin_erplab.m exists. With that folder path, the folder should look something like:
 ![ERPLAB_install_path](https://user-images.githubusercontent.com/5137405/101206988-c82c4880-3624-11eb-8f24-c2e0affcd1f4.png)
 
-
-## For ERPLAB Studio:
-After you download and install ERPLAB, make sure you run EEGLAB at least once before trying to Launch ERPLAB Studio.
-
-To start ERPLAB Studio, type `estudio` (followed by Return/Enter) in the Matlab Command Window. You will then see messages in the Command Window while ERPLAB Studio is loading (which can take 20-30 seconds or even longer).
+**Save the path**: Launch EEGLAB (by typing `eeglab` in the Matlab Command Window), let it load, and then quit EEGLAB. Then select Set Path in the Matlab GUI, and click Save in the PATH window that appears. This is necessary to make sure that ERPLAB remains in your path after you quit from Matlab.
 
 
-## For ERPLAB Classic:
+## Launching ERPLAB Studio:
+
+To start ERPLAB Studio, type `estudio` (followed by Return/Enter) in the Matlab Command Window. You will then see messages in the Command Window while ERPLAB Studio is loading (which can take 20-30 seconds or even longer). If Matlab tells you that it can't find `estudio`, make sure that you followed the instructions above for saving the path.
+
+
+## Launching ERPLAB Classic:
 Start EEGLAB by typing `eeglab` (followed by Return/Enter) in the Matlab Command Window.
 
 Once EEGLAB is running, you should see confirmation that ERPLAB is installed in the Matlab Command Window:
