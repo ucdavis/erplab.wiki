@@ -4,7 +4,7 @@ We’re now ready to begin processing the N400 data. To be efficient, the tutori
 
 ### Downloading the data
 
-You should download the data for the tutorial from this link: https://ucdavis.app.box.com/v/studio-tutorial. Download the entire folder, which should be named **Studio_Tutorial_Files**.
+You should download the data for the tutorial from this link on Box.com: https://ucdavis.app.box.com/v/studio-tutorial. Download the entire folder, which should be named **Studio_Tutorial_Files**. If you cannot access Box.com, you can try [this link on Baidu Cloud Storage](https://pan.baidu.com/s/1bAK4RyAfSAhwcT03uO3m9Q) (password 1234).
 
 ### Launching ERPLAB Studio
 
