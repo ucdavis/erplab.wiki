@@ -1,4 +1,4 @@
-The **Edit Channels** panel (in both the EEG and ERP tabs) allows you to rapidly delete or rename existing channels. You simply put the channel numbers in the text box and click **Delete** or **Rename**. This will either update the existing EEGset/ERPset or create a new EEGset/ERPset, depending on the settings.
+The **Edit/Delete Channels & Locations** panel (in both the EEG and ERP tabs) allows you to rapidly delete or rename existing channels. You simply put the channel numbers in the text box and click **Delete** or **Rename**. This will either update the existing EEGset/ERPset or create a new EEGset/ERPset, depending on the settings.
 
 ![Assign Events to Bins](./Studio_Manual/Images-Panels/35_Edit_Channels.png)
 

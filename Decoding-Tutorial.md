@@ -16,7 +16,16 @@ Last updated 2023-09-11
 
 ## [Part 3 - Relationship Between Decoding and Conventional ERP Analyses](https://github.com/ucdavis/erplab/wiki/Relationship-Between-Decoding-and-Conventional-ERP-Analyses)
 
-## [Part 4 - Decoding with ERPLAB Classic](./Decoding-with-ERPLAB-Classic)
+## [Part 4 - Decoding with ERPLAB Studio](./Decoding-with-ERPLAB-Studio)
+**UNDER CONSTRUCTION**
+* [4.1. Preprocessing, Sorting into Bins, Epoching, and Artifact Detection](./Decoding-with-ERPLAB-Studio#41preprocessing-sorting-into-bins-epoching-and-artifact-detection)
+* [4.2. Creating a BESTset](./Decoding-with-ERPLAB-Classic#42creating-a-bestset)
+* [4.3. Decoding](./Decoding-with-ERPLAB-Studio#43decoding)
+* [4.4. Accessing, Plotting, and Exporting the Results](./Decoding-with-ERPLAB-Studio#44accessing-plotting-and-exporting-the-results)
+* [4.5. Averaging Across MVPCsets (Grand Averaging)](./Decoding-with-ERPLAB-Studio#45averaging-across-mvpcsets-grand-averaging)
+* [4.6. Plotting Confusion Matrices](./Decoding-with-ERPLAB-Studio#46plotting-confusion-matrices)
+
+## [Part 5 - Decoding with ERPLAB Classic](./Decoding-with-ERPLAB-Classic)
 * [4.1. Preprocessing, Sorting into Bins, Epoching, and Artifact Detection](./Decoding-with-ERPLAB-Classic#41preprocessing-sorting-into-bins-epoching-and-artifact-detection)
 * [4.2. Creating a BESTset](./Decoding-with-ERPLAB-Classic#42creating-a-bestset)
 * [4.3. Decoding](./Decoding-with-ERPLAB-Classic#43decoding)
