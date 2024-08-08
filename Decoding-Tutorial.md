@@ -16,7 +16,7 @@ Last updated 2023-09-11
 
 ## [Part 3 - Relationship Between Decoding and Conventional ERP Analyses](https://github.com/ucdavis/erplab/wiki/Relationship-Between-Decoding-and-Conventional-ERP-Analyses)
 
-## [Part 4 - ERPLAB’s Implementation of Decoding](https://github.com/ucdavis/erplab/wiki/ERPLAB%E2%80%99s-Implementation-of-Decoding)
+## [Part 4 - Decoding with ERPLAB Classic](https://github.com/ucdavis/erplab/wiki/Decoding-with-ERPLAB-Classic)
 * [4.1. Preprocessing, Sorting into Bins, Epoching, and Artifact Detection](https://github.com/ucdavis/erplab/wiki/ERPLAB%E2%80%99s-Implementation-of-Decoding#41preprocessing-sorting-into-bins-epoching-and-artifact-detection)
 * [4.2. Creating a BESTset](https://github.com/ucdavis/erplab/wiki/ERPLAB%E2%80%99s-Implementation-of-Decoding#42creating-a-bestset)
 * [4.3. Decoding](https://github.com/ucdavis/erplab/wiki/ERPLAB%E2%80%99s-Implementation-of-Decoding#43decoding)
