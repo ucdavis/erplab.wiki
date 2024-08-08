@@ -74,7 +74,7 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [Artifact Info & Tools](./ERPLAB-Studio-Panels:-Artifact-Info-and-Tools)
 - [Compute Data Quality Metrics](./ERPLAB-Studio-Panels:-Compute-Data-Quality-Metrics)
 - [Compute Averaged ERPs](./ERPLAB-Studio-Panels:-Compute-Averaged-ERPs)
-- [Extract Bin-Based Single Trials (BEST](./EERPLAB-Studio-Panels:-Extract-BESTsets)
+- [Extract Bin-Based Single Trials (BEST)](./ERPLAB-Studio-Panels:-Extract-BESTsets)
 - [Convert Voltage to CSD](./ERPLAB-Studio-Panels:-Convert-Voltage-to-CSD)
 - [EEG Utilities](./ERPLAB-Studio-Panels:-EEG-Utilities)
 - [History](./ERPLAB-Studio-Panels:-History)
