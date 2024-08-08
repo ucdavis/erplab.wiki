@@ -4,7 +4,7 @@ Ordinarily, you will select **Exclude epochs marked during artifact detection** 
 
 > Information about artifacts is ordinarily stored in both the EEG.EVENTLIST structure and the EEG.reject structure. The averaging routine checks to make sure that EEG.EVENTLIST and EEG.reject have the same artifact marks and will warn you if they differ. If they differ, you can synchronize the information in EEG.EVENTLIST and EEG.reject by going to the **Artifact Info & Tools** panel and clicking **Sync artifact info in EEG and EVENTLIST**. 
 
-In almost all cases, you should select the option to **Exclude epochs with either “boundary” or invalid events**. [Click here](./ERPLAB-Studio-Panels:-Boundary-Events-and-Disabled-Events)  to see more information about these events.
+In almost all cases, you should select the option to **Exclude epochs with either “boundary” or invalid events**. [Click here](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)  to see more information about these events.
 
 If multiple EEGsets are selected in the EEGsets panel, a separate ERPset will be created for each EEGset. If you would like to create a single ERPset that combines the data from multiple EEGsets (e.g., if a participant’s data are stored in a separate EEGset for each trial block), you can first concatenate the EEGsets into a single EEGset using the **Append** button in the **EEGsets** panel. Alternatively, you can create a separate ERPset for each EEGset and then combine the ERPsets using the **Average Across ERPsets** panel with the **Use weighted average…** option.
 

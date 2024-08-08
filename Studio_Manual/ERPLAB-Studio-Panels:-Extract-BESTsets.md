@@ -4,7 +4,7 @@ The **Extract Bin-Based Single Trials (BEST)** panel allows you to convert one o
 
 Ordinarily, you will select **Exclude epochs marked during artifact detection** to exclude epochs that were marked during the [**Artifact Detection**](./ERPLAB-Studio-Panels:-Artifact-Detection-in-Epoched-EEG)  process. If you don’t want to exclude marked epochs, you can instead select **Include All epochs**. It is also possible to select **Include ONLY epochs marked with artifact detection** (but this would be very unusual).
 
-In almost all cases, you should select the option to **Exclude epochs with either “boundary” or invalid events**. [Click here](./ERPLAB-Studio-Panels:-Boundary-Events-and-Disabled-Events)  to see more information about these events.
+In almost all cases, you should select the option to **Exclude epochs with either “boundary” or invalid events**. [Click here](./ERPLAB-Studio:-Boundary-Events-and-Disabled-Events)  to see more information about these events.
 
 The table in the panel shows you the available bins and allows you to determine which ones to include in the BESTset.
 
