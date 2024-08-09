@@ -101,5 +101,8 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 ### Pattern Classification (Decoding) Panels
 **UNDER CONSTRUCTION**
 - [BESTsets](./ERPLAB-Studio-Panels:-BESTsets)
+- [Multivariate Pattern Classification](./ERPLAB-Studio-Panels:-Multivariate-Pattern-Classification)
 - [MVPCsets](./ERPLAB-Studio-Panels:-MVPCsets)
+- [Plot Settings (MVPCsets)](./ERPLAB-Studio-Panels:-Plot-Settings-for-MVPC)
+- [Plot Confusion Matrices](./ERPLAB-Studio-Panels:-Plot-Confusion-Matrices)
 
