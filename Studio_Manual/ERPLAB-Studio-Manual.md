@@ -101,4 +101,5 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 ### Pattern Classification (Decoding) Panels
 **UNDER CONSTRUCTION**
 - [BESTsets](./ERPLAB-Studio-Panels:-BESTsets)
+- [MVPCsets](./ERPLAB-Studio-Panels:-MVPCsets)
 

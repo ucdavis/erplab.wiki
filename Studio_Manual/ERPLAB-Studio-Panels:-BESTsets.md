@@ -11,3 +11,5 @@ The **Save a Copy** button is similar to the **Save As...** operation that is us
 ![BESTsets Panel](./Studio_Manual/Images-Panels/BESTsets.png)
 
 The **Refresh** button is used to synchronize ERPLAB Studio with the **ALLBEST** data structure. It is typically used when a script has created or modified one or more BESTsets while ERPLAB Studio is running. For example, imagine that you run a script that adds new BESTsets to the **ALLBEST** variable. ERPLAB Studio won’t know that this variable has changed, so it won’t change the list of BESTsets in the **BESTsets** panel. If you click **Refresh**, the **BESTsets** panel will be updated to include the new BESTsets.
+
+The **Current Folder** button is used to change Matlab's current folder, which determines the first place Matlab looks for files.
