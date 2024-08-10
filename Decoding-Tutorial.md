@@ -18,7 +18,7 @@ Last updated 2023-09-11
 
 ## [Part 4 - Decoding with ERPLAB Studio](./Decoding-with-ERPLAB-Studio)
 * [4.1. Preprocessing, Sorting into Bins, Epoching, and Artifact Detection](./Decoding-with-ERPLAB-Studio#41preprocessing-sorting-into-bins-epoching-and-artifact-detection)
-* [4.2. Creating a BESTset](./Decoding-with-ERPLAB-Classic#42creating-a-bestset)
+* [4.2. Creating a BESTset](./Decoding-with-ERPLAB-Studio#42creating-a-bestset)
 * [4.3. Decoding](./Decoding-with-ERPLAB-Studio#43decoding)
 * [4.4. Accessing and Exporting the Results](./Decoding-with-ERPLAB-Studio#44accessing-and-exporting-the-results)
 * [4.5. Averaging Across MVPCsets (Grand Averaging)](./Decoding-with-ERPLAB-Studio#45averaging-across-mvpcsets-grand-averaging)
