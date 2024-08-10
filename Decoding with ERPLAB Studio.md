@@ -63,7 +63,7 @@ Once you’ve made sure that the settings match those in the screenshot, click *
 
 You should tell it to use **301** (the participant ID number) as the BEST name. It’s also a good idea to save it to disk.
 
-Once the BESTset is created, ERPLAB Studio will switch to the **Pattern Classification** tab, and you'll be able to see the new BESTset in the [BESTsets](./ERPLAB-Studio-Panels:-BESTsets) panel (see screenshot below).
+Once the BESTset is created, ERPLAB Studio will switch to the **Pattern Classification** tab, and you'll be able to see the new BESTset in the [**BESTsets** panel](./ERPLAB-Studio-Panels:-BESTsets) (see screenshot below).
 
 ![BESTsets Panel](./Studio_Manual/Images-Panels/BESTsets_Tutorial.png)
 
