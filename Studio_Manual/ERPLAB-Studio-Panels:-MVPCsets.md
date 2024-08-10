@@ -6,6 +6,8 @@ Decoding accuracy is automatically plotted in the ERPLAB Studio plot region for 
 
 ![MVPCsets Panel](./Studio_Manual/Images-Panels/MVPCsets.png)
 
+You can save the plots by going to the **Plotting Options** menu near the bottom of the ERPLAB Studio window and selecting **Save Figure as**.
+
 You can **Duplicate** or **Rename** the selected MVPCsets, and you can click **Add Suffix** to add the same suffix to the MVPCset name for each selected MVPCset.
 
 The **Save** button saves the selected MVPCsets to disk as .mvpc files. If a selected MVPCset is already linked to a file (e.g., it was loaded from disk or saved to disk in the current session), the current version will simply overwrite the previous file. If the MVPCset is not linked to a file, it will be saved as a file in the Current Folder using the MVPCset name for the filename.
