@@ -99,6 +99,10 @@ If you run into problems using ERPLAB Studio, please see our [Troubleshooting an
 - [History](./ERPLAB-Studio-Panels:-History)
 
 ### Pattern Classification (Decoding) Panels
+<<<<<<< HEAD
+=======
+
+>>>>>>> 60a1a1feb3be87d3151fb2c60493302044e8d72b
 - [BESTsets](./ERPLAB-Studio-Panels:-BESTsets)
 - [Multivariate Pattern Classification](./ERPLAB-Studio-Panels:-Multivariate-Pattern-Classification)
 - [MVPCsets](./ERPLAB-Studio-Panels:-MVPCsets)
