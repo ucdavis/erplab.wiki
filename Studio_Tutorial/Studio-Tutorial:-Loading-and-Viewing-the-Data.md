@@ -38,7 +38,7 @@ You can scroll through the EEG data by clicking the buttons in the bottom left c
 
 You can control which channels are shown by selecting one or more channels in the **Channel and IC Selection** panel. You can use the **Plot Settings** panel to control various aspects of the plotting, such as how much time is displayed in each screen (using the **Time Range** text box) and the vertical scaling (using the **Vertical Scale** text box). 
 
-You can see the event codes as vertical lines with numbers above them in the plotting area. ERPLAB makes no distinction between stimuli, responses, and other types of events (e.g., saccades, heart beats). An event is an event is an event. You get to decide how a given event code is treated in later processing stages (e.g., whether to time-lock to a stimulus or a response, or whether to exclude trials with incorrect responses).
+You can see the event codes as vertical lines with numbers above them in the plotting area. ERPLAB makes no distinction between stimuli, responses, and other types of events (e.g., saccades, heart beats). An event is an event. You get to decide how a given event code is treated in later processing stages (e.g., whether to time-lock to a stimulus or a response, or whether to exclude trials with incorrect responses).
 
 You can see a list of the available event codes and the number of occurrences of each event code by clicking on the **EventList** panel.
 
