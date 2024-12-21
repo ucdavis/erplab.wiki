@@ -5,7 +5,7 @@ ERPLAB is an open-source Matlab package for analyzing event-related potentials (
 * You must have a recent version of Matlab (2021a or later)
 	* Version 2023b or later is required if you are using a Mac with Apple Silicon
 	* Versions beginning with Matlab 2018a may work with ERPLAB Classic
-	* Your Matlab installation must include the [Matlab Signal Processing Toolbox](https://www.mathworks.com/products/signal.html)
+	* Your Matlab installation must include the [Matlab Signal Processing Toolbox](https://www.mathworks.com/products/signal.html). You can see what toolboxes are installed by typing **ver** on the Matlab command line. If you don't have this toolbox, you can purchase it from The Mathworks (or contact your institution's IT support department to see if you can access it for free).
 * You must have EEGLAB installed (2024.0 or later)
 	* [Download EEGLAB here](https://eeglab.org/others/How_to_download_EEGLAB.html)
 	* Versions 2019 or later may work with ERPLAB Classic
