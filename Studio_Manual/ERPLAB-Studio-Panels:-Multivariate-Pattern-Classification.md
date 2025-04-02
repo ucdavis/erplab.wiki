@@ -23,7 +23,7 @@ Several options can be controlled by clicking the **Options** button, which brin
 
 ![MVPC Options](./Studio_Manual/Images-Panels/MVPC_Options.png)
 
-One option is the decoding method. Currently, we offer support vector machine (SVM) decoding and the cross-validated Mahalanobis distance.
+One option is the decoding method. Currently, we offer support vector machine (SVM) decoding and the cross-validated Mahalanobis distance. For SVM decoding, the C or BoxConstraint parameter is set to 1, which balances decoding accuracy and generalization.
 
 For the SVM option, multiclass decoding can be performed using either one-versus-one decoding (in which a separate decoder is trained for each pair of classes) and one-versus-all decoding (in which a separate decoder is trained for each class relative to the combination of the other classes).
 
