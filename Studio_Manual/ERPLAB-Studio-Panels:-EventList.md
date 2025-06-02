@@ -11,4 +11,4 @@ When an ERPset is created by averaging the epochs in the epoched EEGset, the Eve
 For more information, see these sections of the ERPLAB Studio Manual:
 - [The EventList Structure](./ERPLAB-Studio:-EVENTLIST-Structure)
 - [Creating an EventList](./ERPLAB-Studio-Panels:-Creating-An-EVENTLIST)
-- [Exporting, Importing, and Editing an EventList](./ERPLAB-Studio-Panels:-Exporting,-Editing,-and-Importing-EVENTLISTS)
+- [Exporting, Importing, and Editing an EventList](./ERPLAB-Studio:-Exporting,-Editing,-and-Importing-EVENTLISTS)
