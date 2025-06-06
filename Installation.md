@@ -2,6 +2,7 @@ ERPLAB is an open-source Matlab package for analyzing event-related potentials (
 
 ### Requirements
 
+* Your display must have a minimum vertical resolution of 1080 pixels
 * You must have a recent version of Matlab (2021a or later)
 	* Version 2023b or later is required if you are using a Mac with Apple Silicon
 	* Versions beginning with Matlab 2018a may work with ERPLAB Classic
