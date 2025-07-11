@@ -5,7 +5,7 @@ The assumes that you already understand the basics of EEG and ERP processing. If
 - [An Introduction to the Event-Related Potential Technique](https://mitpress.mit.edu/books/introduction-event-related-potential-technique-second-edition) (general theory behind ERP research)
 - [Applied Event-Related Potential Data Analysis](https://doi.org/10.18115/D5QG92) (application of theory to real data)
 
-We strongly recommend that you go through this tutorial before trying to use ERPLAB with your own data. At a minimum, we recommend going through Parts 1 and 2.
+We strongly recommend that you go through this tutorial before trying to use ERPLAB with your own data. At a minimum, we recommend going through Parts 1 and 2. However, if you are already familiar with ERPLAB Classic, you can rapidly learn to use ERPLAB Studio by reading our [Transition Guide](https://ucdavis.app.box.com/v/studiotransition) instead of going through this tutorial.
 
 For a list of all ERPLAB Studio functions, along with detailed information about how to use them, please see the [ERPLAB Studio Manual](./ERPLAB-Studio-Manual). If you run into problems, make sure you have [installed ERPLAB correctly](./Installation) and then see our [Troubleshooting and Frequently Asked Questions](https://github.com/ucdavis/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions) page.
 
