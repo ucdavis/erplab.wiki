@@ -12,6 +12,8 @@ ERPLAB is free, open-source Matlab package for analyzing ERP data.  It extends [
 |:--:|:--:|:--:|:--:|
 <a href="https://github.com/ucdavis/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-information.png" alt="Tutorial" height="75"></a>|<a href="https://github.com/ucdavis/erplab/wiki/Scripting-Guide"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-paper.png" alt="Videos" height="75"></a>|<a href="https://github.com/ucdavis/erplab/wiki/BDF-Library"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-filing.png" alt="Videos" height="75"></a>|<a href="./Data"> <img src="https://raw.githubusercontent.com/wiki/ucdavis/erplab/images/ionicicons/ios7-download.png" alt="Videos" height="75"></a> 
 
+If you want to learn how to use ERPLAB Studio and are already familiar with ERPLAB Classic, you should read our [Transition Guide](https://ucdavis.app.box.com/v/studiotransition).
+
 [Click here](https://github.com/ucdavis/erplab/releases) to access the latest release and previous releases. [Click here](./Installation) for installation instructions.
 
 [Click here](./Compatability-and-Required-Toolboxes) for information about required Matlab toolboxes and compatibility with different versions of Matlab, EEGLAB, Windows, MacOS, and Linux.
