@@ -1,6 +1,6 @@
 This tutorial will go through the major processing steps involved in a typical ERP experiment using ERPLAB Studio, from importing the raw EEG data through creating averaged ERP waveforms and measuring the amplitudes and latencies of the ERP components. 
 
-The assumes that you already understand the basics of EEG and ERP processing. If you need to acquire that background, here are some resources to get you started:
+The tutorial assumes that you already understand the basics of EEG and ERP processing. If you need to acquire that background, here are some resources to get you started:
 - [Introduction to ERPs](https://courses.erpinfo.org/courses/Intro-to-ERPs) (free online course that takes 3-4 hours to complete)
 - [An Introduction to the Event-Related Potential Technique](https://mitpress.mit.edu/books/introduction-event-related-potential-technique-second-edition) (general theory behind ERP research)
 - [Applied Event-Related Potential Data Analysis](https://doi.org/10.18115/D5QG92) (application of theory to real data)
