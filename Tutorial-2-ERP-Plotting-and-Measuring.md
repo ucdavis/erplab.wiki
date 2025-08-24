@@ -93,11 +93,7 @@ On the panel on the left, we see options for which ERPset it is that will be mea
 
 On the right, we first select the type of measurement desired. Let's select `Mean amplitude between two fixed latencies`. For this measure, we will provide two times (in ms), and the mean value (amplitude, in µV) will be recorded for all selected Bins and Channels. These Bins and Channels of interest are specified in the mid-right.
 
-<img width="574" height="241" alt="Screenshot 2025-08-24 at 5 24 16 PM" src="https://github.com/user-attachments/assets/9db4f45c-0b53-4257-9e52-44335fa6f0af" />
-
 It is essential to enter two times for this measure - the start and the end time of the measurement window in milliseconds. For other types of measure (like from a single time), then only one number is need for the measurement window.
-
-<img width="572" height="106" alt="Screenshot 2025-08-24 at 5 24 24 PM" src="https://github.com/user-attachments/assets/8ed520ce-a801-4295-b35c-181569022887" />
 
 On hitting `RUN`, measurements will be taken from the selected ERPsets. Those values can be written to a text file (provide a file name, like `measurements_written.txt`, or a full path, in the output file box), or alternatively, written to a ERP_Measures variable in the Matlab workspace.
 
@@ -105,6 +101,6 @@ On hitting `RUN`, measurements will be taken from the selected ERPsets. Those va
 
 Additionally, the ERP Viewer tool can also be used with the Measurement Tool.
 
-If the values above are entered, and the `Viewer` is selected in the ERP Measurement Tool, then those values can be previewed and instantantly viewed in ERP Viewer. Notice that the info panel in the lower left now shows the corresponding window of interest, and the value of the measurement.
+If the values above are entered, and the `Viewer` is selected in the ERP Measurement Tool, then those values can be previewed and instantly viewed in ERP Viewer. Notice that the info panel in the lower left now shows the corresponding window of interest, and the value of the measurement.
 
 <img width="1139" height="731" alt="Screenshot 2025-08-24 at 5 25 21 PM" src="https://github.com/user-attachments/assets/c7b5a025-bb19-47d2-9306-10f9ca41a162" />
