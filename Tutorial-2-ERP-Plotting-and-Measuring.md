@@ -109,3 +109,10 @@ If the values above are entered, and the `Viewer` is selected in the ERP Measure
 
 <img width="1139" height="731" alt="Screenshot 2025-08-24 at 5 25 21 PM" src="https://github.com/user-attachments/assets/c7b5a025-bb19-47d2-9306-10f9ca41a162" />
 
+Now, we'd like to make a latency measurement for the N400 peak. Once viewing the ERP data, we'll have the option to change the color of the latency measurement in the `Color for measurement` panel. 
+
+<img width="373" height="101" alt="Screenshot 2025-08-24 at 6 04 51 PM" src="https://github.com/user-attachments/assets/650fb57e-620b-4f50-af6a-1e679090ae7a" />
+
+Changing the latency measurement color to Carolina blue results in the following measurement: 
+
+<img width="1135" height="729" alt="Screenshot 2025-08-24 at 5 59 28 PM" src="https://github.com/user-attachments/assets/4bfbd50a-4b23-4df4-b3c3-cb787db60f26" />
