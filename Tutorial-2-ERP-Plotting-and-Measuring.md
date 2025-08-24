@@ -87,13 +87,17 @@ Another important aspect of ERPLAB is to obtain specific measurements from ERP d
 
 Hit `ERPLAB menu > ERP Measurement Tool`.
 
-![Measurement_tool_GUI](https://user-images.githubusercontent.com/5137405/86493440-722a4080-bd26-11ea-81bc-8f9b733db22d.png)
+<img width="1092" height="687" alt="Screenshot 2025-08-24 at 5 23 58 PM" src="https://github.com/user-attachments/assets/7fae0f21-a7c7-4dd2-b1f7-7f9442186f1b" />
 
 On the panel on the left, we see options for which ERPset it is that will be measured. While this could be a list of several ERPsets, let's examine the single ERPset of S1_ERP now, through selecting `Current ERPset` or `From ERPset menu: 1`.
 
 On the right, we first select the type of measurement desired. Let's select `Mean amplitude between two fixed latencies`. For this measure, we will provide two times (in ms), and the mean value (amplitude, in µV) will be recorded for all selected Bins and Channels. These Bins and Channels of interest are specified in the mid-right.
 
+<img width="574" height="241" alt="Screenshot 2025-08-24 at 5 24 16 PM" src="https://github.com/user-attachments/assets/9db4f45c-0b53-4257-9e52-44335fa6f0af" />
+
 It is essential to enter two times for this measure - the start and the end time of the measurement window in milliseconds. For other types of measure (like from a single time), then only one number is need for the measurement window.
+
+<img width="572" height="106" alt="Screenshot 2025-08-24 at 5 24 24 PM" src="https://github.com/user-attachments/assets/8ed520ce-a801-4295-b35c-181569022887" />
 
 On hitting `RUN`, measurements will be taken from the selected ERPsets. Those values can be written to a text file (provide a file name, like `measurements_written.txt`, or a full path, in the output file box), or alternatively, written to a ERP_Measures variable in the Matlab workspace.
 
@@ -103,6 +107,5 @@ Additionally, the ERP Viewer tool can also be used with the Measurement Tool.
 
 If the values above are entered, and the `Viewer` is selected in the ERP Measurement Tool, then those values can be previewed and instantantly viewed in ERP Viewer. Notice that the info panel in the lower left now shows the corresponding window of interest, and the value of the measurement.
 
-![Measurement_Viewer](https://user-images.githubusercontent.com/5137405/86493884-13fe5d00-bd28-11ea-858d-3b1fb479258b.png)
-
+<img width="1139" height="731" alt="Screenshot 2025-08-24 at 5 25 21 PM" src="https://github.com/user-attachments/assets/c7b5a025-bb19-47d2-9306-10f9ca41a162" />
 
