@@ -1,5 +1,3 @@
-## We recommend against using Matlab 2025A with ERPLAB. It's very buggy.
-
 We anticipate that ERPLAB will work with most recent OSs, Matlab versions and EEGLAB versions.
 
 - The [Matlab Signal Processing Toolbox](https://www.mathworks.com/products/signal.html) is required.
@@ -12,6 +10,8 @@ However, in order to use the latest MVPC routines (see [here](https://github.com
 - The [Matlab Parallel Processing Toolbox](https://www.mathworks.com/products/parallel-computing.html) (recommended)
 
 Find [more ERPLAB installation help here](http://erpinfo.org/erplab).
+
+## IMPORTANT: We recommend against using Matlab 2025A with ERPLAB. It's very buggy.
 
 ### ERPLAB compatibility table
 
