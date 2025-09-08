@@ -1,3 +1,4 @@
+## We recommend against using Matlab 2025A with ERPLAB. It's very buggy.
 
 We anticipate that ERPLAB will work with most recent OSs, Matlab versions and EEGLAB versions.
 
