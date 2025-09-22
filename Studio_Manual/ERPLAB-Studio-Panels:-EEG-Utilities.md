@@ -16,7 +16,7 @@ This function is used to erase specific event codes from the data. For example, 
 
 Erasing specific event codes can also sometimes make it easier to write simpler bin descriptor files for assigning events to bins with BINLISTER.
 
-You can also delete all event codes less than a specific value by using the < symbol (e.g., '< 100' to delete all event codes less than 100), all event codes greater than a specific value by using the > symbol (e.g., '> 255' to delete all event codes greater than 255), and all event codes that do not equal a specific value by using the ~= symbol (e.g., '~= 200' to delete all event codes that are not equal to 200).
+You can also delete all event codes less than a specific value by using the < symbol (e.g., '< 100' to delete all event codes less than 100), all event codes greater than a specific value by using the > symbol (e.g., '> 255' to delete all event codes greater than 255), and all event codes that do not equal a specific value by using the \~= symbol (e.g., '\~= 200' to delete all event codes that are not equal to 200).
 
 ## Recover Bin Descriptor File from EEG
 
