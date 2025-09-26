@@ -4,7 +4,7 @@ ERPLAB Studio is a new way of accessing the same EEGLAB and ERPLAB processing co
 
 As you can see from the screenshot above, the GUI always shows the current waveforms, and the various processing functions are quickly available in panels along the right side.
 
-The GUI currently has three "tabs" along the top. The ERP tab (shown above) displays the currently loaded ERPset(s)and gives you access to the ERP processing functions. The EEG tab (shown below) displays the currently loaded EEG dataset(s) and gives you access to the all major EEG processing functions (including ICA). There is also an MVPC tab for our multivariate pattern classification (decoding) tools and data formats.
+The GUI currently has three "tabs" along the top. The ERP tab (shown above) displays the currently loaded ERPset(s)and gives you access to the ERP processing functions. The EEG tab (shown below) displays the currently loaded EEG dataset(s) and gives you access to the all major EEG processing functions (including ICA). There is also Pattern Classification tab for our multivariate pattern classification (decoding) tools and data formats.
 
 <img width="777" height="444" alt="image" src="https://github.com/user-attachments/assets/8f3103cf-8c58-4f74-8335-3a91fad7353a" />
 
