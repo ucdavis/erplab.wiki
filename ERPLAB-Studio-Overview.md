@@ -6,11 +6,11 @@ As you can see from the screenshot above, the GUI always shows the current wavef
 
 The GUI currently has three "tabs" along the top. The ERP tab (shown above) displays the currently loaded ERPset(s)and gives you access to the ERP processing functions. The EEG tab (shown below) displays the currently loaded EEG dataset(s) and gives you access to the all major EEG processing functions (including ICA). There is also an MVPC tab for our multivariate pattern classification (decoding) tools and data formats.
 
-<img width="1555" height="889" alt="image" src="https://github.com/user-attachments/assets/8f3103cf-8c58-4f74-8335-3a91fad7353a" />
+<img width="777" height="444" alt="image" src="https://github.com/user-attachments/assets/8f3103cf-8c58-4f74-8335-3a91fad7353a" />
 
 The new GUI makes it much easier to access the information you want the way you want it. For example, you can easily plot ICA activations and the corresponding EEG data in the same window (see screenshot below).
 
-<img width="1555" height="889" alt="image" src="https://github.com/user-attachments/assets/9110734c-e00c-4bd4-b373-5e7dc2cf61e3" />
+<img width="777" height="444" alt="image" src="https://github.com/user-attachments/assets/9110734c-e00c-4bd4-b373-5e7dc2cf61e3" />
 
 ERPLAB Studio is automatically available to you when you download any recent version of ERPLAB. To launch it, just type "estudio" instead of "eeglab" on the Matlab command line.
 
