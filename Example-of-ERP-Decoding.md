@@ -60,8 +60,6 @@ Then the question becomes how to combine the different decoders. The standard ap
 
 ![Slide4](https://github.com/ucdavis/erplab/assets/97117923/27ccb3d0-8d10-4249-98e9-23695900e269)
 
-ERPLAB also allows you to select one-versus-one decoding. When this is selected, ERPLAB still uses the error-correcting output codes approach. That is, each test case is fed into all of the decoders, and the outputs of all the decoders are combined to make a single guess for every test case.
-
 ## 1.5.	Time Points, Participants, and Statistical Testing
 In ERPLAB’s decoding procedure, we train and test a separate decoder at each time point. This takes advantage of the high temporal resolution of the ERPs and makes it possible to track the time course of information processing. For example, the Bae (2021) study found that information about face identity was decodable more rapidly than information and emotional expression.
 
