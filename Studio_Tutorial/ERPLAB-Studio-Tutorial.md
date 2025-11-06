@@ -45,7 +45,7 @@ If you have questions about using the software or comments of general interest, 
 ### Part 4- Other Common Operations
 
 - [Shifting Event Codes to Deal with Stimulus Delays (EEGsets)](./Studio-Tutorial:-Shifting-Event-Codes)
-- [Converting Epoched EEG to Continuous EEG (EEGsets)](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG)
+- [Converting Epoched EEG to Continuous EEG (EEGsets)](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG-(and-baselining-response%E2%80%90locked-averages)
 - [Spectral Data Quality (EEGsets)](./Studio-Tutorial:-Spectral-Data-Quality)
 - [Editing Channels and Locations (EEGsets and ERPsets)](./Studio-Tutorial:-Editing-Channel-Locations)
 - [Re-Sampling and Re-Epoching (EEGsets and ERPsets)](./Studio-Tutorial:-Resampling-and-Reepoching)
