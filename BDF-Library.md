@@ -12,7 +12,7 @@ Operator |	Format | Example
  NOT operator|	  ~|	 .{~11}
  Event-list operator|	 {_event #_}|	 .{11}
  OR operator|	 ; or ,|	 .{11;22;33} or .{11,22,33}
-Colon operator|	: or -|	.{10:20} or .{10-20}
+Range operator|	-|	.{10-20}
  Reaction-time operator|	 :rt<“_variable name_”>|	 .{11}{9:rt<“correct_resp”>}
  Time-condition operator|	 t<_start # ms_ - _stop # ms_>|	 .{11}{t<100-1000>9}
  Flag operator-Write artifact flag| :wa<_binary #>_|	 .{11:wa<00000001>}
