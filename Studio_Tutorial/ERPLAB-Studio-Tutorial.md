@@ -9,6 +9,8 @@ We strongly recommend that you go through this tutorial before trying to use ERP
 
 For a list of all ERPLAB Studio functions, along with detailed information about how to use them, please see the [ERPLAB Studio Manual](./ERPLAB-Studio-Manual). If you run into problems, make sure you have [installed ERPLAB correctly](./Installation) and then see our [Troubleshooting and Frequently Asked Questions](https://github.com/ucdavis/erplab/wiki/Troubleshooting-and-Frequently-Asked-Questions) page.
 
+You can download the data for the tutorial from this link on Box.com: https://ucdavis.app.box.com/v/studio-tutorial. Download the entire folder, which should be named **Studio_Tutorial_Files**. If you cannot access Box.com, you can try [this link on Baidu Cloud Storage](https://pan.baidu.com/s/1bAK4RyAfSAhwcT03uO3m9Q) (password 1234).
+
 If you have questions about using the software or comments of general interest, please post them to the [ERPLAB email List](https://github.com/ucdavis/erplab/wiki/ERPLAB-email-list). To report bugs, please send an email to erplab-bugreports@ucdavis.edu (including as much detail as possible so that we can reproduce the problem).
 
 ## Table of Contents
