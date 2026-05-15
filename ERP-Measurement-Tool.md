@@ -42,13 +42,12 @@ ERPLAB provides several options for computing what is often called "area amplitu
 
 When ERPLAB measures areas and integrals, it does so by treating each sample point as a rectangle that is one sample period wide and computing the area or integral numerically (as opposed to computing the values analytically by fitting a continuous function to the data).  Some details are described on the [Timing Details](./Timing-Details) page.
 
-The integral or area is measured between two fixed time points that you specify. You have 4 options for exactly what will be measured:
+The integral or area is measured between two fixed time points that you specify. Because area has a height (µV) and a width (seconds), the values from this routine are in units of µVs (microvolt seconds). That is, a 1 µV value over a 1 second period would have an area of 1.0 µVs, and a 1 µV value over a100-ms period would have an area of 0.1 µVs. You have 4 options for exactly what will be measured:
 
 - **Rectified area (negative values become positive)-** This is the true area of the geometric regions formed by the combination of the baseline and the waveform. It is equivalent to taking the absolute value at each data point (i.e., _rectifying_ the waveform) and then measuring the area. The resulting value is >= zero.
 - **Numeric integration (area for negatives subtracted from area for positives)-** This is the integral of the waveform, which is equal to computing the sum of the voltages at each sample point in the measurement window and then scaling this sum to take the sampling rate into account.  The resulting value can be either positive or negative. Note that the integral is equivalent to the mean amplitude, except that the mean is divided by the length of the measurement interval.
 - **Area for positive regions (negatives are zeroed)-** This finds the area of the portions of the waveform that are above the zero line.  This is equivalent to setting all negative values to zero and computing the area. The resulting value is >= zero.
 - **Area for negative regions (positives are zeroed)-** This finds the area of the portions of the waveform that are below the zero line.  This is equivalent to setting all positive values to zero, and computing the rectified area. The resulting value is >= zero.
-Because area has a height (µV) and a width (seconds), the values from this routine are in units of µVs (microvolt seconds). That is, a 1 µV value over a 1 second period would have an area of 1.0 µVs, and a 1 µV value over a100-ms period would have an area of 0.1 µVs.
 
 **Fractional area latency**
 
