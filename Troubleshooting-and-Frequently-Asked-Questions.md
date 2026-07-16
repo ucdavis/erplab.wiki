@@ -129,6 +129,6 @@ Not usually (see next question for a trick).  To use most ERPLAB functions, you 
 
 #### I want to use BINLISTER on data that have already been epoched (in EEGLAB or ERPLAB).  Is there any way to do this?
 
-There is a trick for this: You can convert an epoched dataset back to a continuous dataset. Boundary events will be placed between the epochs in the continuous dataset. In ERPLAB Studio, this is accomplished by going to the **EEG Utilities** tab and clicking **Convert to Continuous EEG**. A detailed example is given in the [ERPLAB Studio Tutorial](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG).
+There is a trick for this: You can convert an epoched dataset back to a continuous dataset. Boundary events will be placed between the epochs in the continuous dataset. In ERPLAB Studio, this is accomplished by going to the **EEG Utilities** tab and clicking **Convert to Continuous EEG**. A detailed example is given in the [ERPLAB Studio Tutorial](./Studio-Tutorial:-Converting-Epoched-EEG-to-Continuous-EEG-(and-baselining-response%E2%80%90locked-averages)).
 
 In ERPLAB Classic, this is accomplished with `ERPLAB > Utilities > Convert`, an epoched dataset into a continuous one. 
